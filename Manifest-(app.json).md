@@ -62,7 +62,7 @@ On Android, you can add fragments to the home screen by using their fully qualif
 
 ##### [iOS] Adding View Controllers
 
-On iOS, you can have native view controllers on the home screen by using its Objective-C name as component name (Swift classes can declare Objective-C names with the `@objc` attribute):
+On iOS, you can have native view controllers on the home screen by using its Objective-C name as component name (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
 
 ```js
 "components": {
