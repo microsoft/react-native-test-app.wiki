@@ -1,4 +1,4 @@
-## Welcome to the React Native Test App wiki!
+### Welcome to the React Native Test App wiki!
 
 For quick start instructions, please see [Quick Start](https://github.com/microsoft/react-native-test-app#quick-start).
 
