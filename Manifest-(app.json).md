@@ -1,4 +1,4 @@
-> #### Contents
+> **Contents**
 > - [Properties](#properties)
 >   - [components](#components)
 >   - [resources](#resources)
