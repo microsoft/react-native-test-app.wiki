@@ -27,3 +27,18 @@ To install the required SDKs, go into **Preferences** ❭ **Appearance & Behavio
     <li><a href="https://brew.sh/">Homebrew</a></li>
   </ul>
 </details>
+
+## How the Test App Finds the JS Bundle
+
+When the test app is instructed to load the embedded JS bundle, it will look for and load the first file it finds from the list, starting from the top:
+
+1. `index.[platform].jsbundle`
+2. `main.[platform].jsbundle`
+3. `index.mobile.jsbundle`
+4. `main.mobile.jsbundle`
+5. `index.native.jsbundle`
+6. `main.native.jsbundle`
+7. `index.jsbundle`
+8. `main.jsbundle`
+
+When loading from the dev server, the test app will attempt to load `http://localhost:8081/index.bundle` by default.
