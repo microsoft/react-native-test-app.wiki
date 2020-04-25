@@ -1,3 +1,8 @@
+> #### Contents
+> - [Properties](#properties)
+>   - [components](#components)
+>   - [resources](#resources)
+
 We use `app.json` to configure what gets bundled with the app and declare all the entry points on the home screen. The manifest must be bundled together with all your JS assets under the `assets` folder in the native app bundle.
 
 Example `app.json` file:
