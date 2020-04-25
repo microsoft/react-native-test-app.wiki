@@ -48,6 +48,30 @@ For each entry, you can declare additional (optional) properties:
 }
 ```
 
+##### [Android] Adding Fragments
+
+On Android, you can add fragments to the home screen by using their fully qualified class names, e.g. `com.example.app.MyFragment`,  as component name:
+
+```js
+"components": {
+  "com.example.app.MyFragment": {
+    "displayName": "App"
+  }
+}
+```
+
+##### [iOS] Adding View Controllers
+
+On iOS, you can have native view controllers on the home screen by using its Objective-C name as component name (Swift classes can declare Objective-C names with the `@objc` attribute):
+
+```js
+"components": {
+  "RTAMyViewController": {
+    "displayName": "App"
+  }
+}
+```
+
 #### `resources`
 
 Here you should declare all resources that should be bundled with the app. The property can be a list of paths to resources:
