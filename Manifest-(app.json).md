@@ -1,0 +1,81 @@
+We use `app.json` to configure what gets bundled with the app and declare all the entry points on the home screen. The manifest must be bundled together with all your JS assets under the `assets` folder in the native app bundle.
+
+Example `app.json` file:
+
+```json
+{
+  "name": "Example",
+  "displayName": "Example",
+  "components": {
+    "Example": {
+      "displayName": "App"
+    }
+  },
+  "resources": {
+    "ios": [
+      "dist/assets",
+      "dist/main.jsbundle"
+    ],
+    "android": [
+      "dist/res",
+      "dist/main.jsbundle"
+    ]
+  }
+}
+```
+
+## Properties
+
+#### `components`
+
+All components that should be accessible from the home screen should be declared under this property. Each component is keyed on its app name, i.e. the name that you passed to `AppRegistry.registerComponent`.
+
+```
+AppRegistry.registerComponent('Example', () => Example);
+```
+
+For each entry, you can declare additional (optional) properties:
+
+```js
+"components": {
+  "Example": {
+    // Name to be displayed on home screen
+    "displayName": "App",
+
+    // Properties that should be passed to your component
+    "initialProperties": {}
+  }
+}
+```
+
+#### `resources`
+
+Here you should declare all resources that should be bundled with the app. The property can be a list of paths to resources:
+
+```js
+"resources": [
+  "dist/assets",
+  "dist/main.jsbundle"
+]
+```
+
+Or you can declare platform specific resources using platform names as key:
+
+```js
+"resources": {
+  "ios": [
+    "dist/assets",
+    "dist/main.jsbundle"
+  ],
+  "android": [
+    "dist/res",
+    "dist/main.jsbundle"
+  ]
+}
+```
+
+A path must be relative to the path of `app.json`, and can point to both a file or a directory.
+
+##### [iOS] Caveats
+
+Every time you change this list, you must re-run `pod install` in order for CocoaPods to update the Xcode project.
