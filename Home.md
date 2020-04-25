@@ -4,10 +4,12 @@ For quick start instructions, please see [Quick Start](https://github.com/micros
 
 If you're looking to contribute directly to React Native Test App, see how to [set up the development environment here](https://github.com/microsoft/react-native-test-app#developing-react-native-test-app).
 
-- [Dependencies](#dependencies)
-  - [Android](#android)
-  - [iOS](#ios)
-- [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
+> #### Contents
+>
+> - [Dependencies](#dependencies)
+>   - [Android](#android)
+>   - [iOS](#ios)
+> - [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
 
 ## Dependencies
 
