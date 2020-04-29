@@ -65,6 +65,20 @@ On Android, you can add fragments to the home screen by using their fully qualif
 }
 ```
 
+If you need to get the `ReactNativeHost` instance within `MyFragment`, you can request it as a service from the context:
+
+```java
+@Override
+@SuppressLint("WrongConstant")
+public void onAttach(@NonNull Context context) {
+    super.onAttach(context);
+
+    ReactNativeHost reactNativeHost = (ReactNativeHost)
+        context.getSystemService("service:reactNativeHostService");
+    ReactInstanceManager reactInstanceManager = reactNativeHost.getReactInstanceManager();
+}
+```
+
 ##### [iOS] Adding View Controllers
 
 On iOS, you can have native view controllers on the home screen by using their Objective-C names as component name (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
