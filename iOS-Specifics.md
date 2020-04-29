@@ -1,3 +1,7 @@
+> **Contents**
+> - [Notifications](#notifications)
+> - [Supported URL Schemes](#supported-url-schemes)
+
 ## Notifications
 
 Notifications are fired for the following events:
