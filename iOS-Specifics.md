@@ -9,7 +9,7 @@ Notifications are fired for the following events:
 | Notification | Event |
 | :----------- | :---- |
 | `@"ReactTestAppDidInitializeNotification"` | `RCTBridge` has been successfully instantiated |
-| `@"ReactTestAppSceneDidOpenURLNotification"` | `UIWindowSceneDelegate.scene(_:openURLContexts:)` |
+| `@"ReactTestAppSceneDidOpenURLNotification"` | `UISceneDelegate.scene(_:openURLContexts:)` |
 
 See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-test-app/blob/0.0.10/ios/ReactTestApp/Public/ReactTestApp-DevSupport.h) for the string literals that are used.
 
