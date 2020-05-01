@@ -1,6 +1,19 @@
 > **Contents**
+> - [Manifest (`app.json`)](#manifest-appjson)
 > - [Notifications](#notifications)
 > - [Supported URL Schemes](#supported-url-schemes)
+
+## Manifest (`app.json`)
+
+On iOS, you can have native view controllers on the home screen by using their Objective-C names when declaring components (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
+
+```js
+"components": {
+  "RTAMyViewController": {
+    "displayName": "App"
+  }
+}
+```
 
 ## Notifications
 
