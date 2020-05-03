@@ -47,4 +47,4 @@ When the test app is instructed to load the embedded JS bundle, it will look for
 7. `index.jsbundle`
 8. `main.jsbundle`
 
-When loading from the dev server, the test app will attempt to load `http://localhost:8081/index.bundle` by default.
+When loading from the dev server, the test app will attempt to load <span style="white-space: nowrap;">`http://localhost:8081/index.bundle`</span> by default.
