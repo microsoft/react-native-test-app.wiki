@@ -1,6 +1,8 @@
 > **Contents**
 > - [Properties](#properties)
 >   - [components](#components)
+>     - [[Android] Adding Fragments](#android-adding-fragments)
+>     - [[iOS] Adding View Controllers](#ios-adding-view-controllers)
 >   - [resources](#resources)
 
 We use `app.json` to configure what gets bundled with the app and declare all the entry points on the home screen. The manifest must be bundled together with all your JS assets. It is usually found in `res/raw/` in the APK, and in `assets/` in the `.app` bundle.
