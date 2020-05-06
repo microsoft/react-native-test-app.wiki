@@ -1,7 +1,32 @@
 > **Contents**
+> - [CocoaPods](#cocoapods)
 > - [Manifest (`app.json`)](#manifest-appjson)
 > - [Notifications](#notifications)
 > - [Supported URL Schemes](#supported-url-schemes)
+
+## CocoaPods
+
+Additional dependencies can be added for any of the three targets, `app`, `tests`, and `uitests`, by passing a block to `use_test_app!`:
+
+```ruby
+require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+workspace 'Example.xcworkspace'
+
+use_test_app! do |target|
+  target.app do
+    pod 'AFNetworking', '~> 2.6'
+    pod 'ORStackView', '~> 3.0'
+    pod 'SwiftyJSON', '~> 2.3'
+  end
+  target.tests do
+    pod 'Example-Tests', :path => '..'
+  end
+  target.uitests do
+    pod 'Example-UITests', :path => '..'
+  end
+end
+```
 
 ## Manifest (`app.json`)
 
