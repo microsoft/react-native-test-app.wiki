@@ -36,7 +36,8 @@ To install the required SDKs, go into **Preferences** ❭ **Appearance & Behavio
 
 ### iOS
 
-[Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 11.3 or later
+- [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 11.3 or later
+- [CocoaPods](https://cocoapods.org/)
 
 <details>
   <summary>Development Dependencies</summary>
