@@ -13,11 +13,12 @@ Example `app.json` file:
 {
   "name": "Example",
   "displayName": "Example",
-  "components": {
-    "Example": {
+  "components": [
+    {
+      "appKey": "Example",
       "displayName": "App"
     }
-  },
+  ],
   "resources": {
     "ios": [
       "dist/assets",
@@ -35,7 +36,7 @@ Example `app.json` file:
 
 #### `components`
 
-All components that should be accessible from the home screen should be declared under this property. Each component is keyed on its app name, i.e. the name that you passed to `AppRegistry.registerComponent`.
+All components that should be accessible from the home screen should be declared under this property. Each component must have `appKey` set, i.e. the name that you passed to `AppRegistry.registerComponent`.
 
 ```
 AppRegistry.registerComponent('Example', () => Example);
@@ -44,27 +45,31 @@ AppRegistry.registerComponent('Example', () => Example);
 For each entry, you can declare additional (optional) properties:
 
 ```js
-"components": {
-  "Example": {
+"components": [
+  {
+    // The app key passed to `AppRegistry.registerComponent()`
+    "appKey": "Example",
+
     // Name to be displayed on home screen
     "displayName": "App",
 
     // Properties that should be passed to your component
     "initialProperties": {}
   }
-}
+]
 ```
 
 ##### [Android] Adding Fragments
 
-On Android, you can add fragments to the home screen by using their fully qualified class names, e.g. `com.example.app.MyFragment`,  as component name:
+On Android, you can add fragments to the home screen by using their fully qualified class names, e.g. `com.example.app.MyFragment`, as app key:
 
 ```js
-"components": {
-  "com.example.app.MyFragment": {
+"components": [
+  {
+    "appKey": "com.example.app.MyFragment",
     "displayName": "App"
   }
-}
+]
 ```
 
 If you need to get the `ReactNativeHost` instance within `MyFragment`, you can request it as a service from the context:
@@ -83,14 +88,15 @@ public void onAttach(@NonNull Context context) {
 
 ##### [iOS] Adding View Controllers
 
-On iOS, you can have native view controllers on the home screen by using their Objective-C names as component name (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
+On iOS, you can have native view controllers on the home screen by using their Objective-C names as app key (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
 
 ```js
-"components": {
-  "RTAMyViewController": {
+"components": [
+  {
+    "appKey": "RTAMyViewController",
     "displayName": "App"
   }
-}
+]
 ```
 
 #### `resources`
