@@ -17,8 +17,8 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 | :------- | :----------- |
 | Android  | As of [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7) |
 | iOS      | As of [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) |
-| macOS    | See [#54](https://github.com/microsoft/react-native-test-app/issues/54) |
-| Windows  | See [#55](https://github.com/microsoft/react-native-test-app/issues/55) |
+| macOS    | See [macOS v1](https://github.com/microsoft/react-native-test-app/projects/2) |
+| Windows  | See [Windows v1](https://github.com/microsoft/react-native-test-app/projects/3) |
 | Web      | Currently unplanned |
 
 ## Dependencies
