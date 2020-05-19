@@ -6,7 +6,7 @@
 
 ## CocoaPods
 
-Additional dependencies can be added for any of the three targets, `app`, `tests`, and `uitests`, by passing a block to `use_test_app!`:
+Additional dependencies can be added for any of the three targets, `app`, `tests`, and `ui_tests`, by passing a block to `use_test_app!`:
 
 ```ruby
 require_relative '../node_modules/react-native-test-app/test_app.rb'
@@ -22,7 +22,7 @@ use_test_app! do |target|
   target.tests do
     pod 'Example-Tests', :path => '..'
   end
-  target.uitests do
+  target.ui_tests do
     pod 'Example-UITests', :path => '..'
   end
 end
