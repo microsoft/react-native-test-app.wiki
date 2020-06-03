@@ -9,6 +9,7 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 > - [Dependencies](#dependencies)
 >   - [Android](#android)
 >   - [iOS](#ios)
+> - [Folder Structures](#folder-structures)
 > - [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
 
 ## Supported Target Platforms
@@ -35,6 +36,51 @@ If you're looking to contribute directly to React Native Test App, see how to [s
   - **[dev]** [Homebrew](https://brew.sh/)
 - **[dev]** [Node](https://nodejs.org/) 12 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
+
+## Folder Structures
+
+We currently support the following project folder structures:
+
+1. "Common" package folder structure where each platform has their own folder:
+
+    ```
+    my-awesome-component
+    ├── android
+    │   ├── settings.gradle
+    ├── example
+    │   ├── App.js
+    │   └── package.json
+    ├── ios
+    │   └── Podfile
+    ├── macos
+    │   └── Podfile
+    ├── package.json
+    └── src
+    ```
+
+2. Monorepos where each platform is its own package:
+
+    ```
+    my-awesome-component
+    ├── package.json
+    └── packages
+        ├── my-awesome-component-android
+        │   ├── build.gradle
+        │   ├── package.json
+        │   ├── settings.gradle
+        │   └── src
+        ├── my-awesome-component-core
+        │   ├── package.json
+        │   └── src
+        ├── my-awesome-component-ios
+        │   ├── Podfile
+        │   ├── package.json
+        │   └── src
+        └── my-awesome-component-macos
+            ├── Podfile
+            ├── package.json
+            └── src
+    ```
 
 ## How the Test App Finds the JS Bundle
 
