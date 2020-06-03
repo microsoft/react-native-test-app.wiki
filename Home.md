@@ -7,8 +7,6 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 > **Contents**
 > - [Supported Target Platforms](#supported-target-platforms)
 > - [Dependencies](#dependencies)
->   - [Android](#android)
->   - [iOS](#ios)
 > - [Folder Structures](#folder-structures)
 > - [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
 
@@ -30,7 +28,7 @@ If you're looking to contribute directly to React Native Test App, see how to [s
     - Android SDK Build-Tools 29.0.3
     - To install the required SDKs, go into **Preferences** ❭ **Appearance &
       Behavior** ❭ **System Settings** ❭ **Android SDK**.
-- **iOS**:
+- **iOS/macOS**:
   - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 11.3 or later
   - [CocoaPods](https://cocoapods.org/)
   - **[dev]** [Homebrew](https://brew.sh/)
