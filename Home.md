@@ -46,7 +46,7 @@ We currently support the following project folder structures:
     ```
     my-awesome-component
     ├── android
-    │   ├── settings.gradle
+    │   └── settings.gradle
     ├── example
     │   ├── App.js
     │   └── package.json
