@@ -41,7 +41,7 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 
 We currently support the following project folder structures:
 
-1. "Common" package folder structure where each platform has their own folder:
+1. "Common" package folder structure where each platform has its own folder:
 
     ```
     my-awesome-component
