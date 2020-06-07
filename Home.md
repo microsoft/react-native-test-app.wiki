@@ -16,15 +16,15 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 | Version | Support |
 | :------ | :------ |
 | 0.62    | _planned_ |
-| 0.61    | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) |
-| 0.60    | [0.0.2](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.2) |
+| 0.61    | [0.1.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) |
+| 0.60    | [0.0.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.2) |
 
 ## Supported Target Platforms
 
 | Platform | Status       |
 | :------- | :----------- |
-| Android  | As of [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7) |
-| iOS      | As of [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) |
+| Android  | Since [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7) |
+| iOS      | Since [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) |
 | macOS    | See [macOS v1](https://github.com/microsoft/react-native-test-app/projects/2) |
 | Windows  | See [Windows v1](https://github.com/microsoft/react-native-test-app/projects/3) |
 | Web      | Currently unplanned |
