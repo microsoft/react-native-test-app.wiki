@@ -5,10 +5,19 @@ For quick start instructions, please see [Quick Start](https://github.com/micros
 If you're looking to contribute directly to React Native Test App, see how to [set up the development environment here](https://github.com/microsoft/react-native-test-app#developing-react-native-test-app).
 
 > **Contents**
+> - [React Native Versions](#react-native-versions)
 > - [Supported Target Platforms](#supported-target-platforms)
 > - [Dependencies](#dependencies)
 > - [Folder Structures](#folder-structures)
 > - [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
+
+## React Native Versions
+
+| Version | Support |
+| :------ | :------ |
+| 0.62    | _planned_ |
+| 0.61    | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) |
+| 0.60    | [0.0.2](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.2) |
 
 ## Supported Target Platforms
 
