@@ -2,7 +2,7 @@
 > - [Properties](#properties)
 >   - [components](#components)
 >     - [[Android] Adding Fragments](#android-adding-fragments)
->     - [[iOS] Adding View Controllers](#ios-adding-view-controllers)
+>     - [[iOS, macOS] Adding View Controllers](#ios-macos-adding-view-controllers)
 >   - [resources](#resources)
 
 We use `app.json` to configure what gets bundled with the app and declare all the entry points on the home screen. The manifest must be bundled together with all your JS assets. It is usually found in `res/raw/` in the APK, and in `assets/` in the `.app` bundle.
@@ -86,9 +86,9 @@ public void onAttach(@NonNull Context context) {
 }
 ```
 
-##### [iOS] Adding View Controllers
+##### [iOS, macOS] Adding View Controllers
 
-On iOS, you can have native view controllers on the home screen by using their Objective-C names as app key (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
+On iOS/macOS, you can have native view controllers on the home screen by using their Objective-C names as app key (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
 
 ```js
 "components": [
@@ -127,6 +127,6 @@ Or you can declare platform specific resources using platform names as key:
 
 A path must be relative to the path of `app.json`, and can point to both a file or a directory.
 
-##### [iOS] Caveats
+##### [iOS, macOS] Caveats
 
 Every time you change this list, you must re-run `pod install` in order for CocoaPods to update the Xcode project.
