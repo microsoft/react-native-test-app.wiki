@@ -25,7 +25,7 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 | :------- | :----------- |
 | Android  | Since [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7) |
 | iOS      | Since [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) |
-| macOS    | See [macOS v1](https://github.com/microsoft/react-native-test-app/projects/2) |
+| macOS    | Since [v0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16) |
 | Windows  | See [Windows v1](https://github.com/microsoft/react-native-test-app/projects/3) |
 | Web      | Currently unplanned |
 
@@ -46,7 +46,7 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 
 ## Folder Structures
 
-We currently support the following project folder structures:
+While we try not to hard code any assumptions, we've only tested `react-native-test-app` with the following project folder structures:
 
 1. "Common" package folder structure where each platform has its own folder:
 
