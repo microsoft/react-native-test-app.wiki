@@ -8,6 +8,7 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 > - [React Native Versions](#react-native-versions)
 > - [Supported Target Platforms](#supported-target-platforms)
 > - [Dependencies](#dependencies)
+> - [Enable Flipper](#enable-flipper)
 > - [Folder Structures](#folder-structures)
 > - [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
 
@@ -15,7 +16,7 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 
 | Version | Support |
 | :------ | :------ |
-| 0.62    | _planned_ |
+| 0.62    | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11) |
 | 0.61    | [0.1.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) |
 | 0.60    | [0.0.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.2) |
 
@@ -43,6 +44,35 @@ If you're looking to contribute directly to React Native Test App, see how to [s
   - **[dev]** [Homebrew](https://brew.sh/)
 - **[dev]** [Node](https://nodejs.org/) 12 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
+
+## Enable Flipper
+
+If you're on React Native 0.62 or greater, you can enable [Flipper](https://fbflipper.com/) for a better debugging experience.
+
+### Android
+
+To enable Flipper on Android, define `FLIPPER_VERSION` in your `gradle.properties`. For React Native 0.62, the recommended version is 0.33.1.
+
+```ini
+# These properties are required to enable AndroidX for the test app.
+android.useAndroidX=true
+android.enableJetifier=true
+
+FLIPPER_VERSION=0.33.1  # <--- Add this line here
+```
+
+### iOS
+
+To enable Flipper on iOS, add `use_flipper!` to your `Podfile` just above `use_test_app!`.
+
+```ruby
+require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+workspace 'Example.xcworkspace'
+
+use_flipper!  # <--- Add this line here
+use_test_app!
+```
 
 ## Folder Structures
 
