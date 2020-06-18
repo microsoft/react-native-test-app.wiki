@@ -47,7 +47,7 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 
 ## Enable Flipper
 
-If you're on React Native 0.62 or greater, you can enable [Flipper](https://fbflipper.com/) for a better debugging experience.
+As of [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11), you can enable [Flipper](https://fbflipper.com/) if you're on React Native 0.62 or greater for a better debugging experience.
 
 ### Android
 
