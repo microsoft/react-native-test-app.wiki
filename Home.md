@@ -45,32 +45,38 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 - **[dev]** [Node](https://nodejs.org/) 12 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
-## Enable Flipper
+## Flipper
 
-As of [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11), you can enable [Flipper](https://fbflipper.com/) if you're on React Native 0.62 or greater for a better debugging experience.
+As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater for a better debugging experience.
 
 ### Android
 
-To enable Flipper on Android, define `FLIPPER_VERSION` in your `gradle.properties`. For React Native 0.62, the recommended version is 0.33.1.
+You can explicitly set a version or disable Flipper entirely by defining `FLIPPER_VERSION` in your `gradle.properties`:
 
 ```ini
 # These properties are required to enable AndroidX for the test app.
 android.useAndroidX=true
 android.enableJetifier=true
 
-FLIPPER_VERSION=0.33.1  # <--- Add this line here
+# To use Flipper 0.33.1:
+FLIPPER_VERSION=0.33.1
+
+# To disable Flipper:
+FLIPPER_VERSION=false
 ```
 
 ### iOS
 
-To enable Flipper on iOS, add `use_flipper!` to your `Podfile` just above `use_test_app!`.
+You can explicitly set a version or disable Flipper entirely by adding `use_flipper!` to your `Podfile` just above `use_test_app!`.
 
 ```ruby
 require_relative '../node_modules/react-native-test-app/test_app.rb'
 
 workspace 'Example.xcworkspace'
 
-use_flipper!  # <--- Add this line here
+# To disable Flipper:
+use_flipper!(false)
+
 use_test_app!
 ```
 
