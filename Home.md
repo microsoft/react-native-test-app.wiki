@@ -14,11 +14,15 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 
 ## React Native Versions
 
+Unless specified otherwise, `react-native-test-app` supports the following versions:
+
 | Version | Support |
 | :------ | :------ |
-| 0.62    | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11) |
-| 0.61    | [0.1.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) |
-| 0.60    | [0.0.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.2) |
+| master  | [#131](https://github.com/microsoft/react-native-test-app/pull/131) |
+| 0.63    | [#127](https://github.com/microsoft/react-native-test-app/pull/127) |
+| 0.62    | Since [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11) |
+| 0.61    | Since [0.1.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) |
+| 0.60    | Since [0.0.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.2) |
 
 ## Supported Target Platforms
 
