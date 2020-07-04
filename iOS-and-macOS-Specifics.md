@@ -1,11 +1,20 @@
 iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) and [v0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16), respectively.
 
 > **Contents**
+> - [Dependencies](#dependencies)
 > - [CocoaPods](#cocoapods)
 > - [Flipper (iOS only)](#flipper-ios-only)
 > - [Manifest (`app.json`)](#manifest-appjson)
 > - [Notifications](#notifications)
 > - [Supported URL Schemes](#supported-url-schemes)
+
+## Dependencies
+
+- [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 11.3 or later
+- [CocoaPods](https://cocoapods.org/)
+- **[dev]** [Homebrew](https://brew.sh/)
+- **[dev]** [Node](https://nodejs.org/) 12 LTS
+- **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
 ## CocoaPods
 
