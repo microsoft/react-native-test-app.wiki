@@ -88,6 +88,7 @@ See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-t
 - `ms-outlook`
 - `ms-sfb`
 - `msauth`
+- `msauthv2`
 - `msauthv3`
 
-Additional schemes can be added to [Info.plist](https://github.com/microsoft/react-native-test-app/blob/0.1.3/ios/ReactTestApp/Info.plist#L21).
+Additional schemes can be added to [Info.plist](https://github.com/microsoft/react-native-test-app/blob/3cba96d06462734459ffad086a60ad5b981b0534/ios/ReactTestApp/Info.plist#L30).
