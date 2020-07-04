@@ -8,7 +8,6 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 > - [React Native Versions](#react-native-versions)
 > - [Supported Target Platforms](#supported-target-platforms)
 > - [Dependencies](#dependencies)
-> - [Flipper](#flipper)
 > - [Folder Structures](#folder-structures)
 > - [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
 
