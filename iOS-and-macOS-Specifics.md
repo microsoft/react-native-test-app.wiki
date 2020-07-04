@@ -1,5 +1,8 @@
+iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) and [v0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16), respectively.
+
 > **Contents**
 > - [CocoaPods](#cocoapods)
+> - [Flipper (iOS only)](#flipper-ios-only)
 > - [Manifest (`app.json`)](#manifest-appjson)
 > - [Notifications](#notifications)
 > - [Supported URL Schemes](#supported-url-schemes)
@@ -26,6 +29,26 @@ use_test_app! do |target|
     pod 'Example-UITests', :path => '..'
   end
 end
+```
+
+## Flipper (iOS only)
+
+As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, follow the instructions below.
+
+You can explicitly set a version or disable Flipper entirely by adding `use_flipper!` to your `Podfile` just above `use_test_app!`.
+
+```ruby
+require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+workspace 'Example.xcworkspace'
+
+# To use Flipper 0.33.1:
+use_flipper!({ 'Flipper' => '~> 0.33.1' })
+
+# To disable Flipper, just pass `false` instead:
+#use_flipper!(false)
+
+use_test_app!
 ```
 
 ## Manifest (`app.json`)
