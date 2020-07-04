@@ -1,8 +1,19 @@
 Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7).
 
 > **Contents**
+> - [Dependencies](#dependencies)
 > - [Flipper](#flipper)
 > - [Manifest (`app.json`)](#manifest-appjson)
+
+## Dependencies
+
+- [Android Studio](https://developer.android.com/studio) 3.6 or later
+  - Android SDK Platform 29
+  - Android SDK Build-Tools 29.0.3
+  - To install the required SDKs, go into **Preferences** ❭ **Appearance &
+    Behavior** ❭ **System Settings** ❭ **Android SDK**.
+- **[dev]** [Node](https://nodejs.org/) 12 LTS
+- **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
 ## Flipper
 
