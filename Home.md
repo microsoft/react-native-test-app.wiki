@@ -49,44 +49,6 @@ Unless specified otherwise, `react-native-test-app` supports the following versi
 - **[dev]** [Node](https://nodejs.org/) 12 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
-## Flipper
-
-As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, follow the instructions below.
-
-### Android
-
-You can explicitly set a version or disable Flipper entirely by defining `FLIPPER_VERSION` in your `gradle.properties`:
-
-```ini
-# These properties are required to enable AndroidX for the test app.
-android.useAndroidX=true
-android.enableJetifier=true
-
-# To use Flipper 0.33.1:
-FLIPPER_VERSION=0.33.1
-
-# To disable Flipper, set it to `false` instead:
-#FLIPPER_VERSION=false
-```
-
-### iOS
-
-You can explicitly set a version or disable Flipper entirely by adding `use_flipper!` to your `Podfile` just above `use_test_app!`.
-
-```ruby
-require_relative '../node_modules/react-native-test-app/test_app.rb'
-
-workspace 'Example.xcworkspace'
-
-# To use Flipper 0.33.1:
-use_flipper!({ 'Flipper' => '~> 0.33.1' })
-
-# To disable Flipper, just pass `false` instead:
-#use_flipper!(false)
-
-use_test_app!
-```
-
 ## Folder Structures
 
 While we try not to hard code any assumptions, we've only tested `react-native-test-app` with the following project folder structures:
