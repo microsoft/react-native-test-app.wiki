@@ -2,6 +2,7 @@ Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-te
 
 > **Contents**
 > - [Dependencies](#dependencies)
+> - [Custom Application ID](#custom-application-id)
 > - [Flipper](#flipper)
 > - [Manifest (`app.json`)](#manifest-appjson)
 
@@ -14,6 +15,18 @@ Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-te
     Behavior** ❭ **System Settings** ❭ **Android SDK**.
 - **[dev]** [Node](https://nodejs.org/) 12 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
+
+## Custom Application ID
+
+As of [0.1.25](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.25), you can set your own [application ID](https://developer.android.com/studio/build/application-id) by defining `TEST_APP_IDENTIFIER` inside `gradle.properties`:
+
+```ini
+# These properties are required to enable AndroidX for the test app.
+android.useAndroidX=true
+android.enableJetifier=true
+
+TEST_APP_IDENTIFIER=com.contoso.MyTestApp
+```
 
 ## Flipper
 
