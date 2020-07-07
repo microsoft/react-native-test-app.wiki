@@ -3,6 +3,7 @@ iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-na
 > **Contents**
 > - [Dependencies](#dependencies)
 > - [CocoaPods](#cocoapods)
+> - [Custom Bundle Identifier](#custom-bundle-identifier)
 > - [Flipper (iOS only)](#flipper-ios-only)
 > - [Manifest (`app.json`)](#manifest-appjson)
 > - [Notifications](#notifications)
@@ -39,6 +40,20 @@ use_test_app! do |target|
   end
 end
 ```
+## Custom Bundle Identifier
+
+As of [0.1.25](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.25), you can set your own [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) by adding `test_app_bundle_identifier` to your `Podfile` somewhere before `use_test_app!`.
+
+```ruby
+require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+workspace 'Example.xcworkspace'
+
+test_app_bundle_identifier 'com.contoso.MyTestApp'
+
+use_test_app!
+```
+
 
 ## Flipper (iOS only)
 
