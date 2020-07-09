@@ -17,7 +17,7 @@ Unless specified otherwise, `react-native-test-app` supports the following versi
 
 | Version | Support |
 | :------ | :------ |
-| master  | Since [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15) |
+| master  | Since [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15) (see [instructions](Building-React-Native-From-Source)) |
 | 0.63    | Since [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15) |
 | 0.62    | Since [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11) |
 | 0.61    | Since [0.1.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) |
