@@ -13,25 +13,19 @@ If you're looking to contribute directly to React Native Test App, see how to [s
 
 ## React Native Versions
 
-Unless specified otherwise, `react-native-test-app` supports the following versions:
+Unless specified otherwise, `react-native-test-app` supports the following targets and versions:
 
-| Version | Support |
-| :------ | :------ |
-| master  | Since [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15) (see [instructions](Building-React-Native-From-Source)) |
-| 0.63    | Since [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15) |
-| 0.62    | Since [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11) |
-| 0.61    | Since [0.1.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) |
-| 0.60    | Since [0.0.x](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.2) |
+| Version | Android | iOS     | macOS   | Windows | Web     |
+| :------ | :------ | :------ | :------ | :------ | :------ |
+| master (see [instructions](Building-React-Native-From-Source)) | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | | |
+| 0.63    | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | | |
+| 0.62    | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11)+ | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11)+ | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11)+ | | |
+| 0.61    | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | | |
+| 0.60    | [0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7)+ | [0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5)+ | [0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16)+ | | |
 
-## Supported Target Platforms
+Support for Windows is currently in progress (see [Windows v1](https://github.com/microsoft/react-native-test-app/projects/3)).
 
-| Platform | Status       |
-| :------- | :----------- |
-| Android  | Since [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7) |
-| iOS      | Since [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) |
-| macOS    | Since [v0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16) |
-| Windows  | See [Windows v1](https://github.com/microsoft/react-native-test-app/projects/3) |
-| Web      | Currently unplanned |
+Support for web is currently unplanned.
 
 ## Dependencies
 
