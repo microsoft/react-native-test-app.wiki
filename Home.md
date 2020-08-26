@@ -18,8 +18,8 @@ Unless specified otherwise, `react-native-test-app` supports the following targe
 | Version | Android | iOS     | macOS   | Windows | Web     |
 | :------ | :------ | :------ | :------ | :------ | :------ |
 | master (see [instructions](Building-React-Native-From-Source)) | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | | |
-| 0.63    | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | | |
-| 0.62    | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11)+ | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11)+ | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11)+ | | |
+| 0.63    | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | [0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)+ | | | |
+| 0.62    | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11)+ | [0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11)+ | [0.1.37](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.37)+ | | |
 | 0.61    | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | | |
 | 0.60    | [0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7)+ | [0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5)+ | [0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16)+ | | |
 
