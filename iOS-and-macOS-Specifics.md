@@ -5,6 +5,7 @@ iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-na
 > - [CocoaPods](#cocoapods)
 > - [Custom Bundle Identifier](#custom-bundle-identifier)
 > - [Flipper (iOS only)](#flipper-ios-only)
+> - [Hermes (macOS only)](#hermes-macos-only)
 > - [Manifest (`app.json`)](#manifest-appjson)
 > - [Notifications](#notifications)
 > - [Supported URL Schemes](#supported-url-schemes)
@@ -72,6 +73,16 @@ use_flipper!({ 'Flipper' => '~> 0.33.1' })
 
 use_test_app!
 ```
+
+## Hermes (macOS only)
+
+As of [v0.1.38](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.38), you can enable Hermes with `react-native-macos@^0.62.0` by adding `hermes-engine-darwin` to your dependency:
+
+```sh
+yarn add hermes-engine-darwin@^0.4.3
+```
+
+Then run `pod install` in your `macos` folder to update the Xcode project. You should see a few new pods being added, including Hermes.
 
 ## Manifest (`app.json`)
 
