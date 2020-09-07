@@ -39,6 +39,12 @@ Support for web is currently unplanned.
   - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 11.3 or later
   - [CocoaPods](https://cocoapods.org/)
   - **[dev]** [Homebrew](https://brew.sh/)
+- **Windows**:
+  - Ensure that
+    [Developer Mode](https://docs.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development)
+    is turned on in Windows Settings app
+  - Install development dependencies as described in the
+    [React Native for Windows documentation](https://microsoft.github.io/react-native-windows/docs/rnw-dependencies)
 - **[dev]** [Node](https://nodejs.org/) 12 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
