@@ -84,6 +84,8 @@ yarn add hermes-engine-darwin@^0.4.3
 
 Then run `pod install` in your `macos` folder to update the Xcode project. You should see a few new pods being added, including Hermes.
 
+For more details, please refer to the [documentation](https://microsoft.github.io/react-native-windows/docs/hermes).
+
 ## Manifest (`app.json`)
 
 On iOS/macOS, you can have native view controllers on the home screen by using their Objective-C names when declaring components (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
