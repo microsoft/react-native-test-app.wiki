@@ -23,8 +23,6 @@ Unless specified otherwise, `react-native-test-app` supports the following targe
 | 0.61    | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | [0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0)+ | | |
 | 0.60    | [0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7)+ | [0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5)+ | [0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16)+ | | |
 
-Support for Windows is currently in progress (see [Windows v1](https://github.com/microsoft/react-native-test-app/projects/3)).
-
 Support for web is currently unplanned.
 
 ## Dependencies
