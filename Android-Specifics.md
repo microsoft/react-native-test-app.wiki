@@ -18,6 +18,8 @@ Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-te
 
 ## Custom Application ID
 
+**Deprecated:** _As of [0.2.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.2.7), this method has been deprecated. You should now set your identifier in the [manifest](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)#package) instead._
+
 As of [0.1.25](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.25), you can set your own [application ID](https://developer.android.com/studio/build/application-id) by defining `TEST_APP_IDENTIFIER` inside `gradle.properties`:
 
 ```ini
