@@ -4,6 +4,12 @@
 >     - [[Android] Adding Fragments](#android-adding-fragments)
 >     - [[iOS, macOS] Adding View Controllers](#ios-macos-adding-view-controllers)
 >   - [resources](#resources)
+>   - [android](#android)
+>     - [package](#package)
+>   - [ios](#ios)
+>     - [bundleIdentifier](#bundleidentifier)
+>   - [macos](#macos)
+>     - [bundleIdentifier](#bundleidentifier-1)
 
 We use `app.json` to configure what gets bundled with the app and declare all the entry points on the home screen. The manifest must be bundled together with all your JS assets. It is usually found in `res/raw/` in the APK, and in `assets/` in the `.app` bundle.
 
@@ -20,21 +26,38 @@ Example `app.json` file:
     }
   ],
   "resources": {
-    "ios": [
-      "dist/assets",
-      "dist/main.jsbundle"
-    ],
     "android": [
       "dist/res",
-      "dist/main.jsbundle"
+      "dist/main.android.jsbundle"
+    ],
+    "ios": [
+      "dist/assets",
+      "dist/main.ios.jsbundle"
+    ],
+    "macos": [
+      "dist/assets",
+      "dist/main.macos.jsbundle"
+    ],
+    "windows": [
+      "dist/assets",
+      "dist/main.windows.bundle"
     ]
+  },
+  "android": {
+    "package": "com.react.reacttestapp"
+  },
+  "ios": {
+    "bundleIdentifier": "com.react.ReactTestApp"
+  },
+  "macos": {
+    "bundleIdentifier": "com.react.ReactTestApp"
   }
 }
 ```
 
 ## Properties
 
-#### `components`
+### `components`
 
 All components that should be accessible from the home screen should be declared under this property. Each component must have `appKey` set, i.e. the name that you passed to `AppRegistry.registerComponent`.
 
@@ -59,7 +82,7 @@ For each entry, you can declare additional (optional) properties:
 ]
 ```
 
-##### [Android] Adding Fragments
+#### [Android] Adding Fragments
 
 On Android, you can add fragments to the home screen by using their fully qualified class names, e.g. `com.example.app.MyFragment`, as app key:
 
@@ -86,7 +109,7 @@ public void onAttach(@NonNull Context context) {
 }
 ```
 
-##### [iOS, macOS] Adding View Controllers
+#### [iOS, macOS] Adding View Controllers
 
 On iOS/macOS, you can have native view controllers on the home screen by using their Objective-C names as app key (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
 
@@ -99,7 +122,7 @@ On iOS/macOS, you can have native view controllers on the home screen by using t
 ]
 ```
 
-#### `resources`
+### `resources`
 
 Here you should declare all resources that should be bundled with the app. The property can be a list of paths to resources:
 
@@ -114,19 +137,55 @@ Or you can declare platform specific resources using platform names as key:
 
 ```js
 "resources": {
-  "ios": [
-    "dist/assets",
-    "dist/main.jsbundle"
-  ],
   "android": [
     "dist/res",
-    "dist/main.jsbundle"
+    "dist/main.android.jsbundle"
+  ],
+  "ios": [
+    "dist/assets",
+    "dist/main.ios.jsbundle"
+  ],
+  "macos": [
+    "dist/assets",
+    "dist/main.macos.jsbundle"
+  ],
+  "windows": [
+    "dist/assets",
+    "dist/main.windows.bundle"
   ]
 }
 ```
 
 A path must be relative to the path of `app.json`, and can point to both a file or a directory.
 
-##### [iOS, macOS] Caveats
+#### [iOS, macOS] Caveats
 
 Every time you change this list, you must re-run `pod install` in order for CocoaPods to update the Xcode project.
+
+#### [Windows] Caveats
+
+Every time you change this list, you must re-run `yarn install-windows-test-app` in order to update the Visual Studio project.
+
+### `android`
+
+Android specific properties go here.
+
+#### `package`
+
+Use this property to set the [application ID](https://developer.android.com/studio/build/application-id) of the APK. The value is set to `applicationId` in [`build.gradle`](https://github.com/microsoft/react-native-test-app/blob/0.2.7/android/app/build.gradle#L49).
+
+### `ios`
+
+iOS specific properties go here.
+
+#### `bundleIdentifier`
+
+Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. The value is set to `PRODUCT_BUNDLE_IDENTIFIER`.
+
+### `macos`
+
+macOS specific properties go here.
+
+#### `bundleIdentifier`
+
+Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. The value is set to `PRODUCT_BUNDLE_IDENTIFIER`.
