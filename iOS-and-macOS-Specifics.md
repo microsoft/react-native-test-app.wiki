@@ -43,6 +43,8 @@ end
 ```
 ## Custom Bundle Identifier
 
+**Deprecated:** _As of [0.2.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.2.7), this method has been deprecated. You should now set your identifier in the [manifest](Manifest-(app.json)#bundleidentifier) instead._
+
 As of [0.1.25](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.25), you can set your own [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) by adding `test_app_bundle_identifier` to your `Podfile` somewhere before `use_test_app!`.
 
 ```ruby
