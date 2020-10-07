@@ -8,8 +8,10 @@
 >     - [package](#package)
 >   - [ios](#ios)
 >     - [bundleIdentifier](#bundleidentifier)
+>     - [reactNativePath](#reactNativePath)
 >   - [macos](#macos)
 >     - [bundleIdentifier](#bundleidentifier-1)
+>     - [reactNativePath](#reactNativePath-1)
 
 We use `app.json` to configure what gets bundled with the app and declare all the entry points on the home screen. The manifest must be bundled together with all your JS assets. It is usually found in `res/raw/` in the APK, and in `assets/` in the `.app` bundle.
 
@@ -182,6 +184,10 @@ iOS specific properties go here.
 
 Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. The value is set to `PRODUCT_BUNDLE_IDENTIFIER`.
 
+#### `reactNativePath`
+
+Sets a custom path to React Native. Useful for when `require("react-native")` does not return the desired path.
+
 ### `macos`
 
 macOS specific properties go here.
@@ -189,3 +195,7 @@ macOS specific properties go here.
 #### `bundleIdentifier`
 
 Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. The value is set to `PRODUCT_BUNDLE_IDENTIFIER`.
+
+#### `reactNativePath`
+
+Sets a custom path to React Native for macOS. Useful for when `require("react-native-macos")` does not return the desired path.
