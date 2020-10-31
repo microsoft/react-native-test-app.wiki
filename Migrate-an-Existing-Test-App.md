@@ -57,7 +57,7 @@ Finally, change `settings.gradle` to the following (adjust the name and the path
 ```gradle
 rootProject.name='example'
 
-apply from: file("../node_modules/react-native-test-app/test-app.gradle")
+apply from: file('../node_modules/react-native-test-app/test-app.gradle')
 applyTestAppSettings(settings)
 ```
 
