@@ -27,7 +27,6 @@ if (
           ),
         },
       },
-      projectName: "Example"
     },
     reactNativePath: "node_modules/react-native-windows",
   };
