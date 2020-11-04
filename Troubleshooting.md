@@ -36,6 +36,33 @@ if (
 }
 ```
 
+## Failed to construct transformer : error : EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'
+
+This is a known issue in MSBuild (https://github.com/dotnet/msbuild/issues/5383). The workaround is to add this file to `blacklistRE` in `metro.config.js`:
+
+```js
+module.exports = {
+  resolver: {
+    blacklistRE: blacklist([
+      /node_modules\/.*\/node_modules\/react-native\/.*/,
+      /node_modules\/react-native-macos\/.*/,
+
+      // Workaround for `EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'`
+      // when building with `yarn windows --release`
+      /.*\.ProjectImports\.zip/,
+    ]),
+  },
+  transformer: {
+    getTransformOptions: async () => ({
+      transform: {
+        experimentalImportSupport: false,
+        inlineRequires: false,
+      },
+    }),
+  },
+};
+```
+
 ## Invalid `Podfile` file: undefined method `[]' for nil:NilClass
 
 This can occur if your package is iOS specific, i.e. it contains no `ios` folder with an Xcode project. `react-native config` cannot detect your package if this is missing. We can work around it by adding a dummy project to `react-native.config.js` at the root of the package:
