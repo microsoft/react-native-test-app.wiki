@@ -34,7 +34,7 @@ TEST_APP_IDENTIFIER=com.contoso.MyTestApp
 
 ## Detox
 
-As of Detox 17.x, follow the [Android setup guide](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md) until you get to step 3. Open your `android/build.gradle` and add this section:
+As of [Detox](https://github.com/wix/Detox) 17.x, follow the [Android setup guide](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md) until you get to step 3. Open your `android/build.gradle` and add this section:
 
 ```gradle
 allprojects {
