@@ -121,4 +121,4 @@ See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-t
 - `msauthv2`
 - `msauthv3`
 
-Additional schemes can be added to [Info.plist](https://github.com/microsoft/react-native-test-app/blob/3cba96d06462734459ffad086a60ad5b981b0534/ios/ReactTestApp/Info.plist#L30).
+Additional schemes can be added to [Info.plist](https://github.com/microsoft/react-native-test-app/blob/0.2.16/ios/ReactTestApp/Info.plist#L30).
