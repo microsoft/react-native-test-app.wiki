@@ -52,7 +52,7 @@ allprojects {
                 }
             }
 
-            androidExtension.sourceSets.androidTest.java.srcDirs += <path to DetoxTest.java>
+            androidExtension.sourceSets.androidTest.java.srcDirs += <path to DetoxTest class>
 
             project.dependencies {
                 androidTestImplementation('com.wix:detox:+')
@@ -62,7 +62,7 @@ allprojects {
 }
 ```
 
-Remember to add the path to the `DetoxTest.java` class you created in [step 5](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md#5-create-a-detox-test-class).
+Replace the path to the source set that includes the `DetoxTest.java` class you created in [step 5](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md#5-create-a-detox-test-class). If your `build.gradle` is in `example/android` and the class is stored in `example/android/app/src/androidTest/java/com/microsoft/reacttestapp/DetoxTest.java`, you should use `"$rootDir/app/src/androidTest/java"`.
 
 ## Flipper
 
