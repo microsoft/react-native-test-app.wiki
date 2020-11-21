@@ -3,8 +3,10 @@ Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-te
 > **Contents**
 > - [Dependencies](#dependencies)
 > - [Custom Application ID](#custom-application-id)
+> - [Detox](#detox)
 > - [Flipper](#flipper)
 > - [Manifest (`app.json`)](#manifest-appjson)
+> - [SigningConfig](#signingconfig)
 
 ## Dependencies
 
@@ -29,6 +31,38 @@ android.enableJetifier=true
 
 TEST_APP_IDENTIFIER=com.contoso.MyTestApp
 ```
+
+## Detox
+
+As of Detox 17.x, follow the [Android setup guide](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md) until you get to step 3. Open `android/build.gradle` and this section:
+
+```gradle
+allprojects {
+    repositories {
+        maven {
+            url("$rootDir/../../node_modules/detox/Detox-android")
+        }
+    }
+    afterEvaluate { project ->
+        def androidExtension = project.extensions.findByName('android')
+        if (androidExtension != null && project.name == 'app') {
+            androidExtension.defaultConfig {
+                ndk {
+                    abiFilters 'arm64-v8a', 'x86', 'x86_64'
+                }
+            }
+
+            androidExtension.sourceSets.androidTest.java.srcDirs += <path to DetoxTest.java>
+
+            project.dependencies {
+                androidTestImplementation('com.wix:detox:+')
+            }
+        }
+    }
+}
+```
+
+Remember to add the path to the `DetoxTest.java` class you created in [step 5](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md#5-create-a-detox-test-class).
 
 ## Flipper
 
@@ -70,5 +104,30 @@ public void onAttach(@NonNull Context context) {
     ReactNativeHost reactNativeHost = (ReactNativeHost)
         context.getSystemService("service:reactNativeHostService");
     ReactInstanceManager reactInstanceManager = reactNativeHost.getReactInstanceManager();
+}
+```
+
+## SigningConfig
+
+You can add signing configurations by retrieving the `android` extension, e.g.:
+
+```gradle
+allprojects {
+    afterEvaluate { project ->
+        def androidExtension = project.extensions.findByName('android')
+        if (androidExtension != null && project.name == 'app') {
+            androidExtension.signingConfigs {
+                test {
+                    storeFile file('debug.keystore')
+                    storePassword 'android'
+                    keyAlias 'androidDebugKey'
+                    keyPassword 'android'
+                }
+            }
+
+            androidExtension.buildTypes.release.signingConfig = androidExtension.signingConfigs.test
+            androidExtension.testBuildType = 'release'
+        }
+    }
 }
 ```
