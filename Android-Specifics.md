@@ -34,7 +34,7 @@ TEST_APP_IDENTIFIER=com.contoso.MyTestApp
 
 ## Detox
 
-As of Detox 17.x, follow the [Android setup guide](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md) until you get to step 3. Open `android/build.gradle` and this section:
+As of Detox 17.x, follow the [Android setup guide](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md) until you get to step 3. Open your `android/build.gradle` and add this section:
 
 ```gradle
 allprojects {
@@ -63,6 +63,8 @@ allprojects {
 ```
 
 Replace the path to the source set that includes the `DetoxTest.java` class you created in [step 5](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md#5-create-a-detox-test-class). If your `build.gradle` is in `example/android` and the class is stored in `example/android/app/src/androidTest/java/com/microsoft/reacttestapp/DetoxTest.java`, you should use `"$rootDir/app/src/androidTest/java"`.
+
+You can skip steps 4, 6-8.
 
 ## Flipper
 
