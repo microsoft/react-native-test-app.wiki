@@ -52,7 +52,7 @@ allprojects {
                 }
             }
 
-            androidExtension.sourceSets.androidTest.java.srcDirs += <path to DetoxTest class>
+            androidExtension.sourceSets.androidTest.java.srcDirs += <path to source set with DetoxTest class>
 
             project.dependencies {
                 androidTestImplementation('com.wix:detox:+')
