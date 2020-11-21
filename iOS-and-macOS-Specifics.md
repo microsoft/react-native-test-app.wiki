@@ -12,7 +12,7 @@ iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-na
 
 ## Dependencies
 
-- [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 11.3 or later
+- [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 12 or later
 - [CocoaPods](https://cocoapods.org/)
 - **[dev]** [Homebrew](https://brew.sh/)
 - **[dev]** [Node](https://nodejs.org/) 12 LTS
@@ -41,6 +41,7 @@ use_test_app! do |target|
   end
 end
 ```
+
 ## Custom Bundle Identifier
 
 **Deprecated:** _As of [0.2.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.2.7), this method has been deprecated. You should now set your identifier in the [manifest](Manifest-(app.json)#bundleidentifier) instead._
@@ -56,7 +57,6 @@ test_app_bundle_identifier 'com.contoso.MyTestApp'
 
 use_test_app!
 ```
-
 
 ## Flipper (iOS only)
 
