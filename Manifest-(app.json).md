@@ -75,11 +75,15 @@ For each entry, you can declare additional (optional) properties:
     // The app key passed to `AppRegistry.registerComponent()`
     "appKey": "Example",
 
-    // Name to be displayed on home screen
+    // [Optional] Name to be displayed on home screen
     "displayName": "App",
 
-    // Properties that should be passed to your component
+    // [Optional] Properties that should be passed to your component
     "initialProperties": {}
+
+    // [Optional] The style in which to present your component.
+    // Valid values are: "modal"
+    "presentationStyle": ""
   }
 ]
 ```
