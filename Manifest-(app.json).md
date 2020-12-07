@@ -79,7 +79,7 @@ For each entry, you can declare additional (optional) properties:
     "displayName": "App",
 
     // [Optional] Properties that should be passed to your component
-    "initialProperties": {}
+    "initialProperties": {},
 
     // [Optional] The style in which to present your component.
     // Valid values are: "modal"
