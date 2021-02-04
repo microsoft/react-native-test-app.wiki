@@ -4,7 +4,7 @@ Please make sure you've installed everything listed under [prerequisites for And
 
 ## Building From Source
 
-Point your `package.json` to `react-native`'s master branch and make sure your dev dependencies also match. You can find the specific versions in `react-native`s [`package.json`](https://github.com/facebook/react-native/blob/master/package.json). At the time of writing, you'd would make the following changes:
+Point your `package.json` to `react-native`'s master branch and make sure your dev dependencies also match. You can find the specific versions in `react-native`s [`package.json`](https://github.com/facebook/react-native/blob/master/package.json). At the time of writing, you would make the following changes:
 
 ```diff
 diff --git a/example/package.json b/example/package.json
