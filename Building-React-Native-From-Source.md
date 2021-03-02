@@ -29,6 +29,17 @@ index e16f729..f6aa424 100644
  }
 ```
 
+In your `gradle.properties`, uncomment the `ANDROID_NDK_VERSION` line:
+
+```gradle
+# These properties are required to enable AndroidX for the test app.
+android.useAndroidX=true
+android.enableJetifier=true
+
+# Uncomment the line below if building react-native from source
+ANDROID_NDK_VERSION=20.1.5948944
+```
+
 Finally, perform the steps you normally would to build the test apps:
 
 ```sh
