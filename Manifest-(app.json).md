@@ -12,6 +12,8 @@
 >   - [macos](#macos)
 >     - [bundleIdentifier](#bundleidentifier-1)
 >     - [reactNativePath](#reactNativePath-1)
+>   - [windows](#windows)
+>     - [appxManifest](#appxmanifest)
 
 We use `app.json` to configure what gets bundled with the app and declare all the entry points on the home screen. The manifest must be bundled together with all your JS assets. It is usually found in `res/raw/` in the APK, and in `assets/` in the `.app` bundle.
 
@@ -53,6 +55,9 @@ Example `app.json` file:
   },
   "macos": {
     "bundleIdentifier": "com.react.ReactTestApp"
+  },
+  "windows": {
+    "appxManifest": "windows/Package.appxmanifest"
   }
 }
 ```
@@ -203,3 +208,11 @@ Use this property to set the [bundle identifier](https://developer.apple.com/doc
 #### `reactNativePath`
 
 Sets a custom path to React Native for macOS. Useful for when `require("react-native-macos")` does not return the desired path.
+
+### `windows`
+
+Windows specific properties go here.
+
+#### `appxManifest`
+
+Sets the path to your [app package manifest](https://docs.microsoft.com/en-us/uwp/schemas/appxpackage/appx-package-manifest). If none is set, a default manifest will be provided. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
