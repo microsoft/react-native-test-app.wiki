@@ -4,6 +4,7 @@ iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-na
 > - [Dependencies](#dependencies)
 > - [CocoaPods](#cocoapods)
 > - [Custom Bundle Identifier](#custom-bundle-identifier)
+> - [Extra Resources](#extra-resources)
 > - [Flipper (iOS only)](#flipper-ios-only)
 > - [Hermes](#hermes)
 > - [Manifest (`app.json`)](#manifest-appjson)
@@ -56,6 +57,44 @@ workspace 'Example.xcworkspace'
 test_app_bundle_identifier 'com.contoso.MyTestApp'
 
 use_test_app!
+```
+
+## Extra Resources
+
+Since `react-native-test-app` generates the Xcode project for you, you cannot add resources directly to the project. You can, however, add resources to a Podspec, then add the Podspec to your project.
+
+Example:
+
+```ruby
+# AwesomeResources.podspec
+Pod::Spec.new do |s|
+  s.name             = 'AwesomeResources'
+  s.version          = '0.0.1-dev'
+  s.author           = { 'Douglas Quaid' => 'douglas@contoso.com' }
+  s.license          = 'MIT'
+  s.homepage         = 'https://github.com/microsoft/react-native-test-app#react-native-test-app'
+  s.source           = { :git => 'https://github.com/microsoft/react-native-test-app.git' }
+  s.summary          = 'Resources for AwesomeApp'
+  s.resource_bundles = {
+    'AwesomeApp' => [
+      'iOS/**/*.{png,storyboard,lproj,xib}',
+      'shared/Assets.xcassets'
+    ]
+  }
+end
+```
+
+Add the Podspec to your `Podfile`:
+
+```ruby
+# Podfile
+require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+use_test_app! do |target|
+  target.app do
+    pod 'AwesomeResources', :path => '.'
+  end
+end
 ```
 
 ## Flipper (iOS only)
