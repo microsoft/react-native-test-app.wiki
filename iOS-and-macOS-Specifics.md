@@ -154,10 +154,12 @@ On iOS/macOS, you can have native view controllers on the home screen by using t
 
 Notifications are fired for the following events:
 
-| Notification | Event |
-| :----------- | :---- |
-| `@"ReactTestAppDidInitializeNotification"` | `RCTBridge` has been successfully instantiated |
-| `@"ReactTestAppSceneDidOpenURLNotification"` | `UISceneDelegate.scene(_:openURLContexts:)` |
+| Notification                                           | Event                                                                 |
+| :----------------------------------------------------- | :-------------------------------------------------------------------- |
+| `@"ReactTestAppDidInitializeNotification"`             | `AppDelegate.application(_:didFinishLaunchingWithOptions:)` is called |
+| `@"ReactTestAppDidInitializeReactNativeNotification"`  | `RCTBridge` has been successfully instantiated                        |
+| `@"ReactTestAppSceneDidOpenURLNotification"`           | `UISceneDelegate.scene(_:openURLContexts:)` is called                 |
+| `@"ReactTestAppWillInitializeReactNativeNotification"` | A `RCTBridge` is about to be instantiated                             |
 
 See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-test-app/blob/0.1.3/ios/ReactTestApp/Public/ReactTestApp-DevSupport.h) for the string literals that are used.
 
