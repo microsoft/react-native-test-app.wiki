@@ -161,7 +161,7 @@ Notifications are fired for the following events:
 | `@"ReactTestAppSceneDidOpenURLNotification"`           | `UISceneDelegate.scene(_:openURLContexts:)` is called                 |
 | `@"ReactTestAppWillInitializeReactNativeNotification"` | A `RCTBridge` is about to be instantiated                             |
 
-See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-test-app/blob/0.1.3/ios/ReactTestApp/Public/ReactTestApp-DevSupport.h) for the string literals that are used.
+See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-test-app/blob/0.4.0/ios/ReactTestApp/Public/ReactTestApp-DevSupport.h) for the string literals that are used.
 
 ## Supported URL Schemes
 
