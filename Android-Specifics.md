@@ -10,9 +10,9 @@ Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-te
 
 ## Dependencies
 
-- [Android Studio](https://developer.android.com/studio) 3.6 or later
+- [Android Studio](https://developer.android.com/studio) 4.2 or later
   - Android SDK Platform 29
-  - Android SDK Build-Tools 29.0.3
+  - Android SDK Build-Tools 30.0.3
   - To install the required SDKs, go into **Preferences** ❭ **Appearance &
     Behavior** ❭ **System Settings** ❭ **Android SDK**.
 - **[dev]** [Node](https://nodejs.org/) 12 LTS
