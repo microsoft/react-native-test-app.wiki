@@ -1,3 +1,7 @@
+- [Error: project.projectFile invalid. Error: No app project file found, please specify in react-native.config.](#error-projectprojectfile-invalid-error-no-app-project-file-found-please-specify-in-react-nativeconfig)
+- [Failed to construct transformer : error : EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'](#failed-to-construct-transformer--error--ebusy-resource-busy-or-locked-open-msbuildprojectimportszip)
+- [Invalid `Podfile` file: undefined method `[]' for nil:NilClass](#invalid-podfile-file-undefined-method--for-nilnilclass)
+
 ## Error: project.projectFile invalid. Error: No app project file found, please specify in react-native.config.
 
 On `react-native-windows` 0.63, autolinking seems to no longer respect the `--sln` flag. We can work around this by manually specifying the project path:
