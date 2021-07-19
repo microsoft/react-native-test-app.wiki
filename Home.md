@@ -1,15 +1,31 @@
-### Welcome to the React Native Test App wiki!
+# Welcome to the React Native Test App wiki!
 
 For quick start instructions, please see [Quick Start](https://github.com/microsoft/react-native-test-app#quick-start).
 
-If you're looking to contribute directly to React Native Test App, see how to [set up the development environment here](https://github.com/microsoft/react-native-test-app#developing-react-native-test-app).
+If you're looking to contribute directly to React Native Test App, have a look at our [contribution guide](https://github.com/microsoft/react-native-test-app/blob/trunk/CONTRIBUTING.md).
 
 > **Contents**
+> - [Motivation](#motivation)
 > - [React Native Versions](#react-native-versions)
 > - [Supported Target Platforms](#supported-target-platforms)
 > - [Dependencies](#dependencies)
 > - [Folder Structures](#folder-structures)
 > - [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
+
+## Motivation
+
+Many of us have been there. We create a new React Native project with `react-native init`, write a few test screens for our library, and everything is seemingly fine and dandy. Until some time later, when a new version of React Native gets published. "Awesome!", you think, but when you try to upgrade to the latest version, something doesn't work. You need to look at [React Native Upgrade Helper](https://react-native-community.github.io/upgrade-helper/) and comb through all the files that need to be changed. Eventually, you get it working and everything is fine again. Then a new version of Xcode or iOS comes out, or a new version of Gradle is required, and things stop working again. If you're lucky, you get to do this N number of times for all the projects you maintain.
+
+`react-native-test-app` aims to take away a lot of these pains.
+
+- We want to make it easy to get started. `react-native-test-app` should provide everything needed to get a cross-platform project set up and running in no time.
+- We want to make it easy to upgrade and downgrade React Native without having to deal with project files for every supported platform. Just change the version numbers in `package.json`, and reinstall the dependencies.
+  - So you can quickly switch between versions of React Native to test compatibility or reproduce difficult bugs.
+  - So your next React Native upgrade is a lot more painless. Especially if you have to repeat the same process in a lot of projects.
+- We want to make it easy to add support for and maintain additional platforms, such as macOS or Windows, without requiring the domain knowledge to do so.
+- We want to give you a consistent developer experience across all the projects you maintain.
+
+You can find the full design document in [the sidebar](https://github.com/microsoft/react-native-test-app/wiki/Design).
 
 ## React Native Versions
 
