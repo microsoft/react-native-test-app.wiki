@@ -1,4 +1,4 @@
-This RFC was submitted to [React Native: Discussions and Proposals](https://github.com/react-native-community/discussions-and-proposals/pull/204).
+> This RFC was submitted to [React Native: Discussions and Proposals](https://github.com/react-native-community/discussions-and-proposals/pull/204).
 
 ---
 title: React Native Test App as a Package
