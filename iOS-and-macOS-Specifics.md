@@ -1,15 +1,15 @@
-iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) and [v0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16), respectively.
+> iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) and [v0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16), respectively.
 
-> **Contents**
-> - [Dependencies](#dependencies)
-> - [CocoaPods](#cocoapods)
-> - [Custom Bundle Identifier](#custom-bundle-identifier)
-> - [Extra Resources](#extra-resources)
-> - [Flipper (iOS only)](#flipper-ios-only)
-> - [Hermes](#hermes)
-> - [Manifest (`app.json`)](#manifest-appjson)
-> - [Notifications](#notifications)
-> - [Supported URL Schemes](#supported-url-schemes)
+**Contents**
+- [Dependencies](#dependencies)
+- [CocoaPods](#cocoapods)
+- [Custom Bundle Identifier](#custom-bundle-identifier)
+- [Extra Resources](#extra-resources)
+- [Flipper (iOS only)](#flipper-ios-only)
+- [Hermes](#hermes)
+- [Manifest (`app.json`)](#manifest-appjson)
+- [Notifications](#notifications)
+- [Supported URL Schemes](#supported-url-schemes)
 
 ## Dependencies
 
