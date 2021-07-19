@@ -1,12 +1,12 @@
-Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7).
+> Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7).
 
-> **Contents**
-> - [Dependencies](#dependencies)
-> - [Custom Application ID](#custom-application-id)
-> - [Detox](#detox)
-> - [Flipper](#flipper)
-> - [Manifest (`app.json`)](#manifest-appjson)
-> - [SigningConfig](#signingconfig)
+**Contents**
+- [Dependencies](#dependencies)
+- [Custom Application ID](#custom-application-id)
+- [Detox](#detox)
+- [Flipper](#flipper)
+- [Manifest (`app.json`)](#manifest-appjson)
+- [SigningConfig](#signingconfig)
 
 ## Dependencies
 
