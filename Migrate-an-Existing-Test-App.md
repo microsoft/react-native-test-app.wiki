@@ -1,8 +1,8 @@
-> **Contents**
-> - [Add/Edit the Manifest](#addedit-the-manifest)
-> - [Android](#android)
-> - [iOS](#ios)
-> - [macOS](#macos)
+**Contents**
+- [Add/Edit the Manifest](#addedit-the-manifest)
+- [Android](#android)
+- [iOS](#ios)
+- [macOS](#macos)
 
 ## Add/Edit the Manifest
 
