@@ -1,106 +1,111 @@
 **Contents**
-- [Add/Edit the Manifest](#addedit-the-manifest)
-- [Android](#android)
-- [iOS](#ios)
-- [macOS](#macos)
+1. [Before We Start](#before-we-start)
+3. [Initialize a New Test App](#initialize-a-new-test-app)
+3. [Copy Files from Existing Test App](#copy-files-from-existing-test-app)
+4. [Configure the Test App](#configure-the-test-app)
+5. [Building the Test App](#building-the-test-app)
+6. [Further Reading](#further-reading)
+7. [Known Issues](#known-issues)
 
-## Add/Edit the Manifest
+## Before We Start
 
-If it doesn't already exist, create `app.json` at the root of your project.
+This easiest way to migrate an existing test app is to generate a new one with `react-native-test-app`, and move your code over one file at a time. To make this a little easier to follow, we'll be using [`react-native-webview`](https://github.com/react-native-webview/react-native-webview) as an example.
 
-```json
-{
-  "name": "Example",
-  "displayName": "Example",
-  "components": [
-    {
-      "appKey": "Example",
-      "displayName": "App"
-    }
-  ],
-  "resources": [
-    "dist/res",
-    "dist/main.jsbundle"
-  ]
-}
+If you prefer to skip right to the end, you can find the full PR here: [react-native-webview/react-native-webview#2148](https://github.com/react-native-webview/react-native-webview/pull/2148).
+
+## Initialize a New Test App
+
+Starting with a fresh clone of `react-native-webview`:
+
+1. First, we need to move the current example app out of the way
+   ```sh
+   mv example example-prev
+   ```
+2. Add `react-native-test-app` as a dev dependency
+   ```sh
+   yarn add react-native-test-app --dev
+   ```
+3. Initialize a new test app
+   ```sh
+   yarn init-test-app
+   # ✔ What is the name of your test app? … WebviewExample
+   # ✔ Which platforms do you need test apps for? › Android, iOS, macOS, Windows
+   # ✔ Where should we create the new project? … example
+   ```
+   Here you should pick the platforms that you do support. You can always add more platform later using `configure-test-app`.
+
+## Copy Files from Existing Test App
+
+This is going to vary from project to project. For `react-native-webview`, we needed the following files:
+
+```sh
+rm App.js
+cp -R ../example-prev/App.tsx .
+cp -R ../example-prev/assets .
+cp -R ../example-prev/examples .
 ```
 
-For more details, see [Manifest (app.json)](Manifest-(app.json)).
+## Configure the Test App
 
-## Android
+First, make sure that your component is added to `package.json`. The easiest way to do that is to add a file reference. If you're using workspaces, you can use [workspace ranges](https://yarnpkg.com/features/workspaces#workspace-ranges-workspace) instead.
 
-Keep the following files:
-
-```
-android
-├── gradle
-│   └── wrapper
-│       ├── gradle-wrapper.jar
-│       └── gradle-wrapper.properties
-├── gradle.properties
-├── gradlew
-├── gradlew.bat
-└── settings.gradle
+```diff
+     "react": "16.11.0",
+     "react-native": "0.62.3",
+     "react-native-macos": "^0.62.0",
++    "react-native-webview": "../",
+     "react-native-windows": "^0.62.0"
+   },
+   "devDependencies": {
 ```
 
-Enable [Jetpack](https://developer.android.com/jetpack) and [AndroidX](https://developer.android.com/jetpack/androidx) in `gradle.properties`:
+Next, we need to open `app.json` and declare all the components that are available.
 
-```
-android.useAndroidX=true
-android.enableJetifier=true
-```
-
-Take a look at [Android Specifics](Android-Specifics) to further customize the test app.
-
-Finally, change `settings.gradle` to the following (adjust the name and the path to `test-app.gradle` accordingly):
-
-```gradle
-rootProject.name='example'
-
-apply from: file('../node_modules/react-native-test-app/test-app.gradle')
-applyTestAppSettings(settings)
+```diff
+   "name": "WebviewExample",
+   "displayName": "WebviewExample",
+   "components": [
++    {
++      "appKey": "WebviewExample",
++      "displayName": "WebviewExample"
++    }
+   ],
+   "resources": {
+     "android": [
 ```
 
-## iOS
+`appKey` is the first argument you pass to `AppRegistry.registerComponent("WebviewExample", ...)`. Adding an entry for every `AppRegistry.registerComponent()` call you have is a good start. You can also add the same app key, but with different initial properties. You can read more about that and other things you can configure in [Manifest (app.json)](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)).
 
-Keep the following files:
+## Building the Test App
 
-```
-ios
-├── Podfile
-└── Podfile.lock
-```
+Now we should be good to go:
 
-Change `Podfile` to the following (adjust the workspace name and the path to `test_app.rb` accordingly):
+1. Install npm dependencies
+   ```sh
+   yarn
+   ```
+2. Build and run the test app
+   ```sh
+   pod install --project-directory=ios
+   yarn ios
+   ```
+3. While the app is building, you should start the dev server in a new terminal
+   ```sh
+   yarn start
+   ```
 
-```ruby
-require_relative '../node_modules/react-native-test-app/test_app.rb'
+If you want to start the test app for other platforms, have a look at [Quick Start](https://github.com/microsoft/react-native-test-app#quick-start).
 
-workspace 'Example.xcworkspace'
+## Further Reading
 
-use_test_app!
-```
+All configuration of the test app is done via `app.json` (otherwise known as the manifest). You can learn more about that in [Manifest (app.json)](https://github.com/microsoft/react-native-test-app/wiki/Manifest-%28app.json%29).
 
-If you need to further customize the test app or additional pods, please see [iOS and macOS Specifics](iOS-and-macOS-Specifics).
+Additionally, you can find platform specific documentation below:
 
-## macOS
+- [Android](https://github.com/microsoft/react-native-test-app/wiki/Android-Specifics)
+- [iOS/macOS](https://github.com/microsoft/react-native-test-app/wiki/iOS-and-macOS-Specifics)
+- [Windows](https://github.com/microsoft/react-native-test-app/wiki/Windows-Specifics)
 
-Keep the following files:
+## Known Issues
 
-```
-macos
-├── Podfile
-└── Podfile.lock
-```
-
-Change `Podfile` to the following (adjust the workspace name and the path to `test_app.rb` accordingly):
-
-```ruby
-require_relative '../node_modules/react-native-test-app/macos/test_app.rb'
-
-workspace 'Example.xcworkspace'
-
-use_test_app!
-```
-
-If you need to further customize the test app or additional pods, please see [iOS and macOS Specifics](iOS-and-macOS-Specifics).
+For a list of known issues and workarounds, please see [Troubleshooting](https://github.com/microsoft/react-native-test-app/wiki/Troubleshooting).
