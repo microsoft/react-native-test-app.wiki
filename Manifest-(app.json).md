@@ -133,6 +133,12 @@ On iOS/macOS, you can have native view controllers on the home screen by using t
 ]
 ```
 
+The view controller must implement an initializer that accepts a `RCTBridge` instance:
+
+```objc
+- (nonnull instancetype)initWithBridge:(nonnull RCTBridge *)bridge NS_DESIGNATED_INITIALIZER;
+```
+
 ### `resources`
 
 Here you should declare all resources that should be bundled with the app. The property can be a list of paths to resources:
