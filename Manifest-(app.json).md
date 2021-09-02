@@ -136,7 +136,7 @@ On iOS/macOS, you can have native view controllers on the home screen by using t
 The view controller must implement an initializer that accepts a `RCTBridge` instance:
 
 ```objc
-- (nonnull instancetype)initWithBridge:(nonnull RCTBridge *)bridge NS_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)initWithBridge:(nonnull RCTBridge *)bridge;
 ```
 
 ### `resources`
