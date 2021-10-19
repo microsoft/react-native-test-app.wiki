@@ -67,7 +67,6 @@ Example `app.json` file:
 <table>
 <tr>
 <td valign='baseline'><a name="components" /><code>components</code></td>
-<td valign='baseline'></td>
 <td>
 
 All components that should be accessible from the home screen should be declared under this property. Each component must have `appKey` set, i.e. the name that you passed to `AppRegistry.registerComponent`.
@@ -148,7 +147,6 @@ The view controller must implement an initializer that accepts a `RCTBridge` ins
 
 <tr>
 <td valign='baseline'><a name="resources" /><code>resources</code></td>
-<td valign='baseline'></td>
 <td>
 
 Here you should declare all resources that should be bundled with the app. The property can be a list of paths to resources:
@@ -198,12 +196,10 @@ Every time you change this list, you must re-run `yarn install-windows-test-app`
 <!-- Android -->
 <tr>
 <td valign='baseline'><a name="android" /><code>android</code></td>
-<td valign='baseline'></td>
 <td>Android specific properties go here.</td>
 </tr>
 <tr>
-<td valign='baseline'></td>
-<td valign='baseline'><a name="android.package" /><code>package</code></td>
+<td valign='baseline'><a name="android.package" /><code>.package</code></td>
 <td>
 
 Use this property to set the [application ID](https://developer.android.com/studio/build/application-id) of the APK. The value is set to `applicationId` in [`build.gradle`](https://github.com/microsoft/react-native-test-app/blob/0.2.7/android/app/build.gradle#L49).
@@ -213,12 +209,10 @@ Use this property to set the [application ID](https://developer.android.com/stud
 <!-- iOS -->
 <tr>
 <td valign='baseline'><a name="ios" /><code>ios</code></td>
-<td valign='baseline'></td>
 <td>iOS specific properties go here.</td>
 </tr>
 <tr>
-<td valign='baseline'></td>
-<td valign='baseline'><a name="ios.bundleIdentifier" /><code>bundleIdentifier</code></td>
+<td valign='baseline'><a name="ios.bundleIdentifier" /><code>.bundleIdentifier</code></td>
 <td>
 
 Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. The value is set to `PRODUCT_BUNDLE_IDENTIFIER`.
@@ -226,8 +220,7 @@ Use this property to set the [bundle identifier](https://developer.apple.com/doc
 </td>
 </tr>
 <tr>
-<td valign='baseline'></td>
-<td valign='baseline'><a name="ios.reactNativePath" /><code>reactNativePath</code></td>
+<td valign='baseline'><a name="ios.reactNativePath" /><code>.reactNativePath</code></td>
 <td>
 
 Sets a custom path to React Native. Useful for when `require("react-native")` does not return the desired path.
@@ -237,12 +230,10 @@ Sets a custom path to React Native. Useful for when `require("react-native")` do
 <!-- macOS -->
 <tr>
 <td valign='baseline'><a name="macos" /><code>macos</code></td>
-<td valign='baseline'></td>
 <td>macOS specific properties go here.</td>
 </tr>
 <tr>
-<td valign='baseline'></td>
-<td valign='baseline'><a name="macos.bundleIdentifier" /><code>bundleIdentifier</code></td>
+<td valign='baseline'><a name="macos.bundleIdentifier" /><code>.bundleIdentifier</code></td>
 <td>
 
 Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. The value is set to `PRODUCT_BUNDLE_IDENTIFIER`.
@@ -251,8 +242,7 @@ Use this property to set the [bundle identifier](https://developer.apple.com/doc
 </tr>
 
 <tr>
-<td valign='baseline'></td>
-<td valign='baseline'><a name="macos.reactNativePath" /><code>reactNativePath</code></td>
+<td valign='baseline'><a name="macos.reactNativePath" /><code>.reactNativePath</code></td>
 <td>
 
 Sets a custom path to React Native for macOS. Useful for when `require("react-native-macos")` does not return the desired path.
@@ -262,12 +252,10 @@ Sets a custom path to React Native for macOS. Useful for when `require("react-na
 <!-- Windows -->
 <tr>
 <td valign='baseline'><a name="windows" /><code>windows</code></td>
-<td valign='baseline'></td>
 <td>Windows specific properties go here.</td>
 </tr>
 <tr>
-<td valign='baseline'></td>
-<td valign='baseline'><a name="windows.appxManifest" /><code>appxManifest</code></td>
+<td valign='baseline'><a name="windows.appxManifest" /><code>.appxManifest</code></td>
 <td>
 
 Sets the path to your [app package manifest](https://docs.microsoft.com/en-us/uwp/schemas/appxpackage/appx-package-manifest). If none is set, a default manifest will be provided. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
@@ -276,8 +264,7 @@ Sets the path to your [app package manifest](https://docs.microsoft.com/en-us/uw
 </tr>
 
 <tr>
-<td valign='baseline'></td>
-<td valign='baseline'></td>
+<td></td>
 <td></td>
 </tr>
 </table>
