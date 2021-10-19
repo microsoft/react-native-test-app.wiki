@@ -8,9 +8,15 @@
     - [package](#android.package)
   - [ios](#ios)
     - [bundleIdentifier](#ios.bundleIdentifier)
+    - [codeSignEntitlements](#ios.codeSignEntitlements)
+    - [codeSignIdentity](#ios.codeSignIdentity)
+    - [developmentTeam](#ios.developmentTeam)
     - [reactNativePath](#ios.reactNativePath)
   - [macos](#macos)
     - [bundleIdentifier](#macos.bundleIdentifier)
+    - [codeSignEntitlements](#macos.codeSignEntitlements)
+    - [codeSignIdentity](#macos.codeSignIdentity)
+    - [developmentTeam](#macos.developmentTeam)
     - [reactNativePath](#macos.reactNativePath)
   - [windows](#windows)
     - [appxManifest](#windows.appxmanifest)
@@ -215,7 +221,31 @@ Use this property to set the [application ID](https://developer.android.com/stud
 <td valign='baseline'><a name="ios.bundleIdentifier" /><code>.bundleIdentifier</code></td>
 <td>
 
-Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. The value is set to `PRODUCT_BUNDLE_IDENTIFIER`.
+Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="ios.codeSignEntitlements" /><code>.codeSignEntitlements</code></td>
+<td>
+
+Specifies the path to a custom [Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements) file. The path should be relative to `app.json`. This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="ios.codeSignIdentity" /><code>.codeSignIdentity</code></td>
+<td>
+
+Sets the [code signing identity](https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW1) to use when signing code. This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="ios.developmentTeam" /><code>.developmentTeam</code></td>
+<td>
+
+Sets the [development team](https://help.apple.com/xcode/mac/current/#/dev23aab79b4) that the app should be assigned to. This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
 
 </td>
 </tr>
@@ -236,11 +266,34 @@ Sets a custom path to React Native. Useful for when `require("react-native")` do
 <td valign='baseline'><a name="macos.bundleIdentifier" /><code>.bundleIdentifier</code></td>
 <td>
 
-Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. The value is set to `PRODUCT_BUNDLE_IDENTIFIER`.
+Use this property to set the [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
 
 </td>
 </tr>
+<tr>
+<td valign='baseline'><a name="macos.codeSignEntitlements" /><code>.codeSignEntitlements</code></td>
+<td>
 
+Specifies the path to a custom [Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements) file. The path should be relative to `app.json`. This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.codeSignIdentity" /><code>.codeSignIdentity</code></td>
+<td>
+
+Sets the [code signing identity](https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW1) to use when signing code. This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.developmentTeam" /><code>.developmentTeam</code></td>
+<td>
+
+Sets the [development team](https://help.apple.com/xcode/mac/current/#/dev23aab79b4) that the app should be assigned to. This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
+
+</td>
+</tr>
 <tr>
 <td valign='baseline'><a name="macos.reactNativePath" /><code>.reactNativePath</code></td>
 <td>
@@ -262,7 +315,7 @@ Sets the path to your [app package manifest](https://docs.microsoft.com/en-us/uw
 
 </td>
 </tr>
-
+<!-- template -->
 <tr>
 <td></td>
 <td></td>
