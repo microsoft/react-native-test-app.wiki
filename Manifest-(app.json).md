@@ -1,5 +1,6 @@
 **Contents**
 - [Properties](#properties)
+  - [bundleRoot](#bundleRoot)
   - [components](#components)
     - [[Android] Adding Fragments](#android-adding-fragments)
     - [[iOS, macOS] Adding View Controllers](#ios-macos-adding-view-controllers)
@@ -29,6 +30,7 @@ Example `app.json` file:
 {
   "name": "Example",
   "displayName": "Example",
+  "bundleRoot": "main",
   "components": [
     {
       "appKey": "Example",
@@ -71,6 +73,25 @@ Example `app.json` file:
 ## Properties
 
 <table>
+<tr>
+<td valign='baseline'><a name="bundleRoot" /><code>bundleRoot</code></td>
+<td>
+
+Specifies the root of the bundle file name. E.g., if the bundle file is `index.<platform>.bundle`, `index` is the bundle root.
+
+Defaults to `index` and `main`.
+
+When set, the test app will look for the following files on startup:
+
+- `myRoot.[platform].jsbundle`
+- `myRoot.[platform].bundle`
+- `myRoot.native.jsbundle`
+- `myRoot.native.bundle`
+- `myRoot.jsbundle`
+- `myRoot.bundle`
+
+</td>
+</tr>
 <tr>
 <td valign='baseline'><a name="components" /><code>components</code></td>
 <td>
@@ -317,7 +338,7 @@ Sets the path to your [app package manifest](https://docs.microsoft.com/en-us/uw
 </tr>
 <!-- template -->
 <tr>
-<td></td>
+<td valign='baseline'></td>
 <td></td>
 </tr>
 </table>
