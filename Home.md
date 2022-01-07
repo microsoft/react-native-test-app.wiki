@@ -124,3 +124,5 @@ When the test app is instructed to load the embedded JS bundle, it will look for
 8. `main.jsbundle`
 
 When loading from the dev server, the test app will attempt to load `http://localhost:8081/index.bundle` by default.
+
+You can change this behaviour by configuring [bundleRoot](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)#bundleRoot).
