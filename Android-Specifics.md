@@ -5,8 +5,10 @@
 - [Custom Application ID](#custom-application-id)
 - [Detox](#detox)
 - [Flipper](#flipper)
-- [Manifest (`app.json`)](#manifest-appjson)
-- [SigningConfig](#signingconfig)
+- [Signing Your App](#signing-your-app)
+  - [Via the Manifest (`app.json`)](#via-the-manifest-appjson)
+  - [Via Gradle](#via-gradle)
+- [Using `Fragment`s](#using-fragments)
 
 ## Dependencies
 
@@ -82,7 +84,65 @@ FLIPPER_VERSION=0.33.1
 #FLIPPER_VERSION=false
 ```
 
-## Manifest (`app.json`)
+## Signing Your App
+
+There are a couple of ways to configure
+[signing](https://developer.android.com/studio/publish/app-signing) in the
+Android test app.
+
+### Via the Manifest (`app.json`)
+
+The structure of the JSON configuration follows the Gradle DSL very closely.
+Below is what one would add for the debug and release flavors:
+
+```js
+{
+  ...
+  "android": {
+    "signingConfigs": {
+      "debug": {                        // optional
+        "keyAlias": "androiddebugkey",  // optional, defaults to "androiddebugkey"
+        "keyPassword": "android",       // optional, defaults to "android
+        "storeFile": "debug.keystore",  // required
+        "storePassword": "android"      // optional, defaults to "android
+      },
+      "release": {                      // optional
+        "keyAlias": "androiddebugkey",  // optional, defaults to "androiddebugkey"
+        "keyPassword": "android",       // optional, defaults to "android
+        "storeFile": "debug.keystore",  // required
+        "storePassword": "android"      // optional, defaults to "android
+      }
+    }
+  }
+}
+```
+
+### Via Gradle
+
+You can add signing configurations by retrieving the `android` extension, e.g.:
+
+```gradle
+allprojects {
+    afterEvaluate { project ->
+        def androidExt = project.extensions.findByName("android")
+        if (androidExt != null && project.name == "app") {
+            androidExt.signingConfigs {
+                test {
+                    keyAlias "androiddebugkey"
+                    keyPassword "android"
+                    storeFile file("debug.keystore")
+                    storePassword "android"
+                }
+            }
+
+            androidExt.buildTypes.release.signingConfig = androidExt.signingConfigs.test
+            androidExt.testBuildType = "release"
+        }
+    }
+}
+```
+
+## Using `Fragment`s
 
 On Android, you can add fragments to the home screen by using their fully qualified class names, e.g. `com.example.app.MyFragment`, as app key:
 
@@ -106,30 +166,5 @@ public void onAttach(@NonNull Context context) {
     ReactNativeHost reactNativeHost = (ReactNativeHost)
         context.getSystemService("service:reactNativeHostService");
     ReactInstanceManager reactInstanceManager = reactNativeHost.getReactInstanceManager();
-}
-```
-
-## SigningConfig
-
-You can add signing configurations by retrieving the `android` extension, e.g.:
-
-```gradle
-allprojects {
-    afterEvaluate { project ->
-        def androidExtension = project.extensions.findByName('android')
-        if (androidExtension != null && project.name == 'app') {
-            androidExtension.signingConfigs {
-                test {
-                    storeFile file('debug.keystore')
-                    storePassword 'android'
-                    keyAlias 'androidDebugKey'
-                    keyPassword 'android'
-                }
-            }
-
-            androidExtension.buildTypes.release.signingConfig = androidExtension.signingConfigs.test
-            androidExtension.testBuildType = 'release'
-        }
-    }
 }
 ```
