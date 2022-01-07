@@ -7,9 +7,9 @@
 - [Extra Resources](#extra-resources)
 - [Flipper (iOS only)](#flipper-ios-only)
 - [Hermes](#hermes)
-- [Manifest (`app.json`)](#manifest-appjson)
 - [Notifications](#notifications)
 - [Supported URL Schemes](#supported-url-schemes)
+- [Using View Controllers](#using-view-controllers)
 
 ## Dependencies
 
@@ -137,19 +137,6 @@ Then run `pod install` in your `macos` folder to update the Xcode project. You s
 
 For more details, please refer to the [documentation](https://microsoft.github.io/react-native-windows/docs/hermes).
 
-## Manifest (`app.json`)
-
-On iOS/macOS, you can have native view controllers on the home screen by using their Objective-C names when declaring components (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
-
-```js
-"components": [
-  {
-    "appKey": "RTAMyViewController",
-    "displayName": "App"
-  }
-]
-```
-
 ## Notifications
 
 Notifications are fired for the following events:
@@ -173,3 +160,16 @@ See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-t
 - `msauthv3`
 
 Additional schemes can be added to [Info.plist](https://github.com/microsoft/react-native-test-app/blob/0.2.16/ios/ReactTestApp/Info.plist#L30).
+
+## Using View Controllers
+
+On iOS/macOS, you can have native view controllers on the home screen by using their Objective-C names when declaring components (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
+
+```js
+"components": [
+  {
+    "appKey": "RTAMyViewController",
+    "displayName": "App"
+  }
+]
+```
