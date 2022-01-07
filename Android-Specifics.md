@@ -92,8 +92,8 @@ Android test app.
 
 ### Via the Manifest (`app.json`)
 
-The structure of the JSON configuration follows the Gradle DSL very closely.
-Below is what one would add for the debug and release flavors:
+The JSON schema follows the Gradle DSL very closely. Below is what one would add
+for the debug and release flavors:
 
 ```js
 {
