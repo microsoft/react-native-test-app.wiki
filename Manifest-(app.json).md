@@ -7,6 +7,7 @@
   - [resources](#resources)
   - [android](#android)
     - [package](#android.package)
+    - [signingConfigs](#android.signingConfigs)
   - [ios](#ios)
     - [bundleIdentifier](#ios.bundleIdentifier)
     - [codeSignEntitlements](#ios.codeSignEntitlements)
@@ -232,6 +233,40 @@ Every time you change this list, you must re-run `yarn install-windows-test-app`
 <td>
 
 Use this property to set the [application ID](https://developer.android.com/studio/build/application-id) of the APK. The value is set to `applicationId` in [`build.gradle`](https://github.com/microsoft/react-native-test-app/blob/0.2.7/android/app/build.gradle#L49).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="android.signingConfigs" /><code>.signingConfigs</code></td>
+<td>
+
+Use this to set the
+[signing configurations](https://developer.android.com/studio/publish/app-signing)
+for the app.
+
+The JSON schema follows the Gradle DSL very closely. Below is what one would add
+for the debug and release flavors:
+
+```js
+{
+  "android": {
+    "signingConfigs": {
+      "debug": {                        // optional
+        "keyAlias": "androiddebugkey",  // optional, defaults to "androiddebugkey"
+        "keyPassword": "android",       // optional, defaults to "android
+        "storeFile": "debug.keystore",  // required
+        "storePassword": "android"      // optional, defaults to "android
+      },
+      "release": {                      // optional
+        "keyAlias": "androiddebugkey",  // optional, defaults to "androiddebugkey"
+        "keyPassword": "android",       // optional, defaults to "android
+        "storeFile": "debug.keystore",  // required
+        "storePassword": "android"      // optional, defaults to "android
+      }
+    }
+  }
+}
+```
 
 </td>
 </tr>
