@@ -117,25 +117,13 @@ use_test_app!
 
 ## Hermes
 
-### iOS
-
 As of [v0.3.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.3.7), you can enable Hermes by passing `:hermes_enabled => true` to `use_test_app!` like below:
 
 ```rb
 use_test_app! :hermes_enabled => true
 ```
 
-### macOS
-
-As of [v0.1.38](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.38), you can enable Hermes with `react-native-macos@^0.62.0` by adding `hermes-engine-darwin` to your dependency:
-
-```sh
-yarn add hermes-engine-darwin@^0.4.3
-```
-
-Then run `pod install` in your `macos` folder to update the Xcode project. You should see a few new pods being added, including Hermes.
-
-For more details, please refer to the [documentation](https://microsoft.github.io/react-native-windows/docs/hermes).
+Then run `pod install` to update the Xcode project. You should see a few new pods being added, including Hermes.
 
 ## Notifications
 
