@@ -382,7 +382,7 @@ Sets the path to your [app package manifest](https://docs.microsoft.com/en-us/uw
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.certificatePassword" /><code>.certificatePassword</code></td>
-<td>The password for the private key in the certificate.</td>
+<td>The password for the private key in the certificate. Leave unset if no password.</td>
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.certificateThumbprint" /><code>.certificateThumbprint</code></td>
