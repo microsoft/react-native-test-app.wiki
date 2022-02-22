@@ -22,6 +22,9 @@
     - [reactNativePath](#macos.reactNativePath)
   - [windows](#windows)
     - [appxManifest](#windows.appxmanifest)
+    - [certificateKeyFile](#windows.certificateKeyFile)
+    - [certificatePassword](#windows.certificatePassword)
+    - [certificateThumbprint](#windows.certificateThumbprint)
 
 We use `app.json` to configure what gets bundled with the app and declare all the entry points on the home screen. The manifest must be bundled together with all your JS assets. It is usually found in `res/raw/` in the APK, and in `assets/` in the `.app` bundle.
 
@@ -372,6 +375,18 @@ Sets a custom path to React Native for macOS. Useful for when `require("react-na
 Sets the path to your [app package manifest](https://docs.microsoft.com/en-us/uwp/schemas/appxpackage/appx-package-manifest). If none is set, a default manifest will be provided. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
 
 </td>
+</tr>
+<tr>
+<td valign='baseline'><a name="windows.certificateKeyFile" /><code>.certificateKeyFile</code></td>
+<td>The path to the certificate to use. If specified, it will also enable package signing.</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="windows.certificatePassword" /><code>.certificatePassword</code></td>
+<td>The password for the private key in the certificate.</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="windows.certificateThumbprint" /><code>.certificateThumbprint</code></td>
+<td>This value must match the thumbprint in the signing certificate, or be unset.</td>
 </tr>
 <!-- template -->
 <tr>
