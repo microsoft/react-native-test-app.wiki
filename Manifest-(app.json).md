@@ -378,15 +378,27 @@ Sets the path to your [app package manifest](https://docs.microsoft.com/en-us/uw
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.certificateKeyFile" /><code>.certificateKeyFile</code></td>
-<td>The path to the certificate to use. If specified, it will also enable package signing.</td>
+<td>
+
+The path to the certificate to use. If specified, it will also enable package signing. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
+
+</td>
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.certificatePassword" /><code>.certificatePassword</code></td>
-<td>The password for the private key in the certificate. Leave unset if no password.</td>
+<td>
+
+The password for the private key in the certificate. Leave unset if no password. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
+
+</td>
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.certificateThumbprint" /><code>.certificateThumbprint</code></td>
-<td>This value must match the thumbprint in the signing certificate, or be unset.</td>
+<td>
+
+This value must match the thumbprint in the signing certificate, or be unset. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
+
+</td>
 </tr>
 <!-- template -->
 <tr>
