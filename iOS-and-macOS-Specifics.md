@@ -134,8 +134,12 @@ As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0
 
 As of [v0.3.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.3.7), you can enable Hermes by passing `:hermes_enabled => true` to `use_test_app!` like below:
 
-```rb
-use_test_app! :hermes_enabled => true
+```diff
+ require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+ workspace 'Example.xcworkspace'
+
++use_test_app! :hermes_enabled => true
 ```
 
 Then run `pod install` to update the Xcode project. You should see a few new pods being added, including Hermes.
