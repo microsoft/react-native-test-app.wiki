@@ -2,6 +2,7 @@
 - [Error: project.projectFile invalid. Error: No app project file found, please specify in react-native.config.](#error-projectprojectfile-invalid-error-no-app-project-file-found-please-specify-in-react-nativeconfig)
 - [Failed to construct transformer : error : EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'](#failed-to-construct-transformer--error--ebusy-resource-busy-or-locked-open-msbuildprojectimportszip)
 - [Invalid `Podfile` file: undefined method `[]' for nil:NilClass](#invalid-podfile-file-undefined-method--for-nilnilclass)
+- [There is no memory profiling because "Address Sanitizer" is enabled](#there-is-no-memory-profiling-because-address-sanitizer-is-enabled)
 
 ## Error: project.projectFile invalid. Error: No app project file found, please specify in react-native.config.
 
@@ -80,3 +81,7 @@ module.exports = {
   },
 };
 ```
+
+## There is no memory profiling because "Address Sanitizer" is enabled
+
+![image](https://user-images.githubusercontent.com/4123478/155683845-5fd1c527-25d0-4f77-9693-558cc9565aad.png)
