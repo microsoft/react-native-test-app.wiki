@@ -4,6 +4,7 @@
 - [Dependencies](#dependencies)
 - [Custom Application ID](#custom-application-id)
 - [Detox](#detox)
+- [Fabric](#fabric)
 - [Flipper](#flipper)
 - [Signing Your App](#signing-your-app)
   - [Via the Manifest (`app.json`)](#via-the-manifest-appjson)
@@ -67,6 +68,23 @@ allprojects {
 Replace the path to the source set that includes the `DetoxTest.java` class you created in [step 5](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md#5-create-a-detox-test-class). If your `build.gradle` is in `example/android` and the class is stored in `example/android/app/src/androidTest/java/com/microsoft/reacttestapp/DetoxTest.java`, you should use `"$rootDir/app/src/androidTest/java"`.
 
 You can skip steps 4, 6-8.
+
+## Fabric
+
+As of [v1.1.4](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.4), you can enable Fabric if you're on React Native 0.68 or greater. Add `USE_FLIPPER=1` to your `gradle.properties`:
+
+```diff
+ #FLIPPER_VERSION=0.125.0
+
+ # Enable Fabric at runtime.
+-#USE_FABRIC=1
++USE_FABRIC=1
+
+ # Uncomment the line below if building react-native from source
+ #ANDROID_NDK_VERSION=21.4.7075529
+```
+
+Note that Fabric is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-ios).
 
 ## Flipper
 
