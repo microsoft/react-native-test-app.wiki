@@ -87,7 +87,7 @@ As of [v1.1.4](https://github.com/microsoft/react-native-test-app/releases/tag/1
  #ANDROID_NDK_VERSION=21.4.7075529
 ```
 
-Note that Fabric is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-ios).
+Note that Fabric is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-android).
 
 ## Flipper
 
