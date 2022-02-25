@@ -74,10 +74,13 @@ You can skip steps 4, 6-8.
 As of [v1.1.4](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.4), you can enable Fabric if you're on React Native 0.68 or greater. Add `USE_FLIPPER=1` to your `gradle.properties`:
 
 ```diff
+ # These properties are required to enable AndroidX for the test app.
+ android.useAndroidX=true
+ android.enableJetifier=true
+
  #FLIPPER_VERSION=0.125.0
 
- # Enable Fabric at runtime.
--#USE_FABRIC=1
++# Enable Fabric at runtime.
 +USE_FABRIC=1
 
  # Uncomment the line below if building react-native from source
@@ -90,16 +93,16 @@ Note that Fabric is still experimental. You can find more information in the [do
 
 As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, define `FLIPPER_VERSION` in your `gradle.properties`:
 
-```ini
-# These properties are required to enable AndroidX for the test app.
-android.useAndroidX=true
-android.enableJetifier=true
+```diff
+ # These properties are required to enable AndroidX for the test app.
+ android.useAndroidX=true
+ android.enableJetifier=true
 
-# To use Flipper 0.33.1:
-FLIPPER_VERSION=0.33.1
++# To use Flipper 0.33.1:
++FLIPPER_VERSION=0.33.1
 
-# To disable Flipper, set it to `false` instead:
-#FLIPPER_VERSION=false
+ # To disable Flipper, set it to `false` instead:
+ #FLIPPER_VERSION=false
 ```
 
 ## Signing Your App
