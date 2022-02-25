@@ -85,3 +85,5 @@ module.exports = {
 ## There is no memory profiling because "Address Sanitizer" is enabled
 
 ![image](https://user-images.githubusercontent.com/4123478/155683845-5fd1c527-25d0-4f77-9693-558cc9565aad.png)
+
+For security reasons, Address Sanitizer is enabled by default. You can disable it by editing the scheme as documented in [Diagnosing Memory, Thread, and Crash Issues Early](https://developer.apple.com/documentation/xcode/diagnosing-memory-thread-and-crash-issues-early).
