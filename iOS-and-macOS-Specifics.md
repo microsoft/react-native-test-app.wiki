@@ -107,6 +107,7 @@ As of [v1.1.4](https://github.com/microsoft/react-native-test-app/releases/tag/1
 
  workspace 'Example.xcworkspace'
 
+-use_test_app!
 +use_test_app! :fabric_enabled => true
 ```
 
@@ -139,6 +140,7 @@ As of [v0.3.7](https://github.com/microsoft/react-native-test-app/releases/tag/0
 
  workspace 'Example.xcworkspace'
 
+-use_test_app!
 +use_test_app! :hermes_enabled => true
 ```
 
