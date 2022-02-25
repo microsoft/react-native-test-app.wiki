@@ -102,8 +102,12 @@ end
 
 As of [v1.1.4](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.4), you can enable Fabric if you're on React Native 0.68 or greater. Pass `:fabric_enabled => true` to `use_test_app!` like below:
 
-```rb
-use_test_app! :fabric_enabled => true
+```diff
+ require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+ workspace 'Example.xcworkspace'
+
++use_test_app! :fabric_enabled => true
 ```
 
 Then run `pod install` to update the Xcode project. Note that Fabric is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-ios).
@@ -112,18 +116,18 @@ Then run `pod install` to update the Xcode project. Note that Fabric is still ex
 
 As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, add `use_flipper!` to your `Podfile` just above `use_test_app!`.
 
-```ruby
-require_relative '../node_modules/react-native-test-app/test_app.rb'
+```diff
+ require_relative '../node_modules/react-native-test-app/test_app.rb'
 
-workspace 'Example.xcworkspace'
+ workspace 'Example.xcworkspace'
 
-# To use Flipper 0.33.1:
-use_flipper!({ 'Flipper' => '~> 0.33.1' })
++# To use Flipper 0.33.1:
++use_flipper!({ 'Flipper' => '~> 0.33.1' })
 
-# To disable Flipper, just pass `false` instead:
-#use_flipper!(false)
+ # To disable Flipper, just pass `false` instead:
+ #use_flipper!(false)
 
-use_test_app!
+ use_test_app!
 ```
 
 ## Hermes
