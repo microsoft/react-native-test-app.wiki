@@ -5,6 +5,7 @@
 - [CocoaPods](#cocoapods)
 - [Custom Bundle Identifier](#custom-bundle-identifier)
 - [Extra Resources](#extra-resources)
+- [Fabric](#fabric)
 - [Flipper (iOS only)](#flipper-ios-only)
 - [Hermes](#hermes)
 - [Notifications](#notifications)
@@ -96,6 +97,16 @@ use_test_app! do |target|
   end
 end
 ```
+
+## Fabric
+
+As of [v1.1.4](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.4), you can enable Fabric by passing `:fabric_enabled => true` to `use_test_app!` like below:
+
+```rb
+use_test_app! :fabric_enabled => true
+```
+
+Then run `pod install` to update the Xcode project. Note that Fabric is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-ios).
 
 ## Flipper (iOS only)
 
