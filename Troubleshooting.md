@@ -91,7 +91,7 @@ For security reasons, Address Sanitizer is enabled by default. You can disable i
 
 ## Your project does not reference "UAP,Version=v10.0" framework
 
-This error may occur when using react-native-windows 0.68. Add [`Directory.Build.props`](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2022) to the root of your repository with the following content:
+This error may occur when with react-native-windows 0.68 and above. Add [`Directory.Build.props`](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2022) to the root of your repository with the following content:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
