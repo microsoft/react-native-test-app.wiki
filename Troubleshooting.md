@@ -3,6 +3,7 @@
 - [Failed to construct transformer : error : EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'](#failed-to-construct-transformer--error--ebusy-resource-busy-or-locked-open-msbuildprojectimportszip)
 - [Invalid `Podfile` file: undefined method `[]' for nil:NilClass](#invalid-podfile-file-undefined-method--for-nilnilclass)
 - [There is no memory profiling because "Address Sanitizer" is enabled](#there-is-no-memory-profiling-because-address-sanitizer-is-enabled)
+- [Your project does not reference "UAP,Version=v10.0" framework](#your-project-does-not-reference-uapversionv100-framework)
 
 ## Error: project.projectFile invalid. Error: No app project file found, please specify in react-native.config.
 
@@ -87,3 +88,16 @@ module.exports = {
 ![image](https://user-images.githubusercontent.com/4123478/155683845-5fd1c527-25d0-4f77-9693-558cc9565aad.png)
 
 For security reasons, Address Sanitizer is enabled by default. You can disable it by editing the scheme as documented in [Diagnosing Memory, Thread, and Crash Issues Early](https://developer.apple.com/documentation/xcode/diagnosing-memory-thread-and-crash-issues-early).
+
+## Your project does not reference "UAP,Version=v10.0" framework
+
+This error may occur when using react-native-windows 0.68. Add [`Directory.Build.props`](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2022) to the root of your repository with the following content:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup Label="NuGet" Condition="'$(MSBuildProjectExtension)' == '.vcxproj'">
+    <ResolveNuGetPackages>false</ResolveNuGetPackages>
+  </PropertyGroup>
+</Project>
+```
