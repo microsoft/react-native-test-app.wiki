@@ -254,17 +254,17 @@ for the debug and release flavors:
 {
   "android": {
     "signingConfigs": {
-      "debug": {                        // optional
-        "keyAlias": "androiddebugkey",  // optional, defaults to "androiddebugkey"
-        "keyPassword": "android",       // optional, defaults to "android
-        "storeFile": "debug.keystore",  // required
-        "storePassword": "android"      // optional, defaults to "android
+      "debug": {                          // optional
+        "keyAlias": "androiddebugkey",    // optional, defaults to "androiddebugkey"
+        "keyPassword": "android",         // optional, defaults to "android
+        "storeFile": "debug.keystore",    // required
+        "storePassword": "android"        // optional, defaults to "android
       },
-      "release": {                      // optional
-        "keyAlias": "androiddebugkey",  // optional, defaults to "androiddebugkey"
-        "keyPassword": "android",       // optional, defaults to "android
-        "storeFile": "debug.keystore",  // required
-        "storePassword": "android"      // optional, defaults to "android
+      "release": {                        // optional
+        "keyAlias": "androiddebugkey",    // optional, defaults to "androiddebugkey"
+        "keyPassword": "android",         // optional, defaults to "android
+        "storeFile": "release.keystore",  // required
+        "storePassword": "android"        // optional, defaults to "android
       }
     }
   }
