@@ -100,7 +100,7 @@ end
 
 ## Fabric
 
-As of [v1.1.4](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.4), you can enable Fabric if you're on React Native 0.68 or greater. Pass `:fabric_enabled => true` to `use_test_app!` like below:
+As of [v1.1.8](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.8), you can enable Fabric if you're on React Native 0.68 or greater. Pass `:fabric_enabled => true` to `use_test_app!` like below:
 
 ```diff
  require_relative '../node_modules/react-native-test-app/test_app.rb'
