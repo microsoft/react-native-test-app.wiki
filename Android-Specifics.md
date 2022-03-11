@@ -71,7 +71,7 @@ You can skip steps 4, 6-8.
 
 ## Fabric
 
-As of [v1.1.4](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.4), you can enable Fabric if you're on React Native 0.68 or greater. Add `USE_FLIPPER=1` to your `gradle.properties`:
+As of [v1.1.8](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.8), you can enable Fabric if you're on React Native 0.68 or greater. Add `USE_FLIPPER=1` to your `gradle.properties`:
 
 ```diff
  # These properties are required to enable AndroidX for the test app.
