@@ -1,9 +1,18 @@
 **Contents**
+- [Error: Activity class {com.microsoft.reacttestapp/com.microsoft.reacttestapp.MainActivity} does not exist.](#error-activity-class-commicrosoftreacttestappcommicrosoftreacttestappmainactivity-does-not-exist)
 - [Error: project.projectFile invalid. Error: No app project file found, please specify in react-native.config.](#error-projectprojectfile-invalid-error-no-app-project-file-found-please-specify-in-react-nativeconfig)
 - [Failed to construct transformer : error : EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'](#failed-to-construct-transformer--error--ebusy-resource-busy-or-locked-open-msbuildprojectimportszip)
 - [Invalid `Podfile` file: undefined method `[]' for nil:NilClass](#invalid-podfile-file-undefined-method--for-nilnilclass)
 - [There is no memory profiling because "Address Sanitizer" is enabled](#there-is-no-memory-profiling-because-address-sanitizer-is-enabled)
 - [Your project does not reference "UAP,Version=v10.0" framework](#your-project-does-not-reference-uapversionv100-framework)
+
+## Error: Activity class {com.microsoft.reacttestapp/com.microsoft.reacttestapp.MainActivity} does not exist.
+
+If you've changed the [application id](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)#android.package), `react-native run-android` will fail. You'll need to tell `run-android` which id to launch, e.g. to launch `com.contoso.MyApp`:
+
+```sh
+yarn react-native run-android --appId com.contoso.MyApp
+```
 
 ## Error: project.projectFile invalid. Error: No app project file found, please specify in react-native.config.
 
@@ -11,35 +20,18 @@ On `react-native-windows` 0.63, autolinking seems to no longer respect the `--sl
 
 ```js
 const path = require("path");
+const { windowsProjectPath } = require('react-native-test-app');
 
-if (
-  process.argv.includes("--config=metro.config.windows.js") ||
-  process.argv.includes("run-windows")
-) {
-  const sourceDir = "windows";
-  module.exports = {
-    project: {
-      windows: {
-        sourceDir,
-        project: {
-          projectFile: path.relative(
-            path.join(__dirname, sourceDir),
-            path.join(
-              "node_modules",
-              ".generated",
-              "windows",
-              "ReactTestApp",
-              "ReactTestApp.vcxproj"
-            )
-          ),
-        },
-      },
+const windowsSourceDir = "windows";
+module.exports = {
+  project: {
+    windows: {
+      sourceDir: windowsSourceDir,
+      project: windowsProjectPath(path.join(__dirname, windowsSourceDir)),
     },
-    reactNativePath: "node_modules/react-native-windows",
-  };
-} else {
-  ...
-}
+  },
+  reactNativePath: "node_modules/react-native-windows",
+};
 ```
 
 ## Failed to construct transformer : error : EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'
