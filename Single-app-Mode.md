@@ -9,7 +9,7 @@ The differences can be summed up in the table below:
 | React dev menu                 |     ✓     |         ✓          |          𐄂           |
 | Auto-detect components         |     ✓     |         𐄂          |          𐄂           |
 
-### Enable single-app mode
+## Enable single-app mode
 
 To enable single-app mode, first assign a slug to your target component, then set `singleApp` to the slug. For instance, to launch the component `com.contoso.Example`:
 
