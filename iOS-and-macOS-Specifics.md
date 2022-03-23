@@ -14,10 +14,10 @@
 
 ## Dependencies
 
-- [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 12 or later
+- [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 13 or later
 - [CocoaPods](https://cocoapods.org/)
 - **[dev]** [Homebrew](https://brew.sh/)
-- **[dev]** [Node](https://nodejs.org/) 12 LTS
+- **[dev]** [Node](https://nodejs.org/) 14 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
 ## CocoaPods
@@ -46,18 +46,22 @@ end
 
 ## Custom Bundle Identifier
 
-**Deprecated:** _As of [0.2.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.2.7), this method has been deprecated. You should now set your identifier in the [manifest](Manifest-(app.json)#bundleidentifier) instead._
+You can set your own bundle identifier in the [manifest](Manifest-(app.json)#ios.bundleIdentifier).
 
-As of [0.1.25](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.25), you can set your own [bundle identifier](https://developer.apple.com/documentation/bundleresources/information_property_list/managing_your_app_s_information_property_list) by adding `test_app_bundle_identifier` to your `Podfile` somewhere before `use_test_app!`.
-
-```ruby
-require_relative '../node_modules/react-native-test-app/test_app.rb'
-
-workspace 'Example.xcworkspace'
-
-test_app_bundle_identifier 'com.contoso.MyTestApp'
-
-use_test_app!
+```diff
+ {
+   "$schema": "https://raw.githubusercontent.com/microsoft/react-native-test-app/trunk/schema.json",
+   "name": "Example",
+   "displayName": "Example",
+   "components": [...],
++  "ios": {
++    "bundleIdentifier": "com.contoso.Example"
++  },
++  "macos": {
++    "bundleIdentifier": "com.contoso.Example"
++  },
+   "resources": {...}
+ }
 ```
 
 ## Extra Resources
