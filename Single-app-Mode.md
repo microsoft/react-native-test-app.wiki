@@ -11,19 +11,19 @@ The differences can be summed up in the table below:
 
 ## Enable Single-app Mode
 
-To enable single-app mode, first assign a slug to your target component, then set `singleApp` to the slug. For instance, to launch the component `com.contoso.Example`:
+To enable single-app mode, first assign a unique slug to your target component, then set `singleApp` to the slug. For instance, to launch the component `com.contoso.Example`:
 
 ```diff
  {
    "$schema": "https://raw.githubusercontent.com/microsoft/react-native-test-app/trunk/schema.json",
    "name": "Example",
    "displayName": "Example",
-+  "singleApp": "com.contoso.Example",
++  "singleApp": "example-app",
    "components": [
      {
        "appKey": "Example",
        "displayName": "App",
-+      "slug": "com.contoso.Example"
++      "slug": "example-app"
      },
      {
        "appKey": "Example",
