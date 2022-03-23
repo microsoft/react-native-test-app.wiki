@@ -48,13 +48,13 @@ Support for web is currently unplanned.
 ## Dependencies
 
 - **Android**:
-  - [Android Studio](https://developer.android.com/studio) 4.2 or later
+  - [Android Studio](https://developer.android.com/studio)
     - Android SDK Platform 29
     - Android SDK Build-Tools 30.0.3
     - To install the required SDKs, go into **Preferences** ❭ **Appearance &
       Behavior** ❭ **System Settings** ❭ **Android SDK**.
 - **iOS/macOS**:
-  - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 12 or later
+  - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 13 or later
   - [CocoaPods](https://cocoapods.org/)
   - **[dev]** [Homebrew](https://brew.sh/)
 - **Windows**:
