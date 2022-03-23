@@ -13,12 +13,12 @@
 
 ## Dependencies
 
-- [Android Studio](https://developer.android.com/studio) 4.2 or later
+- [Android Studio](https://developer.android.com/studio)
   - Android SDK Platform 29
   - Android SDK Build-Tools 30.0.3
   - To install the required SDKs, go into **Preferences** ❭ **Appearance &
     Behavior** ❭ **System Settings** ❭ **Android SDK**.
-- **[dev]** [Node](https://nodejs.org/) 12 LTS
+- **[dev]** [Node](https://nodejs.org/) 14 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
 ## Custom Application ID
