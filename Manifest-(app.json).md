@@ -1,6 +1,7 @@
 **Contents**
 - [Properties](#properties)
   - [bundleRoot](#bundleRoot)
+  - [singleApp](#singleApp)
   - [components](#components)
     - [[Android] Adding Fragments](#android-adding-fragments)
     - [[iOS, macOS] Adding View Controllers](#ios-macos-adding-view-controllers)
@@ -99,6 +100,16 @@ First available in [0.9.0](https://github.com/microsoft/react-native-test-app/re
 </td>
 </tr>
 <tr>
+<td valign='baseline'><a name="singleApp" /><code>singleApp</code></td>
+<td>
+
+In single-app mode, the component with the specified slug gets launched automatically, essentially behaving as a normal app. Defaults to multi-app mode.
+
+First available in [1.3.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.0).
+
+</td>
+</tr>
+<tr>
 <td valign='baseline'><a name="components" /><code>components</code></td>
 <td>
 
@@ -124,7 +135,10 @@ For each entry, you can declare additional (optional) properties:
 
     // [Optional] The style in which to present your component.
     // Valid values are: "modal"
-    "presentationStyle": ""
+    "presentationStyle": "",
+
+    // [Optional] URL slug that uniquely identifies this component. Used for deep linking.
+    "slug": ""
   }
 ]
 ```
