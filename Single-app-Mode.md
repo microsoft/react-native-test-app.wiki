@@ -11,7 +11,7 @@ The differences can be summed up in the table below:
 
 ## Enable Single-app Mode
 
-To enable single-app mode, first assign a unique slug to your target component, then set `singleApp` to the slug. For instance, to launch the component `com.contoso.Example`:
+To enable single-app mode, first assign a unique slug to your target component, then set `singleApp` to the slug. For instance, to launch the component `example-app`:
 
 ```diff
  {
