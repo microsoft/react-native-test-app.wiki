@@ -142,8 +142,8 @@ For each entry, you can declare additional (optional) properties:
       // Valid values are: "modal"
       "presentationStyle": "",
 
-      // [Optional] URL slug that uniquely identifies
-      // this component. Used for deep linking.
+      // [Optional] URL slug that uniquely identifies this component.
+      // Used for deep linking.
       "slug": ""
     }
   ]
