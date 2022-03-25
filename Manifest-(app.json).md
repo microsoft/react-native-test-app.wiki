@@ -167,7 +167,7 @@ On Android, you can add fragments to the home screen by using their fully qualif
 
 If you need to get the `ReactNativeHost` instance within `MyFragment`, you can request it as a service from the context:
 
-```objc
+```java
 @Override
 @SuppressLint("WrongConstant")
 public void onAttach(@NonNull Context context) {
@@ -175,7 +175,8 @@ public void onAttach(@NonNull Context context) {
 
     ReactNativeHost reactNativeHost = (ReactNativeHost)
         context.getSystemService("service:reactNativeHostService");
-    ReactInstanceManager reactInstanceManager = reactNativeHost.getReactInstanceManager();
+    ReactInstanceManager reactInstanceManager =
+        reactNativeHost.getReactInstanceManager();
 }
 ```
 
