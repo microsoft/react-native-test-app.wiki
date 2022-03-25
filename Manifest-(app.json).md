@@ -143,7 +143,7 @@ For each entry, you can declare additional (optional) properties:
       "presentationStyle": "",
 
       // [Optional] URL slug that uniquely identifies
-      //this component. Used for deep linking.
+      // this component. Used for deep linking.
       "slug": ""
     }
   ]
@@ -272,16 +272,16 @@ The JSON schema follows the Gradle DSL very closely. Below is what one would add
   "android": {
     "signingConfigs": {
       "debug": {                          // optional
-        "keyAlias": "androiddebugkey",    // optional, defaults to "androiddebugkey"
-        "keyPassword": "android",         // optional, defaults to "android
+        "keyAlias": "androiddebugkey",    // defaults to "androiddebugkey"
+        "keyPassword": "android",         // defaults to "android
         "storeFile": "debug.keystore",    // required
-        "storePassword": "android"        // optional, defaults to "android
+        "storePassword": "android"        // defaults to "android
       },
       "release": {                        // optional
-        "keyAlias": "androiddebugkey",    // optional, defaults to "androiddebugkey"
-        "keyPassword": "android",         // optional, defaults to "android
+        "keyAlias": "androiddebugkey",    // defaults to "androiddebugkey"
+        "keyPassword": "android",         // defaults to "android
         "storeFile": "release.keystore",  // required
-        "storePassword": "android"        // optional, defaults to "android
+        "storePassword": "android"        // defaults to "android
       }
     }
   }
