@@ -38,3 +38,17 @@ To enable single-app mode, first assign a unique slug to your target component, 
 ```
 
 Save and regenerate your project (`pod install` on iOS/macOS or `yarn install-windows-test-app` on Windows), then build your app.
+
+## Change Application/Bundle ID
+
+- Android: [android.package](Manifest-(app.json)#android.package)
+- iOS: [ios.bundleIdentifier](Manifest-(app.json)#ios.bundleIdentifier)
+- macOS: [macos.bundleIdentifier](Manifest-(app.json)#macos.bundleIdentifier)
+- Windows: [windows.appxmanifest](Manifest-(app.json)#windows.appxmanifest)
+
+## Configure Signing Certificates
+
+- Android: [android. signingConfigs](Manifest-(app.json)#android. signingConfigs)
+- iOS: [ios.codeSignEntitlements](Manifest-(app.json)#ios.codeSignEntitlements)
+- macOS: [macos.codeSignEntitlements](Manifest-(app.json)#macos.codeSignEntitlements)
+- Windows: [windows.certificateKeyFile](Manifest-(app.json)#windows.certificateKeyFile)
