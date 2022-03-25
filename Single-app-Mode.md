@@ -48,7 +48,7 @@ Save and regenerate your project (`pod install` on iOS/macOS or `yarn install-wi
 
 ## Configure Signing Certificates
 
-- Android: [android. signingConfigs](Manifest-(app.json)#android. signingConfigs)
+- Android: [android.signingConfigs](Manifest-(app.json)#android.signingConfigs)
 - iOS: [ios.codeSignEntitlements](Manifest-(app.json)#ios.codeSignEntitlements)
 - macOS: [macos.codeSignEntitlements](Manifest-(app.json)#macos.codeSignEntitlements)
 - Windows: [windows.certificateKeyFile](Manifest-(app.json)#windows.certificateKeyFile)
