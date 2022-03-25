@@ -80,7 +80,7 @@ Example `app.json` file:
 <table>
 <tr>
 <td valign='baseline'><a name="bundleRoot" />bundleRoot</td>
-<td style='max-width: 700px'>
+<td>
 
 Specifies the root of the bundle file name. E.g., if the bundle file is `index.[platform].bundle`, `index` is the bundle root.
 
@@ -101,7 +101,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="singleApp" />singleApp</td>
-<td style='max-width: 700px'>
+<td>
 
 In single-app mode, the component with the specified slug gets launched automatically, essentially behaving as a normal app.
 
@@ -115,7 +115,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="components" />components</td>
-<td style='max-width: 700px'>
+<td>
 
 All components that should be accessible from the home screen should be declared under this property. Each component must have `appKey` set, i.e. the name that you passed to `AppRegistry.registerComponent`.
 
@@ -142,7 +142,8 @@ For each entry, you can declare additional (optional) properties:
       // Valid values are: "modal"
       "presentationStyle": "",
 
-      // [Optional] URL slug that uniquely identifies this component. Used for deep linking.
+      // [Optional] URL slug that uniquely identifies
+      //this component. Used for deep linking.
       "slug": ""
     }
   ]
@@ -203,7 +204,7 @@ The view controller must implement an initializer that accepts a `RCTBridge` ins
 </tr>
 <tr>
 <td valign='baseline'><a name="resources" />resources</td>
-<td style='max-width: 700px'>
+<td>
 
 Here you should declare all resources that should be bundled with the app. The property can be a list of paths to resources:
 
@@ -243,7 +244,7 @@ A path must be relative to the path of `app.json`, and can point to both a file 
 </tr>
 <tr>
 <td valign='baseline'><a name="android" />android</td>
-<td style='max-width: 700px'>
+<td>
 
 Android specific properties go here.
 
@@ -251,7 +252,7 @@ Android specific properties go here.
 </tr>
 <tr>
 <td valign='baseline'><a name="android.package" />.package</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to set the <a href='https://developer.android.com/studio/build/application-id'>application ID</a> of the APK. The value is set to `applicationId` in `build.gradle`.
 
@@ -259,7 +260,7 @@ Use this property to set the <a href='https://developer.android.com/studio/build
 </tr>
 <tr>
 <td valign='baseline'><a name="android.signingConfigs" />.signingConfigs</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this to set the <a href='https://developer.android.com/studio/publish/app-signing'>signing configurations</a> for the app.
 
@@ -292,7 +293,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'>..debug</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property for the debug signing config for the app. The value `storeFile` is required. Android defaults will be provided for other properties.
 
@@ -300,7 +301,7 @@ Use this property for the debug signing config for the app. The value `storeFile
 </tr>
 <tr>
 <td valign='baseline'>...keyAlias</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to specify the alias of key to use in the store
 
@@ -308,7 +309,7 @@ Use this property to specify the alias of key to use in the store
 </tr>
 <tr>
 <td valign='baseline'>...keyPassword</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to specify the password of key in the store
 
@@ -316,7 +317,7 @@ Use this property to specify the password of key in the store
 </tr>
 <tr>
 <td valign='baseline'>...storeFile</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to specify the relative file path to the key store file
 
@@ -324,7 +325,7 @@ Use this property to specify the relative file path to the key store file
 </tr>
 <tr>
 <td valign='baseline'>...storePassword</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to specify the password of the key store
 
@@ -332,7 +333,7 @@ Use this property to specify the password of the key store
 </tr>
 <tr>
 <td valign='baseline'>..release</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property for the release signing config for the app. The value `storeFile` is required. Android defaults will be provided for other properties.
 
@@ -340,7 +341,7 @@ Use this property for the release signing config for the app. The value `storeFi
 </tr>
 <tr>
 <td valign='baseline'>...keyAlias</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to specify the alias of key to use in the store
 
@@ -348,7 +349,7 @@ Use this property to specify the alias of key to use in the store
 </tr>
 <tr>
 <td valign='baseline'>...keyPassword</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to specify the password of key in the store
 
@@ -356,7 +357,7 @@ Use this property to specify the password of key in the store
 </tr>
 <tr>
 <td valign='baseline'>...storeFile</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to specify the relative file path to the key store file
 
@@ -364,7 +365,7 @@ Use this property to specify the relative file path to the key store file
 </tr>
 <tr>
 <td valign='baseline'>...storePassword</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to specify the password of the key store
 
@@ -372,7 +373,7 @@ Use this property to specify the password of the key store
 </tr>
 <tr>
 <td valign='baseline'><a name="ios" />ios</td>
-<td style='max-width: 700px'>
+<td>
 
 iOS specific properties go here.
 
@@ -380,7 +381,7 @@ iOS specific properties go here.
 </tr>
 <tr>
 <td valign='baseline'><a name="ios.bundleIdentifier" />.bundleIdentifier</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
 
@@ -388,7 +389,7 @@ Use this property to set the bundle identifier of the final app bundle. This is 
 </tr>
 <tr>
 <td valign='baseline'><a name="ios.codeSignEntitlements" />.codeSignEntitlements</td>
-<td style='max-width: 700px'>
+<td>
 
 Specifies the path to a custom <a href='https://developer.apple.com/documentation/bundleresources/entitlements'>Entitlements</a> file. The path should be relative to `app.json`. This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
 
@@ -398,7 +399,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="ios.codeSignIdentity" />.codeSignIdentity</td>
-<td style='max-width: 700px'>
+<td>
 
 Sets the <a href='https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW1'>code signing identity</a> to use when signing code. This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
@@ -408,7 +409,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="ios.developmentTeam" />.developmentTeam</td>
-<td style='max-width: 700px'>
+<td>
 
 Sets the <a href='https://help.apple.com/xcode/mac/current/#/dev23aab79b4'>development team</a> that the app should be assigned to. This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
 
@@ -418,7 +419,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="ios.reactNativePath" />.reactNativePath</td>
-<td style='max-width: 700px'>
+<td>
 
 Sets a custom path to React Native. Useful for when `require("react-native")` does not return the desired path.
 
@@ -426,7 +427,7 @@ Sets a custom path to React Native. Useful for when `require("react-native")` do
 </tr>
 <tr>
 <td valign='baseline'><a name="macos" />macos</td>
-<td style='max-width: 700px'>
+<td>
 
 macOS specific properties go here.
 
@@ -434,7 +435,7 @@ macOS specific properties go here.
 </tr>
 <tr>
 <td valign='baseline'><a name="macos.bundleIdentifier" />.bundleIdentifier</td>
-<td style='max-width: 700px'>
+<td>
 
 Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
 
@@ -442,7 +443,7 @@ Use this property to set the bundle identifier of the final app bundle. This is 
 </tr>
 <tr>
 <td valign='baseline'><a name="macos.codeSignEntitlements" />.codeSignEntitlements</td>
-<td style='max-width: 700px'>
+<td>
 
 Specifies the path to a custom <a href='https://developer.apple.com/documentation/bundleresources/entitlements'>Entitlements</a> file. The path should be relative to `app.json`. This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
 
@@ -452,7 +453,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="macos.codeSignIdentity" />.codeSignIdentity</td>
-<td style='max-width: 700px'>
+<td>
 
 Sets the <a href='https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW1'>code signing identity</a> to use when signing code. This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
@@ -462,7 +463,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="macos.developmentTeam" />.developmentTeam</td>
-<td style='max-width: 700px'>
+<td>
 
 Sets the <a href='https://help.apple.com/xcode/mac/current/#/dev23aab79b4'>development team</a> that the app should be assigned to. This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
 
@@ -472,7 +473,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="macos.reactNativePath" />.reactNativePath</td>
-<td style='max-width: 700px'>
+<td>
 
 Sets a custom path to React Native for macOS. Useful for when `require("react-native-macos")` does not return the desired path.
 
@@ -480,7 +481,7 @@ Sets a custom path to React Native for macOS. Useful for when `require("react-na
 </tr>
 <tr>
 <td valign='baseline'><a name="windows" />windows</td>
-<td style='max-width: 700px'>
+<td>
 
 Windows specific properties go here.
 
@@ -488,7 +489,7 @@ Windows specific properties go here.
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.appxManifest" />.appxManifest</td>
-<td style='max-width: 700px'>
+<td>
 
 Sets the path to your <a href='https://docs.microsoft.com/en-us/uwp/schemas/appxpackage/appx-package-manifest'>app package manifest</a>. If none is set, a default manifest will be provided. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
 
@@ -498,7 +499,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.certificateKeyFile" />.certificateKeyFile</td>
-<td style='max-width: 700px'>
+<td>
 
 The path to the certificate to use. If specified, it will also enable package signing. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
 
@@ -508,7 +509,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.certificatePassword" />.certificatePassword</td>
-<td style='max-width: 700px'>
+<td>
 
 The password for the private key in the certificate. Leave unset if no password. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
 
@@ -518,7 +519,7 @@ Introduced in <a href='//github.com/microsoft/react-native-test-app/releases/tag
 </tr>
 <tr>
 <td valign='baseline'><a name="windows.certificateThumbprint" />.certificateThumbprint</td>
-<td style='max-width: 700px'>
+<td>
 
 This value must match the thumbprint in the signing certificate, or be unset. Changes to this property will not be automatically be picked up; you need to re-run `yarn install-windows-test-app` to update the solution.
 
