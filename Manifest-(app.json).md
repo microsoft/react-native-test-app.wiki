@@ -136,7 +136,9 @@ For each entry, you can declare additional (optional) properties:
       "displayName": "App",
 
       // [Optional] Properties that should be passed to your component
-      "initialProperties": {},
+      "initialProperties": {
+        "concurrentRoot": false
+      },
 
       // [Optional] The style in which to present your component.
       // Valid values are: "modal"
@@ -149,6 +151,8 @@ For each entry, you can declare additional (optional) properties:
   ]
 }
 ```
+
+If you're on React Native 0.69 and want to enable [Concurrent React](https://reactjs.org/blog/2022/03/29/react-v18.html#what-is-concurrent-react), set `"concurrentRoot": true` in `initialProperties`.
 
 <a name='android-adding-fragments' />
 
