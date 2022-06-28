@@ -79,6 +79,20 @@ Example `app.json` file:
 
 <table>
 <tr>
+<td valign='baseline'><a name="name" />name</td>
+<td>
+
+undefined
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="displayName" />displayName</td>
+<td>
+
+undefined
+</td>
+</tr>
+<tr>
 <td valign='baseline'><a name="bundleRoot" />bundleRoot</td>
 <td>
 
