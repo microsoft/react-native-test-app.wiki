@@ -265,6 +265,20 @@ or a directory.
 </td>
 </tr>
 <tr>
+<td valign='baseline'><a name="android" />android</td>
+<td>
+
+Android specific properties go here.
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="android.package" />.package</td>
+<td>
+
+Use this property to set the <a href='https://developer.android.com/studio/build/application-id'>application ID</a> of the APK. The value is set to `applicationId` in `build.gradle`.
+</td>
+</tr>
+<tr>
 <td valign='baseline'><a name="android.signingConfigs" />.signingConfigs</td>
 <td>
 
@@ -299,6 +313,90 @@ for the debug and release flavors:
 Introduced in
 <a href='//github.com/microsoft/react-native-test-app/releases/tag/0.11.0'>0.11.0</a>.
 
+</td>
+</tr>
+<tr>
+<td valign='baseline'>..debug</td>
+<td>
+
+Use this property for the debug signing config for the app. The value `storeFile` is required. Android defaults will be provided for other properties.
+</td>
+</tr>
+<tr>
+<td valign='baseline'>...keyAlias</td>
+<td>
+
+Use this property to specify the alias of key to use in the store
+</td>
+</tr>
+<tr>
+<td valign='baseline'>...keyPassword</td>
+<td>
+
+Use this property to specify the password of key in the store
+</td>
+</tr>
+<tr>
+<td valign='baseline'>...storeFile</td>
+<td>
+
+Use this property to specify the relative file path to the key store file
+</td>
+</tr>
+<tr>
+<td valign='baseline'>...storePassword</td>
+<td>
+
+Use this property to specify the password of the key store
+</td>
+</tr>
+<tr>
+<td valign='baseline'>..release</td>
+<td>
+
+Use this property for the release signing config for the app. The value `storeFile` is required. Android defaults will be provided for other properties.
+</td>
+</tr>
+<tr>
+<td valign='baseline'>...keyAlias</td>
+<td>
+
+Use this property to specify the alias of key to use in the store
+</td>
+</tr>
+<tr>
+<td valign='baseline'>...keyPassword</td>
+<td>
+
+Use this property to specify the password of key in the store
+</td>
+</tr>
+<tr>
+<td valign='baseline'>...storeFile</td>
+<td>
+
+Use this property to specify the relative file path to the key store file
+</td>
+</tr>
+<tr>
+<td valign='baseline'>...storePassword</td>
+<td>
+
+Use this property to specify the password of the key store
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="ios" />ios</td>
+<td>
+
+iOS specific properties go here.
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="ios.bundleIdentifier" />.bundleIdentifier</td>
+<td>
+
+Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
 </td>
 </tr>
 <tr>
@@ -344,6 +442,27 @@ Introduced in
 </td>
 </tr>
 <tr>
+<td valign='baseline'><a name="ios.reactNativePath" />.reactNativePath</td>
+<td>
+
+Sets a custom path to React Native. Useful for when `require("react-native")` does not return the desired path.
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos" />macos</td>
+<td>
+
+macOS specific properties go here.
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.bundleIdentifier" />.bundleIdentifier</td>
+<td>
+
+Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+</td>
+</tr>
+<tr>
 <td valign='baseline'><a name="macos.codeSignEntitlements" />.codeSignEntitlements</td>
 <td>
 
@@ -383,6 +502,20 @@ team</a> that the app should be assigned to. This is the same as setting
 Introduced in
 <a href='//github.com/microsoft/react-native-test-app/releases/tag/0.9.7'>0.9.7</a>.
 
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.reactNativePath" />.reactNativePath</td>
+<td>
+
+Sets a custom path to React Native for macOS. Useful for when `require("react-native-macos")` does not return the desired path.
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="windows" />windows</td>
+<td>
+
+Windows specific properties go here.
 </td>
 </tr>
 <tr>
