@@ -1,5 +1,6 @@
 **Contents**
 - [Properties](#properties)
+  - [version](#version)
   - [bundleRoot](#bundleRoot)
   - [singleApp](#singleApp)
   - [components](#components)
@@ -8,15 +9,18 @@
   - [resources](#resources)
   - [android](#android)
     - [package](#android.package)
+    - [versionCode](#android.versionCode)
     - [signingConfigs](#android.signingConfigs)
   - [ios](#ios)
     - [bundleIdentifier](#ios.bundleIdentifier)
+    - [buildNumber](#ios.buildNumber)
     - [codeSignEntitlements](#ios.codeSignEntitlements)
     - [codeSignIdentity](#ios.codeSignIdentity)
     - [developmentTeam](#ios.developmentTeam)
     - [reactNativePath](#ios.reactNativePath)
   - [macos](#macos)
     - [bundleIdentifier](#macos.bundleIdentifier)
+    - [buildNumber](#macos.buildNumber)
     - [codeSignEntitlements](#macos.codeSignEntitlements)
     - [codeSignIdentity](#macos.codeSignIdentity)
     - [developmentTeam](#macos.developmentTeam)
@@ -79,17 +83,25 @@ Example `app.json` file:
 
 <table>
 <tr>
-<td valign='baseline'><a name="name" />name</td>
+<td valign='baseline'><a name="version" />version</td>
 <td>
 
-undefined
-</td>
-</tr>
-<tr>
-<td valign='baseline'><a name="displayName" />displayName</td>
-<td>
+The app version shown to users. The required format is three period-separated
+integers, such as 1.3.11.
 
-undefined
+- **Android**: Equivalent to setting
+  [`versionName`](https://developer.android.com/studio/publish/versioning#appversioning).
+- **iOS**: This is the same as setting
+  [`CFBundleShortVersionString`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleshortversionstring)
+  in `Info.plist`.
+- **macOS**: This is the same as setting
+  [`CFBundleShortVersionString`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleshortversionstring)
+  in `Info.plist`.
+- **Windows**: Please see [`windows.appxmanifest`](#windows.appxmanifest) for
+  how to use a custom
+  [app package manifest](https://docs.microsoft.com/en-us/uwp/schemas/appxpackage/appx-package-manifest)
+  instead.
+
 </td>
 </tr>
 <tr>
@@ -283,6 +295,7 @@ or a directory.
 <td>
 
 Android specific properties go here.
+
 </td>
 </tr>
 <tr>
@@ -290,6 +303,18 @@ Android specific properties go here.
 <td>
 
 Use this property to set the <a href='https://developer.android.com/studio/build/application-id'>application ID</a> of the APK. The value is set to `applicationId` in `build.gradle`.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="android.versionCode" />.versionCode</td>
+<td>
+
+A positive integer used as an internal version number. Google uses this number
+to determine whether one version is more recent than another. See
+[Version your app](https://developer.android.com/studio/publish/versioning#appversioning)
+for more on how it is used and how it differs from [`version`](#version).
+
 </td>
 </tr>
 <tr>
@@ -334,6 +359,7 @@ Introduced in
 <td>
 
 Use this property for the debug signing config for the app. The value `storeFile` is required. Android defaults will be provided for other properties.
+
 </td>
 </tr>
 <tr>
@@ -341,6 +367,7 @@ Use this property for the debug signing config for the app. The value `storeFile
 <td>
 
 Use this property to specify the alias of key to use in the store
+
 </td>
 </tr>
 <tr>
@@ -348,6 +375,7 @@ Use this property to specify the alias of key to use in the store
 <td>
 
 Use this property to specify the password of key in the store
+
 </td>
 </tr>
 <tr>
@@ -355,6 +383,7 @@ Use this property to specify the password of key in the store
 <td>
 
 Use this property to specify the relative file path to the key store file
+
 </td>
 </tr>
 <tr>
@@ -362,6 +391,7 @@ Use this property to specify the relative file path to the key store file
 <td>
 
 Use this property to specify the password of the key store
+
 </td>
 </tr>
 <tr>
@@ -369,6 +399,7 @@ Use this property to specify the password of the key store
 <td>
 
 Use this property for the release signing config for the app. The value `storeFile` is required. Android defaults will be provided for other properties.
+
 </td>
 </tr>
 <tr>
@@ -376,6 +407,7 @@ Use this property for the release signing config for the app. The value `storeFi
 <td>
 
 Use this property to specify the alias of key to use in the store
+
 </td>
 </tr>
 <tr>
@@ -383,6 +415,7 @@ Use this property to specify the alias of key to use in the store
 <td>
 
 Use this property to specify the password of key in the store
+
 </td>
 </tr>
 <tr>
@@ -390,6 +423,7 @@ Use this property to specify the password of key in the store
 <td>
 
 Use this property to specify the relative file path to the key store file
+
 </td>
 </tr>
 <tr>
@@ -397,6 +431,7 @@ Use this property to specify the relative file path to the key store file
 <td>
 
 Use this property to specify the password of the key store
+
 </td>
 </tr>
 <tr>
@@ -404,6 +439,7 @@ Use this property to specify the password of the key store
 <td>
 
 iOS specific properties go here.
+
 </td>
 </tr>
 <tr>
@@ -411,6 +447,17 @@ iOS specific properties go here.
 <td>
 
 Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="ios.buildNumber" />.buildNumber</td>
+<td>
+
+Similar to [`version`](#version), but is not shown to users. This is a required
+key for App Store. The equivalent key in `Info.plist` is
+[`CFBundleVersion`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleversion).
+
 </td>
 </tr>
 <tr>
@@ -460,6 +507,7 @@ Introduced in
 <td>
 
 Sets a custom path to React Native. Useful for when `require("react-native")` does not return the desired path.
+
 </td>
 </tr>
 <tr>
@@ -467,6 +515,7 @@ Sets a custom path to React Native. Useful for when `require("react-native")` do
 <td>
 
 macOS specific properties go here.
+
 </td>
 </tr>
 <tr>
@@ -474,6 +523,17 @@ macOS specific properties go here.
 <td>
 
 Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.buildNumber" />.buildNumber</td>
+<td>
+
+Similar to [`version`](#version), but is not shown to users. This is a required
+key for App Store. The equivalent key in `Info.plist` is
+[`CFBundleVersion`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleversion).
+
 </td>
 </tr>
 <tr>
@@ -523,6 +583,7 @@ Introduced in
 <td>
 
 Sets a custom path to React Native for macOS. Useful for when `require("react-native-macos")` does not return the desired path.
+
 </td>
 </tr>
 <tr>
@@ -530,6 +591,7 @@ Sets a custom path to React Native for macOS. Useful for when `require("react-na
 <td>
 
 Windows specific properties go here.
+
 </td>
 </tr>
 <tr>
