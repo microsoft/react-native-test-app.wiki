@@ -5,7 +5,7 @@
 - [CocoaPods](#cocoapods)
 - [Custom Bundle Identifier](#custom-bundle-identifier)
 - [Extra Resources](#extra-resources)
-- [Fabric](#fabric)
+- [Fabric and TurboModule](#fabric-and-turbomodule)
 - [Flipper (iOS only)](#flipper-ios-only)
 - [Hermes](#hermes)
 - [Notifications](#notifications)
@@ -102,9 +102,17 @@ use_test_app! do |target|
 end
 ```
 
-## Fabric
+## Fabric and TurboModule
 
-As of [v1.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.2.0), you can enable Fabric if you're on React Native 0.68 or greater. Pass `:fabric_enabled => true` to `use_test_app!` like below:
+You can enable Fabric (as of [v1.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.2.0)) and TurboModule (as of [v1.5.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.5.0)) if you're on React Native 0.68 or greater.
+
+Set an environment variable when running `pod install`:
+
+```sh
+RCT_NEW_ARCH_ENABLED=1 pod install
+```
+
+You can also enable Fabric or TurboModule separately by passing the appropriate option to `use_test_app!` like below:
 
 ```diff
  require_relative '../node_modules/react-native-test-app/test_app.rb'
@@ -112,10 +120,12 @@ As of [v1.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/1
  workspace 'Example.xcworkspace'
 
 -use_test_app!
-+use_test_app! :fabric_enabled => true
++use_test_app! :fabric_enabled => true, :turbomodule_enabled => false
 ```
 
-Then run `pod install` to update the Xcode project. Note that Fabric is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-ios).
+Then run `pod install` to update the Xcode project.
+
+Note that both Fabric and TurboModule are still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-ios).
 
 ## Flipper (iOS only)
 
