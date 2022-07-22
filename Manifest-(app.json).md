@@ -106,7 +106,7 @@ integers, such as 1.3.11.
   instead.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/1.4.0'>1.4.0</a>.
+[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
 
 </td>
 </tr>
@@ -129,7 +129,7 @@ When set, the test app will look for the following files on startup:
 - `myRoot.bundle`
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.9.0'>0.9.0</a>.
+[0.9.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.0).
 
 </td>
 </tr>
@@ -145,7 +145,7 @@ Defaults to multi-app mode.
 For more details, see [its dedicated page](Single-app-Mode).
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/1.3.0'>1.3.0</a>.
+[1.3.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.0).
 
 </td>
 </tr>
@@ -233,7 +233,7 @@ public void onAttach(@NonNull Context context) {
 On iOS/macOS, you can have native view controllers on the home screen by using
 their Objective-C names as app key (Swift classes can declare Objective-C names
 with the
-<a href='https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc'>`@objc`</a>
+[`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc)
 attribute):
 
 ```javascript
@@ -322,7 +322,7 @@ to determine whether one version is more recent than another. See
 for more on how it is used and how it differs from [`version`](#version).
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/1.4.0'>1.4.0</a>.
+[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
 
 </td>
 </tr>
@@ -359,7 +359,7 @@ for the debug and release flavors:
 ```
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.11.0'>0.11.0</a>.
+[0.11.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.11.0).
 
 </td>
 </tr>
@@ -464,11 +464,13 @@ Use this property to set the bundle identifier of the final app bundle. This is 
 <td>
 
 Similar to [`version`](#version), but is not shown to users. This is a required
-key for App Store. The equivalent key in `Info.plist` is
+key for App Store.
+
+The equivalent key in `Info.plist` is
 [`CFBundleVersion`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleversion).
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/1.4.0'>1.4.0</a>.
+[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
 
 </td>
 </tr>
@@ -477,12 +479,13 @@ Introduced in
 <td>
 
 Specifies the path to a custom
-<a href='https://developer.apple.com/documentation/bundleresources/entitlements'>Entitlements</a>
-file. The path should be relative to `app.json`. This is the same as setting
-`CODE_SIGN_ENTITLEMENTS` in Xcode.
+[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements)
+file. The path should be relative to `app.json`.
+
+This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.9.7'>0.9.7</a>.
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -492,11 +495,12 @@ Introduced in
 
 Sets the
 <a href='https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW1'>code
-signing identity</a> to use when signing code. This is the same as setting
-`CODE_SIGN_IDENTITY` in Xcode.
+signing identity</a> to use when signing code.
+
+This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.9.7'>0.9.7</a>.
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -506,11 +510,12 @@ Introduced in
 
 Sets the
 <a href='https://help.apple.com/xcode/mac/current/#/dev23aab79b4'>development
-team</a> that the app should be assigned to. This is the same as setting
-`DEVELOPMENT_TEAM` in Xcode.
+team</a> that the app should be assigned to.
+
+This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.9.7'>0.9.7</a>.
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -543,11 +548,13 @@ Use this property to set the bundle identifier of the final app bundle. This is 
 <td>
 
 Similar to [`version`](#version), but is not shown to users. This is a required
-key for App Store. The equivalent key in `Info.plist` is
+key for App Store.
+
+The equivalent key in `Info.plist` is
 [`CFBundleVersion`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleversion).
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/1.4.0'>1.4.0</a>.
+[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
 
 </td>
 </tr>
@@ -556,12 +563,13 @@ Introduced in
 <td>
 
 Specifies the path to a custom
-<a href='https://developer.apple.com/documentation/bundleresources/entitlements'>Entitlements</a>
-file. The path should be relative to `app.json`. This is the same as setting
-`CODE_SIGN_ENTITLEMENTS` in Xcode.
+[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements)
+file. The path should be relative to `app.json`.
+
+This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.9.7'>0.9.7</a>.
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -571,11 +579,12 @@ Introduced in
 
 Sets the
 <a href='https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW1'>code
-signing identity</a> to use when signing code. This is the same as setting
-`CODE_SIGN_IDENTITY` in Xcode.
+signing identity</a> to use when signing code.
+
+This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.9.7'>0.9.7</a>.
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -585,11 +594,12 @@ Introduced in
 
 Sets the
 <a href='https://help.apple.com/xcode/mac/current/#/dev23aab79b4'>development
-team</a> that the app should be assigned to. This is the same as setting
-`DEVELOPMENT_TEAM` in Xcode.
+team</a> that the app should be assigned to.
+
+This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.9.7'>0.9.7</a>.
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -620,7 +630,7 @@ Changes to this property will not be automatically be picked up; you need to
 re-run `npx install-windows-test-app` to update the solution.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/0.5.5'>0.5.5</a>.
+[0.5.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.5.5).
 
 </td>
 </tr>
@@ -633,7 +643,7 @@ signing. Changes to this property will not be automatically be picked up; you
 need to re-run `npx install-windows-test-app` to update the solution.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/1.1.0'>1.1.0</a>.
+[1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0).
 
 </td>
 </tr>
@@ -646,7 +656,7 @@ Changes to this property will not be automatically be picked up; you need to
 re-run `npx install-windows-test-app` to update the solution.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/1.1.0'>1.1.0</a>.
+[1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0).
 
 </td>
 </tr>
@@ -659,7 +669,7 @@ Changes to this property will not be automatically be picked up; you need to
 re-run `npx install-windows-test-app` to update the solution.
 
 Introduced in
-<a href='//github.com/microsoft/react-native-test-app/releases/tag/1.1.0'>1.1.0</a>.
+[1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0).
 
 </td>
 </tr>
