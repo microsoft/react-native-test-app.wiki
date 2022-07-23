@@ -74,7 +74,9 @@ You can skip steps 4, 6-8.
 
 ## Fabric and TurboModule
 
-You can enable Fabric (as of [v1.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.2.0)) and TurboModule (as of [v1.5.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.5.0)) if you're on React Native 0.68 or greater. Add `newArchEnabled=true` to your `gradle.properties`:
+You can enable Fabric (as of [v1.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.2.0)) and TurboModule (as of [v1.5.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.5.0)) if you're on React Native 0.68 or greater.
+
+Add `newArchEnabled=true` to your `gradle.properties`:
 
 ```diff
  # Enable new architecture, i.e. Fabric + TurboModule - implies USE_FABRIC=1.
@@ -87,6 +89,29 @@ You can enable Fabric (as of [v1.2.0](https://github.com/microsoft/react-native-
 ```
 
 You can also enable Fabric separately by adding `USE_FABRIC=1`.
+
+Make sure that your `build.gradle` is up-to-date:
+
+```
+     buildscript {
+         def androidTestAppDir = "../node_modules/react-native-test-app/android"
+         apply(from: "${androidTestAppDir}/dependencies.gradle")
+    +    apply(from: "${androidTestAppDir}/test-app-util.gradle")
+
+         repositories {
+             mavenCentral()
+    @@ -8,8 +9,12 @@ buildscript {
+         }
+
+         dependencies {
+             classpath("com.android.tools.build:gradle:${androidPluginVersion}")
+    +        if (isNewArchitectureEnabled(project)) {
+    +            classpath("com.facebook.react:react-native-gradle-plugin")
+    +            classpath("de.undercouch:gradle-download-task:5.1.0")
+    +        }
+         }
+     }
+```
 
 Note that both Fabric and TurboModule are still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-android).
 
