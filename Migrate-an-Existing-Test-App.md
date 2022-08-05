@@ -76,6 +76,35 @@ Next, we need to open `app.json` and declare all the components that are availab
 
 `appKey` is the first argument you pass to `AppRegistry.registerComponent("WebviewExample", ...)`. Adding an entry for every `AppRegistry.registerComponent()` call you have is a good start. You can also add the same app key, but with different initial properties. You can read more about that and other things you can configure in [Manifest (app.json)](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)).
 
+You might also need to modify the new example app `react-native.config.js` file to add extra logic to ensure that the react-native CLI will correctly identify the project:
+```diff
++ const project = (() => {
++   try {
++     const {
++       androidManifestPath,
++       iosProjectPath,
++     } = require('react-native-test-app');
++     const iosProject = iosProjectPath('ios');
++     return {
++       android: {
++         sourceDir: 'android',
++         manifestPath: androidManifestPath(path.join(__dirname, 'android')),
++       },
++ 
++       ...(iosProject ? { ios: { project: iosProject } } : undefined),
++     };
++   } catch (_) {
++     return undefined;
++   }
++ })();
+
+module.exports = {
++  ...(project ? { project } : undefined),
+  dependencies: {
+```
+
+On top of this, remember to add any other native-side build configuration settings that were present in the `example-prev`, such as extra references in the `android/build.gradle`, as we had to do when migrating `@react-native-community/blur` [in this PR](https://github.com/Kureev/react-native-blur/pull/484/files) (we needed to add `maven { url 'https://www.jitpack.io/' }` to ingest one non-standard dependency).
+
 ## Building the Test App
 
 Now we should be good to go:
