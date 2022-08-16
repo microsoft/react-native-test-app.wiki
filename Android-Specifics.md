@@ -6,6 +6,7 @@
 - [Detox](#detox)
 - [Fabric and TurboModule](#fabric-and-turbomodule)
 - [Flipper](#flipper)
+- [Kotlin](#kotlin)
 - [Signing Your App](#signing-your-app)
   - [Via the Manifest (`app.json`)](#via-the-manifest-appjson)
   - [Via Gradle](#via-gradle)
@@ -129,6 +130,18 @@ As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0
 
  # To disable Flipper, set it to `false` instead:
  #FLIPPER_VERSION=false
+```
+
+## Kotlin
+
+As of [1.6.5](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.5), you can specify the Kotlin version to build against in `gradle.properties`:
+
+```diff
+ #ANDROID_NDK_VERSION=21.4.7075529
+
+ # Version of Kotlin to build against.
+-#KOTLIN_VERSION=1.7.10
++KOTLIN_VERSION=1.6.21
 ```
 
 ## Signing Your App
