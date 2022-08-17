@@ -89,7 +89,7 @@ Add `newArchEnabled=true` to your `gradle.properties`:
  #ANDROID_NDK_VERSION=21.4.7075529
 ```
 
-You can also enable Fabric separately by adding `USE_FABRIC=1`.
+`newArchEnabled` will enable both Fabric and TurboModule. If you don't need TurboModule, you can enable Fabric separately by adding `USE_FABRIC=1`.
 
 Make sure that your `build.gradle` is up-to-date:
 
