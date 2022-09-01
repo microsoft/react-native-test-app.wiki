@@ -2,6 +2,7 @@
 
 **Contents**
 - [Dependencies](#dependencies)
+- [Clang Sanitizers](#clang-sanitizers)
 - [CocoaPods](#cocoapods)
 - [Custom Bundle Identifier](#custom-bundle-identifier)
 - [Extra Resources](#extra-resources)
@@ -19,6 +20,22 @@
 - **[dev]** [Homebrew](https://brew.sh/)
 - **[dev]** [Node](https://nodejs.org/) 14 LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
+
+## Clang Sanitizers
+
+For security reasons, Clang Sanitizers are enabled by default in the Debug configuration. You can disable them via build settings when building with `xcodebuild`:
+
+```sh
+xcodebuild \
+	-workspace Example.xcworkspace \
+	-scheme Example \
+	-configuration Debug \
+	CLANG_ADDRESS_SANITIZER=NO \
+	CLANG_UNDEFINED_BEHAVIOR_SANITIZER=NO \
+	OTHER_CFLAGS='$(inherited) -fstack-protector-strong' \
+	OTHER_LDFLAGS='$(inherited) -fstack-protector-strong' \
+	build
+```
 
 ## CocoaPods
 
