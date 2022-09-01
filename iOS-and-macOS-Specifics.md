@@ -23,7 +23,7 @@
 
 ## Clang Sanitizers
 
-For security reasons, Clang Sanitizers are enabled by default in the Debug configuration. You can disable them via build settings when building with `xcodebuild`:
+For security reasons, Clang sanitizers are enabled by default in the Debug configuration. You can disable them via build settings when building with `xcodebuild`:
 
 ```sh
 xcodebuild \
