@@ -10,10 +10,12 @@
   - [android](#android)
     - [package](#android.package)
     - [versionCode](#android.versionCode)
+    - [icons](#android.icons)
     - [signingConfigs](#android.signingConfigs)
   - [ios](#ios)
     - [bundleIdentifier](#ios.bundleIdentifier)
     - [buildNumber](#ios.buildNumber)
+    - [icons](#ios.icons)
     - [codeSignEntitlements](#ios.codeSignEntitlements)
     - [codeSignIdentity](#ios.codeSignIdentity)
     - [developmentTeam](#ios.developmentTeam)
@@ -21,6 +23,7 @@
   - [macos](#macos)
     - [bundleIdentifier](#macos.bundleIdentifier)
     - [buildNumber](#macos.buildNumber)
+    - [icons](#macos.icons)
     - [codeSignEntitlements](#macos.codeSignEntitlements)
     - [codeSignIdentity](#macos.codeSignIdentity)
     - [developmentTeam](#macos.developmentTeam)
@@ -327,6 +330,25 @@ Introduced in
 </td>
 </tr>
 <tr>
+<td valign='baseline'><a name="android.icons" />.icons</td>
+<td>
+
+Path to resources folder containing launcher icons for the app.
+
+If you're configuring icons for the first time, set this property to the path
+where you want to store your icons, then use
+[Image Asset Studio](https://developer.android.com/studio/write/image-asset-studio#access)
+to generate the assets.
+
+You can read more about Android adaptive icons in the
+[Android documentation](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive).
+
+Introduced in
+[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0).
+
+</td>
+</tr>
+<tr>
 <td valign='baseline'><a name="android.signingConfigs" />.signingConfigs</td>
 <td>
 
@@ -475,6 +497,48 @@ Introduced in
 </td>
 </tr>
 <tr>
+<td valign='baseline'><a name="ios.icons" />.icons</td>
+<td>
+
+Information about all of the icons used by the app.
+
+Icons for all sizes and scales are generated for you so long as you provide PNGs
+measuring 1024x1024 pixels here.
+
+You can read more about app icons in the
+[Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons).
+
+The equivalent key in `Info.plist` is
+[`CFBundleIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons).
+
+Introduced in
+[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'>..primaryIcon</td>
+<td>
+
+The primary icon for the Home screen and Settings app, among others.
+
+The equivalent key in `Info.plist` is
+[`CFBundlePrimaryIcon`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundleprimaryicon).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'>..alternateIcons</td>
+<td>
+
+The primary icon for the Home screen and Settings app, among others.
+
+The equivalent key in `Info.plist` is
+[`CFBundleAlternateIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundlealternateicons).
+
+</td>
+</tr>
+<tr>
 <td valign='baseline'><a name="ios.codeSignEntitlements" />.codeSignEntitlements</td>
 <td>
 
@@ -555,6 +619,48 @@ The equivalent key in `Info.plist` is
 
 Introduced in
 [1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.icons" />.icons</td>
+<td>
+
+Information about all of the icons used by the app.
+
+Icons for all sizes and scales are generated for you so long as you provide PNGs
+measuring 1024x1024 pixels here.
+
+You can read more about app icons in the
+[Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons).
+
+The equivalent key in `Info.plist` is
+[`CFBundleIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons).
+
+Introduced in
+[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'>..primaryIcon</td>
+<td>
+
+The primary icon for the Home screen and Settings app, among others.
+
+The equivalent key in `Info.plist` is
+[`CFBundlePrimaryIcon`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundleprimaryicon).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'>..alternateIcons</td>
+<td>
+
+The primary icon for the Home screen and Settings app, among others.
+
+The equivalent key in `Info.plist` is
+[`CFBundleAlternateIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundlealternateicons).
 
 </td>
 </tr>
