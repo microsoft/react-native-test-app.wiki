@@ -10,7 +10,7 @@
 
 ## Android NDK: ERROR:/~/android/src/main/jni/Android.mk:fb: LOCAL_SRC_FILES points to a missing file
 
-If you're seeing this build error with `newArchEnabled=true`, you're likely hitting a race condition that will be fixed in a later version of Gradle.
+If you're seeing this build error with `newArchEnabled=true`, you're likely using a library that doesn't support autolinking TurboModule. Please file an issue in their repo.
 
 ```
   Android NDK: ERROR:/~/node_modules/react-native-safe-area-context/android/src/main/jni/Android.mk:fb: LOCAL_SRC_FILES points to a missing file
