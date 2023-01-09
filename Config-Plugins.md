@@ -14,7 +14,7 @@ In order to use a config plugin in `react-native-test-app`, there are two things
         "@types/react-native": "^0.68.0",
         "jest": "^27.0.0",
    ```
-2. Add the config plugins you want to use in your `app.json` under the `plugins`. In the example below, we're adding the config plugin for Reanimated that comes bundled `react-native-test-app`:
+2. Add the config plugins you want to use in your `app.json` under `plugins`. In the example below, we're adding the config plugin for Reanimated that comes bundled `react-native-test-app`:
    ```diff
           "presentationStyle": "modal"
         }
