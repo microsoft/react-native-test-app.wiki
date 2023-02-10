@@ -79,7 +79,7 @@ While we try not to hard code any assumptions, we've only tested `react-native-t
     ```
     my-awesome-component
     ├── android
-    │   └── settings.gradle
+    │   └── build.gradle
     ├── example
     │   ├── App.js
     │   └── package.json
