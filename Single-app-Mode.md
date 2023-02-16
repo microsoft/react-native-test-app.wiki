@@ -52,3 +52,19 @@ Save and regenerate your project (`pod install` on iOS/macOS or `yarn install-wi
 - iOS: [ios.codeSignEntitlements](Manifest-(app.json)#ios.codeSignEntitlements)
 - macOS: [macos.codeSignEntitlements](Manifest-(app.json)#macos.codeSignEntitlements)
 - Windows: [windows.certificateKeyFile](Manifest-(app.json)#windows.certificateKeyFile)
+
+## (experimental) use RNTA in Single App Mode for app development
+
+*(we are still evaluating and testing this approach - use at your own risk)*
+
+In this mode, by most intent and purposes, RNTA can act as a vanilla react-native project; we have setup a special command, `init`, to mirror partially the experience provided by the RN CLI command `npx react-native init`. To use the command, write in your CLI:
+
+```sh
+npx --package react-native-test-app --legacy-peer-deps init --version 0.71
+```
+
+You will be greeted by an interactive CLI for some base setup, after which you can `cd` into the new generated project. Now you can to base setup steps like `git init` and `yarn install`; and `pod install` on iOS/macOS or `yarn install-windows-test-app` on Windows to generate the needed files for building.
+
+Once that's done, you can use `yarn (android|ios|macos|windows)` to start the app; this command will not open/start Metro for you, so open a secondary terminal window on the project root and run `yarn start` from there.
+
+You will find that `App.tsx/js` will match the standard react native vanilla template, and from this point onward, you can keep developing your code as you would in a normal vanilla RN project.
