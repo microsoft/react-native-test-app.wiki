@@ -1,4 +1,4 @@
-> `react-native-test-app` added support for Expo's Config Plugins in [version 2.0](https://github.com/microsoft/react-native-test-app/releases/tag/2.0.0). You can find the full documentation here: https://docs.expo.dev/guides/config-plugins/
+> `react-native-test-app` added support for Expo's Config Plugins in [version 2.0](https://github.com/microsoft/react-native-test-app/releases/tag/2.0.0). You can find the full documentation here: https://docs.expo.dev/config-plugins/introduction/
 
 ## Usage
 
