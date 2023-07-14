@@ -203,7 +203,7 @@ Additional schemes can be added to [Info.plist](https://github.com/microsoft/rea
 
 ## Using View Controllers
 
-On iOS/macOS, you can have native view controllers on the home screen by using their Objective-C names when declaring components (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/ReferenceManual/Attributes.html#objc) attribute):
+On iOS/macOS, you can have native view controllers on the home screen by using their Objective-C names when declaring components (Swift classes can declare Objective-C names with the [`@objc`](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/attributes/#objc) attribute):
 
 ```js
 "components": [
@@ -212,4 +212,12 @@ On iOS/macOS, you can have native view controllers on the home screen by using t
     "displayName": "App"
   }
 ]
+```
+
+The view controller must implement an initializer that accepts a `ReactNativeHost` instance:
+
+```objc
+@interface MyViewController : NSObject
+- (instancetype)initWithHost:(ReactNativeHost *)host;
+@end
 ```
