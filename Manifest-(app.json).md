@@ -257,6 +257,17 @@ The view controller must implement an initializer that accepts a
 @end
 ```
 
+Or in Swift:
+
+```swift
+@objc(MyViewController)
+class MyViewController: UIViewController {
+    @objc init(host: ReactNativeHost) {
+        // Initialize
+    }
+}
+```
+
 </td>
 </tr>
 <tr>
