@@ -8,7 +8,7 @@ Run the prepare script:
 node scripts/prepare-viewfinder.mjs
 ```
 
-This will modify `package.json` and `app.json`, and install dependencies. The script uses [`@rnx-kit/dep-check`](https://microsoft.github.io/rnx-kit/docs/dependencies) to ensure all the dependencies are up-to-date.
+This will modify `package.json` and `app.json`, and install dependencies. The script uses [`@rnx-kit/align-deps`](https://microsoft.github.io/rnx-kit/docs/dependencies) to ensure all the dependencies are up-to-date.
 
 Next, build for the desired platform:
 
