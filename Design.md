@@ -1,3 +1,5 @@
+> [!NOTE]
+>
 > This RFC was submitted to [React Native: Discussions and Proposals](https://github.com/react-native-community/discussions-and-proposals/pull/204).
 
 ---
