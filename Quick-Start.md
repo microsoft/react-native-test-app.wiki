@@ -6,8 +6,8 @@ yarn add react-native-test-app --dev
 yarn init-test-app
 ```
 
-In this example, we will create a project named "sample" in `sample` with test
-apps for all platforms:
+In this example, we will create a project named "sample" in `sample` folder with
+test apps for all platforms:
 
 ```sh
 ✔ What is the name of your test app? … sample
@@ -85,22 +85,22 @@ workspace:
 open ios/Sample.xcworkspace
 ```
 
-> **Note:** If you made changes to `app.json` or any other assets, you should
-> re-run `pod install` to make sure that the changes are included in the Xcode
-> project.
+> [!NOTE]
+>
+> If you made changes to `app.json` or any other assets, you should re-run
+> `pod install` to make sure that the changes are included in the Xcode project.
 
 ### macOS
 
 Bundle the JS code and assets by running:
 
 ```sh
-yarn build:ios
+yarn build:macos
 ```
 
 If you're going to use the development server, you can skip this step.
 
-Before you can run the macOS app, you must first install its native
-dependencies:
+Before you can run the macOS app, you must first install its native dependencies:
 
 ```sh
 pod install --project-directory=macos
@@ -120,19 +120,20 @@ workspace:
 open macos/Sample.xcworkspace
 ```
 
-> **Note:** If you made changes to `app.json` or any other assets, you should
-> re-run `pod install` to make sure that the changes are included in the Xcode
-> project.
+> [!NOTE]
+>
+> If you made changes to `app.json` or any other assets, you should re-run
+> `pod install` to make sure that the changes are included in the Xcode project.
 
 ### Windows
 
 Bundle the JS code and assets by running:
 
 ```sh
-yarn build:ios
+yarn build:windows
 ```
 
-Before you can run the Windows app, you must first generate it:
+Before you can run the Windows app, you must first generate the project:
 
 ```sh
 npx install-windows-test-app --use-nuget
@@ -151,9 +152,10 @@ solution file:
 start windows/Sample.sln
 ```
 
-If you choose to use Visual Studio, remember to first set the target platform to
-`x64`. It is set to `ARM` by default.
+If you choose to use Visual Studio, make sure the target platform is set to
+`x64`. It is usually set to `ARM` by default.
 
-> **Note:** If you made changes to `app.json` or any other assets, you should
-> re-run `install-windows-test-app` to make sure that the changes are included
-> in the Visual Studio project.
+> [!NOTE]
+> If you made changes to `app.json` or any other assets, you should re-run
+> `install-windows-test-app` to make sure that the changes are included in the
+> Visual Studio project.
