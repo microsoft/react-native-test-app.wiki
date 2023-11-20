@@ -156,6 +156,7 @@ If you choose to use Visual Studio, make sure the target platform is set to
 `x64`. It is usually set to `ARM` by default.
 
 > [!NOTE]
+>
 > If you made changes to `app.json` or any other assets, you should re-run
 > `install-windows-test-app` to make sure that the changes are included in the
 > Visual Studio project.
