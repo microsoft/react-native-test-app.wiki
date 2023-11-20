@@ -1,3 +1,5 @@
+> [!NOTE]
+>
 > Windows is supported as of [v0.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.2.0).
 
 **Contents**
