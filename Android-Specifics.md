@@ -1,3 +1,5 @@
+> [!NOTE]
+>
 > Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7).
 
 **Contents**
