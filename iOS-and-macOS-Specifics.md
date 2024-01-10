@@ -10,11 +10,11 @@
 - [Custom Bundle Identifier](#custom-bundle-identifier)
 - [Extra Resources](#extra-resources)
 - [Fabric and TurboModule](#fabric-and-turbomodule)
-- [Flipper (iOS only)](#flipper-ios-only)
 - [Hermes](#hermes)
 - [Notifications](#notifications)
 - [Supported URL Schemes](#supported-url-schemes)
 - [Using View Controllers](#using-view-controllers)
+- [Flipper (deprecated as of 3.0)](#flipper-deprecated-as-of-30)
 
 ## Dependencies
 
@@ -147,24 +147,6 @@ Then run `pod install` to update the Xcode project.
 
 Note that both Fabric and TurboModule are still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-ios).
 
-## Flipper (iOS only)
-
-As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, add `use_flipper!` to your `Podfile` just above `use_test_app!`.
-
-```diff
- require_relative '../node_modules/react-native-test-app/test_app.rb'
-
- workspace 'Example.xcworkspace'
-
-+# To use Flipper 0.33.1:
-+use_flipper!({ 'Flipper' => '~> 0.33.1' })
-
- # To disable Flipper, just pass `false` instead:
- #use_flipper!(false)
-
- use_test_app!
-```
-
 ## Hermes
 
 As of [v0.3.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.3.7), you can enable Hermes by passing `:hermes_enabled => true` to `use_test_app!` like below:
@@ -234,4 +216,22 @@ class MyViewController: UIViewController {
         // Initialize
     }
 }
+```
+
+## Flipper (deprecated as of 3.0)
+
+As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, add `use_flipper!` to your `Podfile` just above `use_test_app!`.
+
+```diff
+ require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+ workspace 'Example.xcworkspace'
+
++# To use Flipper 0.33.1:
++use_flipper!({ 'Flipper' => '~> 0.33.1' })
+
+ # To disable Flipper, just pass `false` instead:
+ #use_flipper!(false)
+
+ use_test_app!
 ```
