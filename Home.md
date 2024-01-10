@@ -56,12 +56,12 @@ Support for web is currently unplanned. See also [#812](https://github.com/micro
 
 - **Android**:
   - [Android Studio](https://developer.android.com/studio)
-    - Android SDK Platform 29
+    - Android SDK Platform 34
     - Android SDK Build-Tools 30.0.3
     - To install the required SDKs, go into **Preferences** ❭ **Appearance &
       Behavior** ❭ **System Settings** ❭ **Android SDK**
 - **iOS/macOS**:
-  - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 13 or later
+  - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 14 or later
   - [CocoaPods](https://cocoapods.org/)
   - **[dev]** [Homebrew](https://brew.sh/)
 - **Windows**:
@@ -70,7 +70,7 @@ Support for web is currently unplanned. See also [#812](https://github.com/micro
     is turned on in Windows Settings app
   - Install development dependencies as described in the
     [React Native for Windows documentation](https://microsoft.github.io/react-native-windows/docs/rnw-dependencies)
-- **[dev]** [Node](https://nodejs.org/) 14 LTS
+- **[dev]** [Node](https://nodejs.org/) LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
 ## Folder Structures
