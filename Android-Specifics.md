@@ -7,12 +7,12 @@
 - [Custom Application ID](#custom-application-id)
 - [Detox](#detox)
 - [Fabric and TurboModule](#fabric-and-turbomodule)
-- [Flipper](#flipper)
 - [Kotlin](#kotlin)
 - [Signing Your App](#signing-your-app)
   - [Via the Manifest (`app.json`)](#via-the-manifest-appjson)
   - [Via Gradle](#via-gradle)
 - [Using `Fragment`s](#using-fragments)
+- [Flipper (deprecated as of 3.0)](#flipper-deprecated-as-of-30)
 
 ## Dependencies
 
@@ -118,22 +118,6 @@ Make sure that your `build.gradle` is up-to-date:
 
 Note that both Fabric and TurboModule are still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-android).
 
-## Flipper
-
-As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, define `FLIPPER_VERSION` in your `gradle.properties`:
-
-```diff
- # These properties are required to enable AndroidX for the test app.
- android.useAndroidX=true
- android.enableJetifier=true
-
-+# To use Flipper 0.33.1:
-+FLIPPER_VERSION=0.33.1
-
- # To disable Flipper, set it to `false` instead:
- #FLIPPER_VERSION=false
-```
-
 ## Kotlin
 
 As of [1.6.5](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.5), you can specify the Kotlin version to build against in `gradle.properties`:
@@ -229,4 +213,20 @@ public void onAttach(@NonNull Context context) {
         context.getSystemService("service:reactNativeHostService");
     ReactInstanceManager reactInstanceManager = reactNativeHost.getReactInstanceManager();
 }
+```
+
+## Flipper (deprecated as of 3.0)
+
+As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, define `FLIPPER_VERSION` in your `gradle.properties`:
+
+```diff
+ # These properties are required to enable AndroidX for the test app.
+ android.useAndroidX=true
+ android.enableJetifier=true
+
++# To use Flipper 0.33.1:
++FLIPPER_VERSION=0.33.1
+
+ # To disable Flipper, set it to `false` instead:
+ #FLIPPER_VERSION=false
 ```
