@@ -24,10 +24,13 @@ Starting with a fresh clone of `react-native-webview`:
 2. Add `react-native-test-app` as a dev dependency
    ```sh
    yarn add react-native-test-app --dev
+   npm add react-native-test-app --save-dev
    ```
 3. Initialize a new test app
    ```sh
-   yarn init-test-app
+   yarn init-test-app 
+   npm exec init-test-app
+   
    # ✔ What is the name of your test app? … WebviewExample
    # ✔ Which platforms do you need test apps for? › Android, iOS, macOS, Windows
    # ✔ Where should we create the new project? … example
