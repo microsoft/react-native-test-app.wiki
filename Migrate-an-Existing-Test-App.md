@@ -24,12 +24,12 @@ Starting with a fresh clone of `react-native-webview`:
 2. Add `react-native-test-app` as a dev dependency
    ```sh
    yarn add react-native-test-app --dev
-   npm add react-native-test-app --save-dev
+   # OR: npm add react-native-test-app --save-dev
    ```
 3. Initialize a new test app
    ```sh
    yarn init-test-app 
-   npx init-test-app
+   # OR: npx init-test-app
    
    # ✔ What is the name of your test app? … WebviewExample
    # ✔ Which platforms do you need test apps for? › Android, iOS, macOS, Windows
@@ -62,49 +62,44 @@ First, make sure that your component is added to `package.json`. The easiest way
    "devDependencies": {
 ```
 
-Next, we need to open `app.json` and declare all the components that are available.
+If you are using the relative path as shown in the code snippet above, you will very likely also need to change your `metro.config.js` to add this to the config:
+
+```diff
+const config = {
+  resolver: {
+    blacklistRE: blockList,
+    blockList,
+  },
+  transformer: {
+    getTransformOptions: async () => ({
+      transform: {
+        experimentalImportSupport: false,
+        inlineRequires: false,
+      },
+    }),
+  },
++  watchFolders: [
++    path.join(__dirname, 'node_modules', 'react-native-webview'),
++  ],
+};
+```
+
+Next, we need to open `app.json` and make sure that the `WebviewExample` component object is present:
 
 ```diff
    "name": "WebviewExample",
    "displayName": "WebviewExample",
    "components": [
-+    {
-+      "appKey": "WebviewExample",
-+      "displayName": "WebviewExample"
-+    }
+    {
+      "appKey": "WebviewExample",       // THIS PART HERE
+      "displayName": "WebviewExample"   // THIS PART HERE
+    }
    ],
    "resources": {
      "android": [
 ```
 
-`appKey` is the first argument you pass to `AppRegistry.registerComponent("WebviewExample", ...)`. Adding an entry for every `AppRegistry.registerComponent()` call you have is a good start. You can also add the same app key, but with different initial properties. You can read more about that and other things you can configure in [Manifest (app.json)](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)).
-
-You might also need to modify the new example app `react-native.config.js` file to add extra logic to ensure that the react-native CLI will correctly identify the project:
-```diff
-+ const project = (() => {
-+   try {
-+     const {
-+       androidManifestPath,
-+       iosProjectPath,
-+     } = require('react-native-test-app');
-+     const iosProject = iosProjectPath('ios');
-+     return {
-+       android: {
-+         sourceDir: 'android',
-+         manifestPath: androidManifestPath(path.join(__dirname, 'android')),
-+       },
-+ 
-+       ...(iosProject ? { ios: { project: iosProject } } : undefined),
-+     };
-+   } catch (_) {
-+     return undefined;
-+   }
-+ })();
-
-module.exports = {
-+  ...(project ? { project } : undefined),
-  dependencies: {
-```
+`appKey` is the first argument you pass to `AppRegistry.registerComponent("WebviewExample", ...)`. Adding an entry for every `AppRegistry.registerComponent()` call you have is a good start - if you have more than one. You can also add the same app key, but with different initial properties. You can read more about that and other things you can configure in [Manifest (app.json)](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)).
 
 On top of this, remember to add any other native-side build configuration settings that were present in the `example-prev`, such as extra references in the `android/build.gradle`, as we had to do when migrating `@react-native-community/blur` [in this PR](https://github.com/Kureev/react-native-blur/pull/484/files) (we needed to add `maven { url 'https://www.jitpack.io/' }` to ingest one non-standard dependency).
 
@@ -115,15 +110,20 @@ Now we should be good to go:
 1. Install npm dependencies
    ```sh
    yarn
+   # OR: npm i
    ```
 2. Build and run the test app
    ```sh
    pod install --project-directory=ios
    yarn ios
+   # OR: npm run ios
+   yarn android
+   # OR: npm run android
    ```
 3. While the app is building, you should start the dev server in a new terminal
    ```sh
    yarn start
+   # OR: npm run start
    ```
 
 If you want to start the test app for other platforms, have a look at [Quick Start](https://github.com/microsoft/react-native-test-app#quick-start).
