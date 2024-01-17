@@ -29,7 +29,7 @@ Starting with a fresh clone of `react-native-webview`:
 3. Initialize a new test app
    ```sh
    yarn init-test-app 
-   npm exec init-test-app
+   npx init-test-app
    
    # ✔ What is the name of your test app? … WebviewExample
    # ✔ Which platforms do you need test apps for? › Android, iOS, macOS, Windows
