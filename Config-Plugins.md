@@ -7,10 +7,8 @@
 In order to use a config plugin in `react-native-test-app`, there are two things you need to do:
 
 1. Add `@expo/config-plugins` as a dev dependency:
-   ```sh
-   yarn add @expo/config-plugins --dev
-   # npm: npm add @expo/config-plugins --save-dev
-   ```
+   - **Yarn:** `yarn add @expo/config-plugins --dev`
+   - **npm:** `npm add @expo/config-plugins --save-dev`
 2. Add the config plugins you want to use in your `app.json` under `plugins`. In the example below, we're adding the config plugin for Reanimated that comes bundled `react-native-test-app`:
    ```diff
           "presentationStyle": "modal"
