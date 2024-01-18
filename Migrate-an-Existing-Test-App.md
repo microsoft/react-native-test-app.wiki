@@ -37,6 +37,8 @@ Starting with a fresh clone of `react-native-webview`:
    ```
    Here you should pick the platforms that you do support. You can always add more platform later using `configure-test-app`.
 
+   Keep in mind that, during this generation, the script will go look for pre-existing references of the React Native version used in your repository (ex. in your lock file) and use that as the version of React Native to use for RNTA. You can easily change it afterwards if you'd rather have your example app on a different version, or latest.
+
 ## Copy Files from Existing Test App
 
 This is going to vary from project to project. For `react-native-webview`, we needed the following files:
