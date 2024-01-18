@@ -67,11 +67,10 @@ First, make sure that your component is added to `package.json`. The easiest way
 If you are using the relative path as shown in the code snippet above, you will very likely also need to change your `metro.config.js` to add this to the config:
 
 ```diff
-const config = {
-  resolver: {
-    blacklistRE: blockList,
-    blockList,
-  },
++ const path = require('path');
+const { makeMetroConfig } = require('@rnx-kit/metro-config');
+
+module.exports = makeMetroConfig({
   transformer: {
     getTransformOptions: async () => ({
       transform: {
@@ -80,10 +79,8 @@ const config = {
       },
     }),
   },
-+  watchFolders: [
-+    path.join(__dirname, 'node_modules', 'react-native-webview'),
-+  ],
-};
++  watchFolders: [path.join(__dirname, 'node_modules', 'react-native-webview')],
+});
 ```
 
 Next, we need to open `app.json` and make sure that the `WebviewExample` component object is present:
