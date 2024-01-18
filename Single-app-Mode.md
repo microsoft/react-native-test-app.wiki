@@ -60,7 +60,7 @@ Save and regenerate your project (`pod install` on iOS/macOS or `npx install-win
 In this mode, by most intent and purposes, RNTA can act as a vanilla react-native project; we have setup a special command, `init`, to mirror partially the experience provided by the RN CLI command `npx react-native init`. To use the command, write in your CLI:
 
 ```sh
-npx --package react-native-test-app --legacy-peer-deps init --version 0.71
+npx --package react-native-test-app --legacy-peer-deps init --version 0.73
 ```
 
 You will be greeted by an interactive CLI for some base setup, after which you can `cd` into the new generated project. Now you can to base setup steps like `git init` and `npm install`; and `pod install` on iOS/macOS or `npx install-windows-test-app` on Windows to generate the needed files for building.
