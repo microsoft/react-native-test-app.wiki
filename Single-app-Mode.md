@@ -37,7 +37,7 @@ To enable single-app mode, first assign a unique slug to your target component, 
  }
 ```
 
-Save and regenerate your project (`pod install` on iOS/macOS or `yarn install-windows-test-app` on Windows), then build your app.
+Save and regenerate your project (`pod install` on iOS/macOS or `npx install-windows-test-app` on Windows), then build your app.
 
 ## Change Application/Bundle ID
 
@@ -63,8 +63,8 @@ In this mode, by most intent and purposes, RNTA can act as a vanilla react-nativ
 npx --package react-native-test-app --legacy-peer-deps init --version 0.71
 ```
 
-You will be greeted by an interactive CLI for some base setup, after which you can `cd` into the new generated project. Now you can to base setup steps like `git init` and `yarn install`; and `pod install` on iOS/macOS or `yarn install-windows-test-app` on Windows to generate the needed files for building.
+You will be greeted by an interactive CLI for some base setup, after which you can `cd` into the new generated project. Now you can to base setup steps like `git init` and `npm install`; and `pod install` on iOS/macOS or `npx install-windows-test-app` on Windows to generate the needed files for building.
 
-Once that's done, you can use `yarn (android|ios|macos|windows)` to start the app; this command will not open/start Metro for you, so open a secondary terminal window on the project root and run `yarn start` from there.
+Once that's done, you can use `npm run (android|ios|macos|windows)` to start the app; this command will not open/start Metro for you, so open a secondary terminal window on the project root and run `npm run start` from there.
 
 You will find that `App.tsx/js` will match the standard react native vanilla template, and from this point onward, you can keep developing your code as you would in a normal vanilla RN project.
