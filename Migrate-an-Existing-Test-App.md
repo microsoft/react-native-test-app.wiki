@@ -37,7 +37,7 @@ Starting with a fresh clone of `react-native-webview`:
    ```
    Here you should pick the platforms that you do support. You can always add more platform later using `configure-test-app`.
 
-   Keep in mind that, during this generation, the script will go look for pre-existing references of the React Native version used in your repository (ex. in your lock file) and use that as the version of React Native to use for RNTA. You can easily change it afterwards if you'd rather have your example app on a different version, or latest.
+   Keep in mind that during this generation, the script will go look for pre-existing references of the React Native version used in your repository (ex. in your lock file) and use that as the version of React Native to use for RNTA. You can easily change it afterwards if you'd rather have your example app on a different version, or latest.
 
 ## Copy Files from Existing Test App
 
@@ -67,35 +67,35 @@ First, make sure that your component is added to `package.json`. The easiest way
 If you are using the relative path as shown in the code snippet above, you will very likely also need to change your `metro.config.js` to add this to the config:
 
 ```diff
-+ const path = require('path');
-const { makeMetroConfig } = require('@rnx-kit/metro-config');
-
-module.exports = makeMetroConfig({
-  transformer: {
-    getTransformOptions: async () => ({
-      transform: {
-        experimentalImportSupport: false,
-        inlineRequires: false,
-      },
-    }),
-  },
++const path = require('path');
+ const { makeMetroConfig } = require('@rnx-kit/metro-config');
+ 
+ module.exports = makeMetroConfig({
+   transformer: {
+     getTransformOptions: async () => ({
+       transform: {
+         experimentalImportSupport: false,
+         inlineRequires: false,
+       },
+     }),
+   },
 +  watchFolders: [path.join(__dirname, 'node_modules', 'react-native-webview')],
-});
+ });
 ```
 
 Next, we need to open `app.json` and make sure that the `WebviewExample` component object is present:
 
-```diff
-   "name": "WebviewExample",
-   "displayName": "WebviewExample",
-   "components": [
-    {
-      "appKey": "WebviewExample",       // THIS PART HERE
-      "displayName": "WebviewExample"   // THIS PART HERE
-    }
-   ],
-   "resources": {
-     "android": [
+```json5
+  "name": "WebviewExample",
+  "displayName": "WebviewExample",
+  "components": [
+   {
+     "appKey": "WebviewExample",      // ╲ 
+     "displayName": "WebviewExample"  // ╱▔▔ THIS PART HERE
+   }
+  ],
+  "resources": {
+    "android": [
 ```
 
 `appKey` is the first argument you pass to `AppRegistry.registerComponent("WebviewExample", ...)`. Adding an entry for every `AppRegistry.registerComponent()` call you have is a good start - if you have more than one. You can also add the same app key, but with different initial properties. You can read more about that and other things you can configure in [Manifest (app.json)](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)).
