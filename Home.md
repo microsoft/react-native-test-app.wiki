@@ -61,7 +61,7 @@ Support for web is currently unplanned. See also [#812](https://github.com/micro
     - To install the required SDKs, go into **Preferences** ❭ **Appearance &
       Behavior** ❭ **System Settings** ❭ **Android SDK**
 - **iOS/macOS**:
-  - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12) 14 or later
+  - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12)
   - [CocoaPods](https://cocoapods.org/)
   - **[dev]** [Homebrew](https://brew.sh/)
 - **Windows**:
