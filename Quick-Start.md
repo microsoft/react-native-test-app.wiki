@@ -19,7 +19,7 @@ Instructions:
 ◉   iOS
 ◉   macOS
 ◉   Windows
-✔ Where should we create the new project?? … sample
+✔ Where should we create the new project? … sample
 ```
 
 Install npm dependencies inside the new project folder:
