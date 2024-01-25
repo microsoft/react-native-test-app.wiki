@@ -1,22 +1,11 @@
-Install `react-native-test-app` as a dev dependency. We will use the wizard to
-generate your test app:
-
-**Yarn:**
+You can generate a new project using `npx`:
 
 ```sh
-yarn add react-native-test-app --dev
-yarn init-test-app
+npx --package react-native-test-app@latest init
 ```
 
-**npm:**
-
-```sh
-npm install react-native-test-app --save-dev
-npx init-test-app
-```
-
-In this example, we will create a project named "sample" in `sample` folder with
-test apps for all platforms:
+In this example, we will create a project named "sample" in `sample` with apps
+for all platforms:
 
 ```sh
 ✔ What is the name of your test app? … sample
