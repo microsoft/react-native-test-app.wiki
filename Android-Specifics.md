@@ -6,8 +6,8 @@
 - [Dependencies](#dependencies)
 - [Custom Application ID](#custom-application-id)
 - [Detox](#detox)
-- [Fabric and TurboModule](#fabric-and-turbomodule)
 - [Kotlin](#kotlin)
+- [New Architecture (previously Fabric, TurboModule, or Bridgeless)](#new-architecture-previously-fabric-turbomodule-or-bridgeless)
 - [Signing Your App](#signing-your-app)
   - [Via the Manifest (`app.json`)](#via-the-manifest-appjson)
   - [Via Gradle](#via-gradle)
@@ -75,60 +75,60 @@ Replace the path to the source set that includes the `DetoxTest.java` class you 
 
 You can skip steps 4, 6-8.
 
-## Fabric and TurboModule
-
-You can enable Fabric (as of [v1.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.2.0)) and TurboModule (as of [v1.5.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.5.0)) if you're on React Native 0.68 or greater.
-
-Add `newArchEnabled=true` to your `gradle.properties`:
-
-```diff
- # Enable new architecture, i.e. Fabric + TurboModule - implies USE_FABRIC=1.
- # Note that this is incompatible with web debugging.
--#newArchEnabled=true
-+newArchEnabled=true
-
- # Uncomment the line below if building react-native from source
- #ANDROID_NDK_VERSION=21.4.7075529
-```
-
-`newArchEnabled` will enable both Fabric and TurboModule. If you don't need TurboModule, you can enable Fabric separately by adding `USE_FABRIC=1`.
-
-Make sure that your `build.gradle` is up-to-date:
-
-```
-     buildscript {
-         def androidTestAppDir = "../node_modules/react-native-test-app/android"
-         apply(from: "${androidTestAppDir}/dependencies.gradle")
-    +    apply(from: "${androidTestAppDir}/test-app-util.gradle")
-
-         repositories {
-             mavenCentral()
-    @@ -8,8 +9,12 @@ buildscript {
-         }
-
-         dependencies {
-             classpath("com.android.tools.build:gradle:${androidPluginVersion}")
-    +        if (isNewArchitectureEnabled(project)) {
-    +            classpath("com.facebook.react:react-native-gradle-plugin")
-    +            classpath("de.undercouch:gradle-download-task:5.1.0")
-    +        }
-         }
-     }
-```
-
-Note that both Fabric and TurboModule are still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-android).
-
 ## Kotlin
 
 As of [1.6.5](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.5), you can specify the Kotlin version to build against in `gradle.properties`:
 
 ```diff
- #ANDROID_NDK_VERSION=21.4.7075529
+ #ANDROID_NDK_VERSION=26.1.10909125
 
  # Version of Kotlin to build against.
--#KOTLIN_VERSION=1.7.10
-+KOTLIN_VERSION=1.6.21
+-#KOTLIN_VERSION=1.8.22
++KOTLIN_VERSION=1.8.22
 ```
+
+## New Architecture (previously Fabric, TurboModule, or Bridgeless)
+
+You can enable New Architecture if you're on React Native 0.71 or greater. Bridgeless mode can be enabled starting from 0.73.
+
+Add `newArchEnabled=true` to your `gradle.properties`:
+
+```diff
+ # to write custom TurboModules/Fabric components OR use libraries that
+ # are providing them.
+ # Note that this is incompatible with web debugging.
+-#newArchEnabled=true
++newArchEnabled=true
+ #bridgelessEnabled=true
+
+ # Uncomment the line below if building react-native from source
+```
+
+Additionally, you can enable bridgeless mode with `bridgelessEnabled=true`.
+
+Make sure that your `build.gradle` is up-to-date:
+
+```gradle
+buildscript {
+    def androidTestAppDir = "../node_modules/react-native-test-app/android"
+    apply(from: "${androidTestAppDir}/dependencies.gradle")
+
+    repositories {
+        mavenCentral()
+        google()
+    }
+
+    dependencies {
+        getReactNativeDependencies().each { dependency ->
+            classpath(dependency)
+        }
+    }
+}
+```
+
+> [!WARNING]
+>
+> Note that New Architecture is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/the-new-architecture/landing-page).
 
 ## Signing Your App
 
