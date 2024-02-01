@@ -10,7 +10,7 @@
 - [Custom Bundle Identifier](#custom-bundle-identifier)
 - [Extra Resources](#extra-resources)
 - [Hermes](#hermes)
-- [New Architecture (Fabric, TurboModule, Bridgeless)](#new-architecture-fabric-turbomodule-bridgeless)
+- [New Architecture (previously Fabric, TurboModule, or Bridgeless)](#new-architecture-previously-fabric-turbomodule-or-bridgeless)
 - [Notifications](#notifications)
 - [Supported URL Schemes](#supported-url-schemes)
 - [Using View Controllers](#using-view-controllers)
@@ -137,7 +137,7 @@ As of [v0.3.7](https://github.com/microsoft/react-native-test-app/releases/tag/0
 
 Then run `pod install` to update the Xcode project. You should see a few new pods being added, including Hermes.
 
-## New Architecture (Fabric, TurboModule, Bridgeless)
+## New Architecture (previously Fabric, TurboModule, or Bridgeless)
 
 You can enable New Architecture if you're on React Native 0.71 or greater. Bridgeless mode can be enabled starting from 0.73.
 
