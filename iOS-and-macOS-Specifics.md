@@ -160,7 +160,9 @@ Alternatively, pass the appropriate option to `use_test_app!` like below:
 
 Then run `pod install` to update the Xcode project.
 
-Note that New Architecture is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/the-new-architecture/landing-page).
+> [!WARNING]
+>
+> Note that New Architecture is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/the-new-architecture/landing-page).
 
 ## Notifications
 
