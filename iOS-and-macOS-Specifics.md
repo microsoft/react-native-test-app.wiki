@@ -9,8 +9,8 @@
 - [CocoaPods](#cocoapods)
 - [Custom Bundle Identifier](#custom-bundle-identifier)
 - [Extra Resources](#extra-resources)
-- [Fabric and TurboModule](#fabric-and-turbomodule)
 - [Hermes](#hermes)
+- [New Architecture (Fabric, TurboModule, Bridgeless)](#new-architecture-fabric-turbomodule-bridgeless)
 - [Notifications](#notifications)
 - [Supported URL Schemes](#supported-url-schemes)
 - [Using View Controllers](#using-view-controllers)
@@ -122,31 +122,6 @@ use_test_app! do |target|
 end
 ```
 
-## Fabric and TurboModule
-
-You can enable Fabric (as of [v1.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.2.0)) and TurboModule (as of [v1.5.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.5.0)) if you're on React Native 0.68 or greater.
-
-Set an environment variable when running `pod install`:
-
-```sh
-RCT_NEW_ARCH_ENABLED=1 pod install
-```
-
-You can also enable Fabric or TurboModule separately by passing the appropriate option to `use_test_app!` like below:
-
-```diff
- require_relative '../node_modules/react-native-test-app/test_app.rb'
-
- workspace 'Example.xcworkspace'
-
--use_test_app!
-+use_test_app! :fabric_enabled => true, :turbomodule_enabled => false
-```
-
-Then run `pod install` to update the Xcode project.
-
-Note that both Fabric and TurboModule are still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/new-architecture-app-renderer-ios).
-
 ## Hermes
 
 As of [v0.3.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.3.7), you can enable Hermes by passing `:hermes_enabled => true` to `use_test_app!` like below:
@@ -161,6 +136,31 @@ As of [v0.3.7](https://github.com/microsoft/react-native-test-app/releases/tag/0
 ```
 
 Then run `pod install` to update the Xcode project. You should see a few new pods being added, including Hermes.
+
+## New Architecture (Fabric, TurboModule, Bridgeless)
+
+You can enable New Architecture if you're on React Native 0.71 or greater. Bridgeless mode can be enabled starting from 0.73.
+
+Set the environment variables when running `pod install`:
+
+```sh
+RCT_NEW_ARCH_ENABLED=1 USE_BRIDGELESS=0 pod install
+```
+
+Alternatively, pass the appropriate option to `use_test_app!` like below:
+
+```diff
+ require_relative '../node_modules/react-native-test-app/test_app.rb'
+
+ workspace 'Example.xcworkspace'
+
+-use_test_app!
++use_test_app! :fabric_enabled => true, :bridgeless_enabled => false
+```
+
+Then run `pod install` to update the Xcode project.
+
+Note that New Architecture is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/the-new-architecture/landing-page).
 
 ## Notifications
 
