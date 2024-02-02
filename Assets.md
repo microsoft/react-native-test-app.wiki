@@ -40,7 +40,7 @@ When loading from the dev server, the app will attempt to load `http://localhost
 
 Fonts are copied into a specific location designated for fonts. The filename (without its extension) is used as resource id.
 
-- Documentation: https://developer.android.com/guide/topics/resources/font-resource
+- Documentation: [Font resources](https://developer.android.com/guide/topics/resources/font-resource)
 - Location: `res/font`
 - File types: `.ttf`, `.ttc`, `.otf`, or `.xml`
 
@@ -50,7 +50,7 @@ Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
 
 Fonts are copied as-is into the app bundle, but must be registered in `Info.plist` before they can be used. Note that the font name may not match the filename. Check the documentation for how to find the font name.
 
-- Documentation: https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app
+- Documentation: [Adding a Custom Font to Your App](https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app)
 - Location: `/`
 - File types: `.ttf`, `.otf`
 
@@ -70,7 +70,9 @@ Tracking issue: [#1185](/microsoft/react-native-test-app/issues/1185)
 
 ### Android
 
-- Documentation: https://developer.android.com/guide/topics/resources/drawable-resource#Bitmap
+Fonts are copied into a specific location designated for bitmaps. The filename (without its extension) is used as resource id.
+
+- Documentation: [Drawable resources/Bitmap](https://developer.android.com/guide/topics/resources/drawable-resource#Bitmap)
 - Location: `res/drawable`
 - File types: `.png`, `.webp`, `.jpg`, or `.gif`
 
