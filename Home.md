@@ -2,9 +2,9 @@
 
 > [!NOTE]
 >
-> For quick start instructions, please see [Quick Start](https://github.com/microsoft/react-native-test-app#quick-start).
+> For quick start instructions, please see [Quick Start](/microsoft/react-native-test-app#quick-start).
 >
-> If you're looking to contribute directly to React Native Test App, have a look at our [contribution guide](https://github.com/microsoft/react-native-test-app/blob/trunk/CONTRIBUTING.md).
+> If you're looking to contribute directly to React Native Test App, have a look at our [contribution guide](/microsoft/react-native-test-app/blob/trunk/CONTRIBUTING.md).
 
 **Contents**
 - [Motivation](#motivation)
@@ -26,31 +26,31 @@ Many of us have been there. We create a new React Native project with `react-nat
 - We want to make it easy to add support for and maintain additional platforms, such as macOS or Windows, without requiring the domain knowledge to do so.
 - We want to give you a consistent developer experience across all the projects you maintain.
 
-You can find the full design document in [the sidebar](https://github.com/microsoft/react-native-test-app/wiki/Design).
+You can find the full design document in [the sidebar](/microsoft/react-native-test-app/wiki/Design).
 
 ## React Native Versions
 
 Unless specified otherwise, `react-native-test-app` supports the following targets and versions:
 
-| Version                                                      | Android                                                                                   | iOS                                                                                       | macOS                                                                                     | Windows                                                                                 | Web |
-| :----------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------- | :-- |
-| main (see [instructions](Building-React-Native-From-Source)) | >=[0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)        | >=[0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)        | >=[0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15)        |                                                                                         |     |
-| 0.73                                                         | >=[2.5.34](https://github.com/microsoft/react-native-test-app/releases/tag/2.5.34)        | >=[2.5.34](https://github.com/microsoft/react-native-test-app/releases/tag/2.5.34)        | >=[2.5.35](https://github.com/microsoft/react-native-test-app/releases/tag/2.5.35)        | >=[2.5.35](https://github.com/microsoft/react-native-test-app/releases/tag/2.5.35)      |     |
-| 0.72                                                         | >=[2.5.3](https://github.com/microsoft/react-native-test-app/releases/tag/2.5.3)          | >=[2.5.3](https://github.com/microsoft/react-native-test-app/releases/tag/2.5.3)          | >=[2.5.20](https://github.com/microsoft/react-native-test-app/releases/tag/2.5.20)        | >=[2.5.3](https://github.com/microsoft/react-native-test-app/releases/tag/2.5.3)        |     |
-| 0.71                                                         | >=[2.2.1](https://github.com/microsoft/react-native-test-app/releases/tag/2.2.1)          | >=[2.2.1](https://github.com/microsoft/react-native-test-app/releases/tag/2.2.1)          | >=[2.3.16](https://github.com/microsoft/react-native-test-app/releases/tag/2.3.16)        | >=[2.3.2](https://github.com/microsoft/react-native-test-app/releases/tag/2.3.2)        |     |
-| 0.70                                                         | >=[1.6.9](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.9)          | >=[1.6.9](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.9)          | --                                                                                        | >=[1.6.11](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.11)      |     |
-| 0.69                                                         | >=[1.3.10](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.10)        | >=[1.3.10](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.10)        | --                                                                                        | >=[1.3.10](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.10)      |     |
-| 0.68                                                         | >=[1.3.5](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.5)          | >=[1.3.5](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.5)          | >=[1.3.11](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.11)        | >=[1.3.5](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.5)        |     |
-| 0.67                                                         | >=[0.11.2](https://github.com/microsoft/react-native-test-app/releases/tag/0.11.2)        | >=[0.11.2](https://github.com/microsoft/react-native-test-app/releases/tag/0.11.2)        | --                                                                                        | >=[0.11.2](https://github.com/microsoft/react-native-test-app/releases/tag/0.11.2)      |     |
-| 0.66                                                         | >=[0.7.10](https://github.com/microsoft/react-native-test-app/releases/tag/0.7.10)        | >=[0.7.10](https://github.com/microsoft/react-native-test-app/releases/tag/0.7.10)        | >=[0.11.4](https://github.com/microsoft/react-native-test-app/releases/tag/0.11.4)        | >=[0.7.10](https://github.com/microsoft/react-native-test-app/releases/tag/0.7.10)      |     |
-| 0.65                                                         | >=[0.7.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.7.5) <3.0.0   | >=[0.7.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.7.5) <3.0.0   | >=[0.11.4](https://github.com/microsoft/react-native-test-app/releases/tag/0.11.4) <3.0.0 | >=[0.7.6](https://github.com/microsoft/react-native-test-app/releases/tag/0.7.6) <3.0.0 |     |
-| 0.64                                                         | >=[0.4.4](https://github.com/microsoft/react-native-test-app/releases/tag/0.4.4) <3.0.0   | >=[0.4.4](https://github.com/microsoft/react-native-test-app/releases/tag/0.4.4) <3.0.0   | >=[0.9.12](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.12) <3.0.0 | >=[0.5.2](https://github.com/microsoft/react-native-test-app/releases/tag/0.5.2) <3.0.0 |     |
-| 0.63 (deprecated)                                            | >=[0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15) <2.0.0 | >=[0.1.15](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.15) <2.0.0 | >=[0.3.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.3.0) <2.0.0   | >=[0.2.2](https://github.com/microsoft/react-native-test-app/releases/tag/0.2.2) <2.0.0 |     |
-| 0.62 (deprecated)                                            | >=[0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11) <2.0.0 | >=[0.1.11](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.11) <2.0.0 | >=[0.1.37](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.37) <2.0.0 | >=[0.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.2.0) <2.0.0 |     |
-| 0.61 (deprecated)                                            | >=[0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) <1.0.0   | >=[0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) <1.0.0   | >=[0.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.0) <1.0.0   | --                                                                                      |     |
-| 0.60 (deprecated)                                            | >=[0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7) <1.0.0   | >=[0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) <1.0.0   | >=[0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16) <1.0.0 | --                                                                                      |     |
+| Version                                                      | Android                                                                 | iOS                                                                     | macOS                                                                   | Windows                                                               | Web |
+| :----------------------------------------------------------- | :---------------------------------------------------------------------- | :---------------------------------------------------------------------- | :---------------------------------------------------------------------- | :-------------------------------------------------------------------- | :-- |
+| main (see [instructions](Building-React-Native-From-Source)) | >=[0.1.15](/microsoft/react-native-test-app/releases/tag/0.1.15)        | >=[0.1.15](/microsoft/react-native-test-app/releases/tag/0.1.15)        | >=[0.1.15](/microsoft/react-native-test-app/releases/tag/0.1.15)        |                                                                       |     |
+| 0.73                                                         | >=[2.5.34](/microsoft/react-native-test-app/releases/tag/2.5.34)        | >=[2.5.34](/microsoft/react-native-test-app/releases/tag/2.5.34)        | >=[2.5.35](/microsoft/react-native-test-app/releases/tag/2.5.35)        | >=[2.5.35](/microsoft/react-native-test-app/releases/tag/2.5.35)      |     |
+| 0.72                                                         | >=[2.5.3](/microsoft/react-native-test-app/releases/tag/2.5.3)          | >=[2.5.3](/microsoft/react-native-test-app/releases/tag/2.5.3)          | >=[2.5.20](/microsoft/react-native-test-app/releases/tag/2.5.20)        | >=[2.5.3](/microsoft/react-native-test-app/releases/tag/2.5.3)        |     |
+| 0.71                                                         | >=[2.2.1](/microsoft/react-native-test-app/releases/tag/2.2.1)          | >=[2.2.1](/microsoft/react-native-test-app/releases/tag/2.2.1)          | >=[2.3.16](/microsoft/react-native-test-app/releases/tag/2.3.16)        | >=[2.3.2](/microsoft/react-native-test-app/releases/tag/2.3.2)        |     |
+| 0.70                                                         | >=[1.6.9](/microsoft/react-native-test-app/releases/tag/1.6.9)          | >=[1.6.9](/microsoft/react-native-test-app/releases/tag/1.6.9)          | --                                                                      | >=[1.6.11](/microsoft/react-native-test-app/releases/tag/1.6.11)      |     |
+| 0.69                                                         | >=[1.3.10](/microsoft/react-native-test-app/releases/tag/1.3.10)        | >=[1.3.10](/microsoft/react-native-test-app/releases/tag/1.3.10)        | --                                                                      | >=[1.3.10](/microsoft/react-native-test-app/releases/tag/1.3.10)      |     |
+| 0.68                                                         | >=[1.3.5](/microsoft/react-native-test-app/releases/tag/1.3.5)          | >=[1.3.5](/microsoft/react-native-test-app/releases/tag/1.3.5)          | >=[1.3.11](/microsoft/react-native-test-app/releases/tag/1.3.11)        | >=[1.3.5](/microsoft/react-native-test-app/releases/tag/1.3.5)        |     |
+| 0.67                                                         | >=[0.11.2](/microsoft/react-native-test-app/releases/tag/0.11.2)        | >=[0.11.2](/microsoft/react-native-test-app/releases/tag/0.11.2)        | --                                                                      | >=[0.11.2](/microsoft/react-native-test-app/releases/tag/0.11.2)      |     |
+| 0.66                                                         | >=[0.7.10](/microsoft/react-native-test-app/releases/tag/0.7.10)        | >=[0.7.10](/microsoft/react-native-test-app/releases/tag/0.7.10)        | >=[0.11.4](/microsoft/react-native-test-app/releases/tag/0.11.4)        | >=[0.7.10](/microsoft/react-native-test-app/releases/tag/0.7.10)      |     |
+| 0.65                                                         | >=[0.7.5](/microsoft/react-native-test-app/releases/tag/0.7.5) <3.0.0   | >=[0.7.5](/microsoft/react-native-test-app/releases/tag/0.7.5) <3.0.0   | >=[0.11.4](/microsoft/react-native-test-app/releases/tag/0.11.4) <3.0.0 | >=[0.7.6](/microsoft/react-native-test-app/releases/tag/0.7.6) <3.0.0 |     |
+| 0.64                                                         | >=[0.4.4](/microsoft/react-native-test-app/releases/tag/0.4.4) <3.0.0   | >=[0.4.4](/microsoft/react-native-test-app/releases/tag/0.4.4) <3.0.0   | >=[0.9.12](/microsoft/react-native-test-app/releases/tag/0.9.12) <3.0.0 | >=[0.5.2](/microsoft/react-native-test-app/releases/tag/0.5.2) <3.0.0 |     |
+| 0.63 (deprecated)                                            | >=[0.1.15](/microsoft/react-native-test-app/releases/tag/0.1.15) <2.0.0 | >=[0.1.15](/microsoft/react-native-test-app/releases/tag/0.1.15) <2.0.0 | >=[0.3.0](/microsoft/react-native-test-app/releases/tag/0.3.0) <2.0.0   | >=[0.2.2](/microsoft/react-native-test-app/releases/tag/0.2.2) <2.0.0 |     |
+| 0.62 (deprecated)                                            | >=[0.1.11](/microsoft/react-native-test-app/releases/tag/0.1.11) <2.0.0 | >=[0.1.11](/microsoft/react-native-test-app/releases/tag/0.1.11) <2.0.0 | >=[0.1.37](/microsoft/react-native-test-app/releases/tag/0.1.37) <2.0.0 | >=[0.2.0](/microsoft/react-native-test-app/releases/tag/0.2.0) <2.0.0 |     |
+| 0.61 (deprecated)                                            | >=[0.1.0](/microsoft/react-native-test-app/releases/tag/0.1.0) <1.0.0   | >=[0.1.0](/microsoft/react-native-test-app/releases/tag/0.1.0) <1.0.0   | >=[0.1.0](/microsoft/react-native-test-app/releases/tag/0.1.0) <1.0.0   | --                                                                    |     |
+| 0.60 (deprecated)                                            | >=[0.0.7](/microsoft/react-native-test-app/releases/tag/0.0.7) <1.0.0   | >=[0.0.5](/microsoft/react-native-test-app/releases/tag/0.0.5) <1.0.0   | >=[0.0.16](/microsoft/react-native-test-app/releases/tag/0.0.16) <1.0.0 | --                                                                    |     |
 
-Support for web is currently unplanned. See also [#812](https://github.com/microsoft/react-native-test-app/issues/812).
+Support for web is currently unplanned. See also [#812](/microsoft/react-native-test-app/issues/812).
 
 ## Dependencies
 
@@ -120,17 +120,4 @@ While we try not to hard code any assumptions, we've only tested `react-native-t
 
 ## How the Test App Finds the JS Bundle
 
-When the test app is instructed to load the embedded JS bundle, it will look for and load the first file it finds from the list, starting from the top:
-
-1. `index.[platform].jsbundle`
-2. `main.[platform].jsbundle`
-3. `index.mobile.jsbundle`
-4. `main.mobile.jsbundle`
-5. `index.native.jsbundle`
-6. `main.native.jsbundle`
-7. `index.jsbundle`
-8. `main.jsbundle`
-
-When loading from the dev server, the test app will attempt to load `http://localhost:8081/index.bundle` by default.
-
-You can tell React Native Test App to use a different filename by configuring [bundleRoot](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)#bundleRoot).
+See [Assets](/microsoft/react-native-test-app/wiki/Assets#javascript-bundle).
