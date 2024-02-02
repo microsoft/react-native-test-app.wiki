@@ -1,0 +1,75 @@
+> [!WARNING]
+>
+> This page is still being written.
+
+**Contents**
+- [JavaScript Bundle](#javascript-bundle)
+- [Fonts](#fonts)
+- [Images](#images)
+
+All assets that should be embedded in the final app bundle must be declared in `app.json` under the [`resources`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#resources) field. Unless stated otherwise, assets are copied as-is into the app bundle as raw assets.
+
+Read on to learn how we handle certain resource types.
+
+## JavaScript Bundle
+
+When the app is instructed to load the embedded JS bundle, it will look for and load the first file it finds from the list, starting from the top:
+
+1. `index.[platform].jsbundle`
+2. `main.[platform].jsbundle`
+3. `index.mobile.jsbundle`
+4. `main.mobile.jsbundle`
+5. `index.native.jsbundle`
+6. `main.native.jsbundle`
+7. `index.jsbundle`
+8. `main.jsbundle`
+
+When loading from the dev server, the app will attempt to load `http://localhost:8081/index.bundle` by default.
+
+You can tell RNTA to use a different filename by configuring [`bundleRoot`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#bundleRoot).
+
+## Fonts
+
+> [!WARNING]
+>
+> Not yet implemented!
+>
+> This is just a draft of how we think it should work. If you have any feedback, leave them in the linked issue.
+
+### Android
+
+- Documentation: https://developer.android.com/guide/topics/resources/font-resource
+- Location: `res/font`
+- File types: `.ttf`, `.ttc`, `.otf`, or `.xml`
+
+Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
+
+### iOS/macOS
+
+Fonts are copied as-is into the app bundle, but must be registered in `Info.plist` before they can be used.
+
+- Documentation: https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app
+- Location: `/`
+- File types: `.ttf`, `.otf`
+
+Tracking issue: [#1185](/microsoft/react-native-test-app/issues/1185)
+
+## Images
+
+> [!WARNING]
+>
+> Not yet implemented!
+>
+> This is just a draft of how we think it should work. If you have any feedback, leave them in the linked issue.
+
+> [!NOTE]
+>
+> This only applies to images in a hybrid app. In most cases, you should let React Native manage images: https://reactnative.dev/docs/next/images
+
+### Android
+
+- Documentation: https://developer.android.com/guide/topics/resources/drawable-resource#Bitmap
+- Location: `res/drawable`
+- File types: `.png`, `.webp`, `.jpg`, or `.gif`
+
+Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
