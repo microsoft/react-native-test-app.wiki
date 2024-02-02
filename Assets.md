@@ -24,9 +24,9 @@ When the app is instructed to load the embedded JS bundle, it will look for and 
 7. `index.jsbundle`
 8. `main.jsbundle`
 
-When loading from the dev server, the app will attempt to load `http://localhost:8081/index.bundle` by default.
-
 You can tell RNTA to use a different filename by configuring [`bundleRoot`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#bundleRoot).
+
+When loading from the dev server, the app will attempt to load `http://localhost:8081/index.bundle` by default.
 
 ## Fonts
 
