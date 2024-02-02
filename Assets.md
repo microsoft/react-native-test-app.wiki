@@ -38,6 +38,8 @@ You can tell RNTA to use a different filename by configuring [`bundleRoot`](/mic
 
 ### Android
 
+Fonts are copied into a specific location designated for fonts. The filename (without its extension) is used as resource id.
+
 - Documentation: https://developer.android.com/guide/topics/resources/font-resource
 - Location: `res/font`
 - File types: `.ttf`, `.ttc`, `.otf`, or `.xml`
@@ -46,7 +48,7 @@ Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
 
 ### iOS/macOS
 
-Fonts are copied as-is into the app bundle, but must be registered in `Info.plist` before they can be used.
+Fonts are copied as-is into the app bundle, but must be registered in `Info.plist` before they can be used. Note that the font name may not match the filename. Check the documentation for how to find the font name.
 
 - Documentation: https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app
 - Location: `/`
