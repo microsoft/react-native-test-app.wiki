@@ -42,7 +42,7 @@ Fonts are copied into a specific location designated for fonts. The filename (wi
 
 - Documentation: [Font resources](https://developer.android.com/guide/topics/resources/font-resource)
 - Location: `res/font`
-- File types: `.ttf`, `.ttc`, `.otf`, or `.xml`
+- Supported file types: `.ttf`, `.ttc`, `.otf`, or `.xml`
 
 Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
 
@@ -52,7 +52,7 @@ Fonts are copied as-is into the app bundle, but must be registered in `Info.plis
 
 - Documentation: [Adding a Custom Font to Your App](https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app)
 - Location: `/`
-- File types: `.ttf`, `.otf`
+- Supported file types: `.ttf`, `.otf`
 
 Tracking issue: [#1185](/microsoft/react-native-test-app/issues/1185)
 
@@ -70,10 +70,10 @@ Tracking issue: [#1185](/microsoft/react-native-test-app/issues/1185)
 
 ### Android
 
-Fonts are copied into a specific location designated for bitmaps. The filename (without its extension) is used as resource id.
+Images are copied into a specific location designated for bitmaps. The filename (without its extension) is used as resource id.
 
 - Documentation: [Drawable resources/Bitmap](https://developer.android.com/guide/topics/resources/drawable-resource#Bitmap)
 - Location: `res/drawable`
-- File types: `.png`, `.webp`, `.jpg`, or `.gif`
+- Supported file types: `.png`, `.webp`, `.jpg`, or `.gif`
 
 Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
