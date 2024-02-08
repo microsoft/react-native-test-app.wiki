@@ -46,13 +46,23 @@ Fonts are copied into a specific location designated for fonts. The filename (wi
 
 Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
 
-### iOS/macOS
+### iOS
 
 Fonts are copied as-is into the app bundle, but must be registered in `Info.plist` before they can be used. Note that the font name may not match the filename. Check the documentation for how to find the font name.
 
 - Documentation: [Adding a Custom Font to Your App](https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app)
 - Location: `/`
 - Supported file types: `.ttf`, `.otf`
+
+Tracking issue: [#1185](/microsoft/react-native-test-app/issues/1185)
+
+### macOS
+
+Fonts are copied as-is into the app bundle, but must be registered in `Info.plist` before they can be used.
+
+- Documentation: [`ATSApplicationFontsPath`](https://developer.apple.com/documentation/bundleresources/information_property_list/atsapplicationfontspath)
+- Location: `/`
+- Supported file types: ?
 
 Tracking issue: [#1185](/microsoft/react-native-test-app/issues/1185)
 
