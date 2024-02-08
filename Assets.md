@@ -66,6 +66,10 @@ Fonts are copied as-is into the app bundle, but must be registered in `Info.plis
 
 Tracking issue: [#1185](/microsoft/react-native-test-app/issues/1185)
 
+### Windows
+
+???
+
 ## Images
 
 > [!WARNING]
