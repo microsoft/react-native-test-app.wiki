@@ -40,9 +40,9 @@ When loading from the dev server, the app will attempt to load `http://localhost
 
 Fonts are copied into a specific location designated for fonts. The filename (without its extension) is used as resource id.
 
-- Documentation: [Font resources](https://developer.android.com/guide/topics/resources/font-resource)
-- Location: `res/font`
-- Supported file types: `.ttf`, `.ttc`, `.otf`
+- Documentation: [`ReactFontManager.java`](https://github.com/facebook/react-native/blob/3dfedbc1aec18a4255e126fde96d5dc7b1271ea7/packages/react-native/ReactAndroid/src/main/java/com/facebook/react/common/assets/ReactFontManager.java) (additional info: [Font resources](https://developer.android.com/guide/topics/resources/font-resource))
+- Location: `assets/fonts`
+- Supported file types: `.ttf`, `.otf`
 
 Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
 
