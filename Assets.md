@@ -8,7 +8,7 @@
 - [Images](#images)
 - [Media](#media)
 
-All assets that should be embedded in the final app bundle must be declared in `app.json` under the [`resources`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#resources) field. Unless stated otherwise, assets are copied as-is into the app bundle as raw assets.
+All assets that should be embedded in the final app bundle must be declared in `app.json` under the [`resources`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#resources) field. Unless stated otherwise, assets are copied as-is into the app bundle next to the JS bundle.
 
 Read on to learn how we handle certain resource types.
 
