@@ -42,7 +42,7 @@ Fonts are copied into a specific location designated for fonts. The filename (wi
 
 - Documentation: [Font resources](https://developer.android.com/guide/topics/resources/font-resource)
 - Location: `res/font`
-- Supported file types: `.ttf`, `.ttc`, `.otf`, or `.xml`
+- Supported file types: `.ttf`, `.ttc`, `.otf`
 
 Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
 
