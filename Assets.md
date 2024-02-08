@@ -6,6 +6,7 @@
 - [JavaScript Bundle](#javascript-bundle)
 - [Fonts](#fonts)
 - [Images](#images)
+- [Media](#media)
 
 All assets that should be embedded in the final app bundle must be declared in `app.json` under the [`resources`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#resources) field. Unless stated otherwise, assets are copied as-is into the app bundle as raw assets.
 
@@ -89,5 +90,23 @@ Images are copied into a specific location designated for bitmaps. The filename 
 - Documentation: [Drawable resources/Bitmap](https://developer.android.com/guide/topics/resources/drawable-resource#Bitmap)
 - Location: `res/drawable`
 - Supported file types: `.png`, `.webp`, `.jpg`, or `.gif`
+
+Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
+
+## Media
+
+> [!WARNING]
+>
+> Not yet implemented!
+>
+> This is just a draft of how we think it should work. If you have any feedback, leave them in the linked issue.
+
+### Android
+
+Supported media files are copied into a specific location designated for raw resources.
+
+- Documentation: [Supported media formats](https://developer.android.com/media/platform/supported-formats)
+- Location: `res/raw`
+- Supported file types: `.3gp`, `.aac`, `.amr`, `.flac`, `.imy`, `.m4a`, `.mid`, `.mkv`, `.mp3`, `.mp4`, `.mxmf`, `.ogg`, `.ota`, `.rtttl`, `.rtx`, `.ts`, `.wav`, `.webm`, `.xmf`
 
 Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
