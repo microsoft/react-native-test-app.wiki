@@ -55,7 +55,7 @@ Save and regenerate your project (`pod install` on iOS/macOS or `npx install-win
 
 ## Assets/Resources
 
-You can include additional resources by declaring them under [`resources`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#resources) field in `app.json`.
+You can include additional resources by declaring them under the [`resources`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#resources) field in `app.json`.
 
 For more information, see [Assets](/microsoft/react-native-test-app/wiki/Assets).
 
