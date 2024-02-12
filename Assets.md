@@ -1,7 +1,3 @@
-> [!WARNING]
->
-> This page is still being written.
-
 **Contents**
 - [JavaScript Bundle](#javascript-bundle)
 - [Fonts](#fonts)
