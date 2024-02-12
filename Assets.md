@@ -43,40 +43,13 @@ Note that the name you use for the [`fontFamily`](https://reactnative.dev/docs/t
 
 ## Images
 
-> [!WARNING]
->
-> Not yet implemented!
->
-> This is just a draft of how we think it should work. If you have any feedback, leave them in the linked issue.
-
-> [!NOTE]
->
-> This only applies to images in a hybrid app. In most cases, you should let React Native manage images: https://reactnative.dev/docs/next/images
-
-### Android
-
-Images are copied into a specific location designated for bitmaps. The filename (without its extension) is used as resource id.
-
-- Documentation: [Drawable resources/Bitmap](https://developer.android.com/guide/topics/resources/drawable-resource#Bitmap)
-- Location: `res/drawable`
-- Supported file types: `.png`, `.webp`, `.jpg`, or `.gif`
-
-Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
+We currently do not implement any special handling for images. In most cases, you should let React Native manage images: https://reactnative.dev/docs/next/images
 
 ## Media
 
-> [!WARNING]
->
-> Not yet implemented!
->
-> This is just a draft of how we think it should work. If you have any feedback, leave them in the linked issue.
+> [!NOTE]
+> Supported as of [3.2.0](/microsoft/react-native-test-app/releases/tag/3.2.0).
 
-### Android
+Android requires filenames of raw resources to be in all lowercase. To ensure your app works across all platforms, it is recommended to be consistent with naming on all platforms.
 
-Supported media files are copied into a specific location designated for raw resources.
-
-- Documentation: [Supported media formats](https://developer.android.com/media/platform/supported-formats)
-- Location: `res/raw`
-- Supported file types: `.3gp`, `.aac`, `.amr`, `.flac`, `.imy`, `.m4a`, `.mid`, `.mkv`, `.mp3`, `.mp4`, `.mxmf`, `.ogg`, `.ota`, `.rtttl`, `.rtx`, `.ts`, `.wav`, `.webm`, `.xmf`
-
-Tracking issue: [#1813](/microsoft/react-native-test-app/issues/1813)
+Supported file types: `.3gp`, `.aac`, `.amr`, `.flac`, `.imy`, `.m4a`, `.mid`, `.mkv`, `.mp3`, `.mp4`, `.mxmf`, `.ogg`, `.ota`, `.rtttl`, `.rtx`, `.ts`, `.wav`, `.webm`, `.xmf`
