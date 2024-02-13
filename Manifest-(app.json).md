@@ -548,7 +548,7 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'>..alternateIcons</td>
 <td>
 
-The primary icon for the Home screen and Settings app, among others.
+List of alternate icons for the Home screen and Settings app.
 
 The equivalent key in `Info.plist` is
 [`CFBundleAlternateIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundlealternateicons).
@@ -674,7 +674,7 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'>..alternateIcons</td>
 <td>
 
-The primary icon for the Home screen and Settings app, among others.
+List of alternate icons for the Home screen and Settings app.
 
 The equivalent key in `Info.plist` is
 [`CFBundleAlternateIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundlealternateicons).
@@ -730,7 +730,7 @@ Introduced in
 <td valign='baseline'><a name="macos.reactNativePath" />.reactNativePath</td>
 <td>
 
-Sets a custom path to React Native for macOS. Useful for when `require("react-native-macos")` does not return the desired path.
+Sets a custom path to React Native for macOS. Defaults to `require("react-native-macos")`.
 
 </td>
 </tr>
