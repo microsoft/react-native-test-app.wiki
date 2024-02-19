@@ -26,7 +26,7 @@ Many of us have been there. We create a new React Native project with `react-nat
 - We want to make it easy to add support for and maintain additional platforms, such as macOS or Windows, without requiring the domain knowledge to do so.
 - We want to give you a consistent developer experience across all the projects you maintain.
 
-You can find the full design document in [the sidebar](../Design).
+You can find the full design document in [the sidebar](Design).
 
 ## React Native Versions
 
@@ -120,4 +120,4 @@ While we try not to hard code any assumptions, we've only tested `react-native-t
 
 ## How the Test App Finds the JS Bundle
 
-See [Assets](../Assets#javascript-bundle).
+See [Assets](Assets#javascript-bundle).
