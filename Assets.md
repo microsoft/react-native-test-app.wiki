@@ -21,7 +21,7 @@ When the app is instructed to load the embedded JS bundle, it will look for and 
 7. `index.jsbundle`
 8. `main.jsbundle`
 
-You can tell RNTA to use a different filename by configuring [`bundleRoot`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#bundleRoot).
+You can tell RNTA to use a different filename by configuring [`bundleRoot`](Manifest-(app.json)#bundleRoot).
 
 When loading from the dev server, the app will attempt to load `http://localhost:8081/index.bundle` by default.
 
@@ -30,7 +30,7 @@ When loading from the dev server, the app will attempt to load `http://localhost
 > [!NOTE]
 > Supported as of [3.2.0](/microsoft/react-native-test-app/releases/tag/3.2.0).
 
-Font files listed under the [`resources`](/microsoft/react-native-test-app/wiki/Manifest-(app.json)#resources) field are automatically registered for use in your app. Only **True Type Font** (.ttf) and **Open Type Font** (.otf) files are supported.
+Font files listed under the [`resources`](Manifest-(app.json)#resources) field are automatically registered for use in your app. Only **True Type Font** (.ttf) and **Open Type Font** (.otf) files are supported.
 
 Note that the name you use for the [`fontFamily`](https://reactnative.dev/docs/text-style-props#fontfamily) property may differ between platforms:
 
