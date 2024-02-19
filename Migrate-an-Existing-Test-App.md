@@ -98,7 +98,7 @@ Next, we need to open `app.json` and make sure that the `WebviewExample` compone
     "android": [
 ```
 
-`appKey` is the first argument you pass to `AppRegistry.registerComponent("WebviewExample", ...)`. Adding an entry for every `AppRegistry.registerComponent()` call you have is a good start - if you have more than one. You can also add the same app key, but with different initial properties. You can read more about that and other things you can configure in [Manifest (app.json)](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)).
+`appKey` is the first argument you pass to `AppRegistry.registerComponent("WebviewExample", ...)`. Adding an entry for every `AppRegistry.registerComponent()` call you have is a good start - if you have more than one. You can also add the same app key, but with different initial properties. You can read more about that and other things you can configure in [Manifest (app.json)](Manifest-(app.json)).
 
 On top of this, remember to add any other native-side build configuration settings that were present in the `example-prev`, such as extra references in the `android/build.gradle`, as we had to do when migrating `@react-native-community/blur` [in this PR](https://github.com/Kureev/react-native-blur/pull/484/files) (we needed to add `maven { url 'https://www.jitpack.io/' }` to ingest one non-standard dependency).
 
@@ -129,14 +129,14 @@ If you want to start the test app for other platforms, have a look at [Quick Sta
 
 ## Further Reading
 
-All configuration of the test app is done via `app.json` (otherwise known as the manifest). You can learn more about that in [Manifest (app.json)](https://github.com/microsoft/react-native-test-app/wiki/Manifest-%28app.json%29).
+All configuration of the test app is done via `app.json` (otherwise known as the manifest). You can learn more about that in [Manifest (app.json)](Manifest-(app.json)).
 
 Additionally, you can find platform specific documentation below:
 
-- [Android](https://github.com/microsoft/react-native-test-app/wiki/Android-Specifics)
-- [iOS/macOS](https://github.com/microsoft/react-native-test-app/wiki/iOS-and-macOS-Specifics)
-- [Windows](https://github.com/microsoft/react-native-test-app/wiki/Windows-Specifics)
+- [Android](Android-Specifics)
+- [iOS/macOS](iOS-and-macOS-Specifics)
+- [Windows](Windows-Specifics)
 
 ## Known Issues
 
-For a list of known issues and workarounds, please see [Troubleshooting](https://github.com/microsoft/react-native-test-app/wiki/Troubleshooting).
+For a list of known issues and workarounds, please see [Troubleshooting](Troubleshooting).
