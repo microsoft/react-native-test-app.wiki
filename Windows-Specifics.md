@@ -1,6 +1,6 @@
 > [!NOTE]
 >
-> Windows is supported as of [v0.2.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.2.0).
+> Windows is supported as of [v0.2.0](/microsoft/react-native-test-app/releases/tag/0.2.0).
 
 **Contents**
 - [Dependencies](#dependencies)
@@ -20,7 +20,7 @@ You can read more about app icons in [App icons and logos](https://docs.microsof
 
 ## App Package Manifest
 
-As of [0.5.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.5.5), you can set your own [package manifest](https://docs.microsoft.com/en-us/uwp/schemas/appxpackage/appx-package-manifest) with [`windows.appxManifest`](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)#windows.appxManifest):
+As of [0.5.5](/microsoft/react-native-test-app/releases/tag/0.5.5), you can set your own [package manifest](https://docs.microsoft.com/en-us/uwp/schemas/appxpackage/appx-package-manifest) with [`windows.appxManifest`](Manifest-(app.json)#windows.appxManifest):
 
 ```js
 {
