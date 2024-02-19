@@ -1,6 +1,6 @@
 > [!NOTE]
 >
-> iOS and macOS are supported as of [v0.0.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.5) and [v0.0.16](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.16), respectively.
+> iOS and macOS are supported as of [v0.0.5](/microsoft/react-native-test-app/releases/tag/0.0.5) and [v0.0.16](/microsoft/react-native-test-app/releases/tag/0.0.16), respectively.
 
 **Contents**
 
@@ -124,7 +124,7 @@ end
 
 ## Hermes
 
-As of [v0.3.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.3.7), you can enable Hermes by passing `:hermes_enabled => true` to `use_test_app!` like below:
+As of [v0.3.7](/microsoft/react-native-test-app/releases/tag/0.3.7), you can enable Hermes by passing `:hermes_enabled => true` to `use_test_app!` like below:
 
 ```diff
  require_relative '../node_modules/react-native-test-app/test_app.rb'
@@ -175,7 +175,7 @@ Notifications are fired for the following events:
 | `@"ReactTestAppSceneDidOpenURLNotification"`           | `UISceneDelegate.scene(_:openURLContexts:)` is called                 |
 | `@"ReactTestAppWillInitializeReactNativeNotification"` | A `RCTBridge` is about to be instantiated                             |
 
-See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-test-app/blob/0.4.0/ios/ReactTestApp/Public/ReactTestApp-DevSupport.h) for the string literals that are used.
+See also [ReactTestApp-DevSupport.h](/microsoft/react-native-test-app/blob/0.4.0/ios/ReactTestApp/Public/ReactTestApp-DevSupport.h) for the string literals that are used.
 
 ## Supported URL Schemes
 
@@ -186,7 +186,7 @@ See also [ReactTestApp-DevSupport.h](https://github.com/microsoft/react-native-t
 - `msauthv2`
 - `msauthv3`
 
-Additional schemes can be added to [Info.plist](https://github.com/microsoft/react-native-test-app/blob/0.2.16/ios/ReactTestApp/Info.plist#L30).
+Additional schemes can be added to [Info.plist](/microsoft/react-native-test-app/blob/0.2.16/ios/ReactTestApp/Info.plist#L30).
 
 ## Using View Controllers
 
@@ -222,7 +222,7 @@ class MyViewController: UIViewController {
 
 ## Flipper (deprecated as of 3.0)
 
-As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, add `use_flipper!` to your `Podfile` just above `use_test_app!`.
+As of [0.1.13](/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, add `use_flipper!` to your `Podfile` just above `use_test_app!`.
 
 ```diff
  require_relative '../node_modules/react-native-test-app/test_app.rb'
