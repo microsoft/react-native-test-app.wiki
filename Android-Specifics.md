@@ -1,6 +1,6 @@
 > [!NOTE]
 >
-> Android is supported as of [v0.0.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.0.7).
+> Android is supported as of [v0.0.7](/microsoft/react-native-test-app/releases/tag/0.0.7).
 
 **Contents**
 - [Dependencies](#dependencies)
@@ -43,7 +43,7 @@ You can set your own application identifier in the [manifest](Manifest-(app.json
 
 ## Detox
 
-As of [Detox](https://github.com/wix/Detox) 17.x, follow the [Android setup guide](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md) until you get to step 3. Open your `android/build.gradle` and add this section:
+As of [Detox](/wix/Detox) 17.x, follow the [Android setup guide](/wix/Detox/blob/17.13.0/docs/Introduction.Android.md) until you get to step 3. Open your `android/build.gradle` and add this section:
 
 ```gradle
 allprojects {
@@ -71,13 +71,13 @@ allprojects {
 }
 ```
 
-Replace the path to the source set that includes the `DetoxTest.java` class you created in [step 5](https://github.com/wix/Detox/blob/17.13.0/docs/Introduction.Android.md#5-create-a-detox-test-class). If your `build.gradle` is in `example/android` and the class is stored in `example/android/app/src/androidTest/java/com/microsoft/reacttestapp/DetoxTest.java`, you should use `"$rootDir/app/src/androidTest/java"`.
+Replace the path to the source set that includes the `DetoxTest.java` class you created in [step 5](/wix/Detox/blob/17.13.0/docs/Introduction.Android.md#5-create-a-detox-test-class). If your `build.gradle` is in `example/android` and the class is stored in `example/android/app/src/androidTest/java/com/microsoft/reacttestapp/DetoxTest.java`, you should use `"$rootDir/app/src/androidTest/java"`.
 
 You can skip steps 4, 6-8.
 
 ## Kotlin
 
-As of [1.6.5](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.5), you can specify the Kotlin version to build against in `gradle.properties`:
+As of [1.6.5](/microsoft/react-native-test-app/releases/tag/1.6.5), you can specify the Kotlin version to build against in `gradle.properties`:
 
 ```diff
  #ANDROID_NDK_VERSION=26.1.10909125
@@ -217,7 +217,7 @@ public void onAttach(@NonNull Context context) {
 
 ## Flipper (deprecated as of 3.0)
 
-As of [0.1.13](https://github.com/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, define `FLIPPER_VERSION` in your `gradle.properties`:
+As of [0.1.13](/microsoft/react-native-test-app/releases/tag/0.1.13), [Flipper](https://fbflipper.com/) is enabled by default if you're on React Native 0.62 or greater. You don't have to make any changes locally. If you need to use a specific version or want to disable it, define `FLIPPER_VERSION` in your `gradle.properties`:
 
 ```diff
  # These properties are required to enable AndroidX for the test app.
