@@ -9,9 +9,9 @@
 
 ## Before We Start
 
-This easiest way to migrate an existing test app is to generate a new one with `react-native-test-app`, and move your code over one file at a time. To make this a little easier to follow, we'll be using [`react-native-webview`](https://github.com/react-native-webview/react-native-webview) as an example.
+This easiest way to migrate an existing test app is to generate a new one with `react-native-test-app`, and move your code over one file at a time. To make this a little easier to follow, we'll be using [`react-native-webview`](/react-native-webview/react-native-webview) as an example.
 
-If you prefer to skip right to the end, you can find the full PR here: [react-native-webview/react-native-webview#2148](https://github.com/react-native-webview/react-native-webview/pull/2148).
+If you prefer to skip right to the end, you can find the full PR here: [react-native-webview/react-native-webview#2148](/react-native-webview/react-native-webview/pull/2148).
 
 ## Initialize a New Test App
 
@@ -100,7 +100,7 @@ Next, we need to open `app.json` and make sure that the `WebviewExample` compone
 
 `appKey` is the first argument you pass to `AppRegistry.registerComponent("WebviewExample", ...)`. Adding an entry for every `AppRegistry.registerComponent()` call you have is a good start - if you have more than one. You can also add the same app key, but with different initial properties. You can read more about that and other things you can configure in [Manifest (app.json)](Manifest-(app.json)).
 
-On top of this, remember to add any other native-side build configuration settings that were present in the `example-prev`, such as extra references in the `android/build.gradle`, as we had to do when migrating `@react-native-community/blur` [in this PR](https://github.com/Kureev/react-native-blur/pull/484/files) (we needed to add `maven { url 'https://www.jitpack.io/' }` to ingest one non-standard dependency).
+On top of this, remember to add any other native-side build configuration settings that were present in the `example-prev`, such as extra references in the `android/build.gradle`, as we had to do when migrating `@react-native-community/blur` [in this PR](/Kureev/react-native-blur/pull/484/files) (we needed to add `maven { url 'https://www.jitpack.io/' }` to ingest one non-standard dependency).
 
 ## Building the Test App
 
@@ -125,7 +125,7 @@ Now we should be good to go:
    # OR: npm run start
    ```
 
-If you want to start the test app for other platforms, have a look at [Quick Start](https://github.com/microsoft/react-native-test-app#quick-start).
+If you want to start the test app for other platforms, have a look at [Quick Start](/microsoft/react-native-test-app#quick-start).
 
 ## Further Reading
 
