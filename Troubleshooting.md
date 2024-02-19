@@ -27,7 +27,7 @@ Then retry the command you were using earlier.
 
 ## Error: Activity class {com.microsoft.reacttestapp/com.microsoft.reacttestapp.MainActivity} does not exist.
 
-If you've changed the [application id](https://github.com/microsoft/react-native-test-app/wiki/Manifest-(app.json)#android.package), `react-native run-android` will fail. You'll need to tell `run-android` which id to launch, e.g. to launch `com.contoso.MyApp`:
+If you've changed the [application id](Manifest-(app.json)#android.package), `react-native run-android` will fail. You'll need to tell `run-android` which id to launch, e.g. to launch `com.contoso.MyApp`:
 
 ```sh
 yarn react-native run-android --appId com.contoso.MyApp
@@ -55,7 +55,7 @@ module.exports = {
 
 ## Failed to construct transformer : error : EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'
 
-This is a known issue in MSBuild (https://github.com/dotnet/msbuild/issues/5383). The workaround is to add this file to `blacklistRE` in `metro.config.js`:
+This is a known issue in MSBuild (/dotnet/msbuild/issues/5383). The workaround is to add this file to `blacklistRE` in `metro.config.js`:
 
 ```js
 module.exports = {
