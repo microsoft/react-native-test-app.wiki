@@ -17,11 +17,9 @@
 ## Dependencies
 
 - [Android Studio](https://developer.android.com/studio)
-  - Android SDK Platform 29
-  - Android SDK Build-Tools 30.0.3
-  - To install the required SDKs, go into **Preferences** ❭ **Appearance &
-    Behavior** ❭ **System Settings** ❭ **Android SDK**.
-- **[dev]** [Node](https://nodejs.org/) 14 LTS
+  - Android SDK Platform 34
+  - Required SDKs and build tools should be automatically installed by Android Studio. If this doesn't happen, you can manually install them by going into **Preferences** ❭ **Appearance & Behavior** ❭ **System Settings** ❭ **Android SDK**.
+- **[dev]** [Node](https://nodejs.org/) LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
 ## Custom Application ID
