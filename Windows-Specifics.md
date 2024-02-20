@@ -10,7 +10,7 @@
 ## Dependencies
 
 - Install development dependencies as described in the [React Native for Windows documentation](https://microsoft.github.io/react-native-windows/docs/rnw-dependencies)
-  - Ensure that [Developer Mode](https://docs.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development) is turned on in Windows Settings app
+  - Ensure that [Developer Mode](https://docs.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development) is enabled in Windows Settings app
 
 ## App Icons
 
