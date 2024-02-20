@@ -21,7 +21,7 @@
 - [Xcode](https://apps.apple.com/app/xcode/id497799835?mt=12)
 - [CocoaPods](https://cocoapods.org/)
 - **[dev]** [Homebrew](https://brew.sh/)
-- **[dev]** [Node](https://nodejs.org/) 14 LTS
+- **[dev]** [Node](https://nodejs.org/) LTS
 - **[dev]** [Yarn](https://classic.yarnpkg.com/docs/install)
 
 ## Clang Sanitizers
