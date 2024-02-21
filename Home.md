@@ -2,7 +2,7 @@
 
 > [!NOTE]
 >
-> For quick start instructions, please see [Quick Start](/microsoft/react-native-test-app#quick-start).
+> For quick start instructions, please see [Quick Start](/microsoft/react-native-test-app#quick-start-).
 >
 > If you're looking to contribute directly to React Native Test App, have a look at our [contribution guide](/microsoft/react-native-test-app/blob/trunk/CONTRIBUTING.md).
 
