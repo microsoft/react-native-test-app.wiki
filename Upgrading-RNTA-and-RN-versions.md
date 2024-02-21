@@ -25,17 +25,17 @@ Updating `react-native` in an RNTA based app is in most cases very simple:
 In most cases, this is enough to see your app working with the new version of RN. If some native-side tooling, like Gradle or CocoaPods, need to be upgraded to work against that version of React Native, you should see a descriptive error message at build time, like so:
 
 ```
-$ cd example
-$ pod-install --quiet
-1.15.0
-> pod install
+% yarn android
 
-Couldn't install Pods. Updating the Pods project and trying again...
-[!] Invalid `Podfile` file: CocoaPods 1.15.0 does not work with React Native; upgrade to 1.15.2 or higher.
+Starting a Gradle Daemon (subsequent builds will be faster)
+Configuration on demand is an incubating feature.
 
- #  from /Users/runner/work/menu/menu/example/ios/Podfile:5
+Latest Gradle 8.1.x is recommended for React Native 0.73 and newer.
+> Run the following command in the 'android' folder to install a supported version:
+   > ./gradlew wrapper --gradle-version=8.1.1
+> If the command above fails, you can manually modify 'gradle/wrapper/gradle-wrapper.properties'.
 ```
 
-You can handle these errors manually, or as per the previous section, you can run `yarn configure-test-app` (or equivalent, ex. `npx configure-test-app`) and RNTA will take care of modifying all the right files accordingly.
+Follow the instructions, or as per the previous section, you can run `yarn configure-test-app` (or equivalent, ex. `npx configure-test-app`) and RNTA will take care of modifying all the right files accordingly.
 
 On top of that, in case your app has many dependencies (ex. on some other RN libraries), you might want to consider using [`align-deps`](https://microsoft.github.io/rnx-kit/docs/tools/align-deps) instead of manually changing the version in the `package.json` (example command: `npx @rnx-kit/align-deps --requirements react-native@0.73 --write`), to ensure that all the dependencies are correctly set.
