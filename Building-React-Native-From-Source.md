@@ -20,16 +20,13 @@ If you're hitting build failures in C++ code, try manually setting `ndkVersion` 
 ```diff
 --- a/node_modules/react-native/ReactAndroid/build.gradle.kts
 +++ b/node_modules/react-native/ReactAndroid/build.gradle.kts
-@@ -473,9 +473,8 @@ android {
-   if (rootProject.hasProperty("ndkPath") && rootProject.properties["ndkPath"] != null) {
-     ndkPath = rootProject.properties["ndkPath"].toString()
+@@ -470,6 +470,8 @@ android {
    }
--  if (rootProject.hasProperty("ndkVersion") && rootProject.properties["ndkVersion"] != null) {
--    ndkVersion = rootProject.properties["ndkVersion"].toString()
--  }
-+
-+  ndkVersion = "26.0.10792818"
+   if (rootProject.hasProperty("ndkVersion") && rootProject.properties["ndkVersion"] != null) {
+     ndkVersion = rootProject.properties["ndkVersion"].toString()
++  } else {
++    ndkVersion = libs.versions.ndkVersion.get()
+   }
 
    compileOptions {
-     sourceCompatibility = JavaVersion.VERSION_17
 ```
