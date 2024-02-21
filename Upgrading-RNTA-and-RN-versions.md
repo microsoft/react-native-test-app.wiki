@@ -7,10 +7,16 @@ Here is what you need to do to update successfully and with minimum hassle for b
 When changing the version of RNTA in your app, there are a few easy steps:
 
 1. change the version in the app's `package.json`
-2. run `yarn install` (or equivalent, ex. `npm install`)
-3. run `yarn configure-test-app` (or equivalent, ex. `npx configure-test-app`)
+2. install npm dependencies:
+    - **Yarn:** `yarn install`
+    - **npm:** `npm install`
+    - **pnpm:** `pnpm install`
+3. run `configure-test-app`:
+    - **Yarn:** `yarn install`
+    - **npm:** `npx configure-test-app`
+    - **pnpm:** `pnpm configure-test-app`
 4. with the help of a git diff tool, verify that all changes are correct: nothing significant or custom got overwritten, and remove any unnecessary files (ex. if you are iOS and Android only, remove any newly added references to Windows or macOS platforms).
-4. run your newly upgraded app and verify that everything works as expected
+4. rebuild your newly upgraded app and verify that everything works as expected
 
 What `configure-test-app` does is basically regenerate a new project following the template for the version of RNTA you have bumped to. If the jump is significant, we recommend that you remove as little changes as possible as we might have introduced new quality of life improvements. And because of that, there's less code you have to manually managed. In other words, if you see changes in a file but you don't remember changing anything yourself, try running the code. To better understand what this means, you can find an example of the outcome of upgrading from RNTA 2.x to 3.x in this `react-native-menu` PR: https://github.com/react-native-menu/menu/pull/712
 
@@ -19,7 +25,10 @@ What `configure-test-app` does is basically regenerate a new project following t
 Updating `react-native` in an RNTA based app is in most cases very simple:
 
 1. change the version of `react-native` in the app's `package.json`
-2. run `yarn install` (or equivalent, ex. `npm install`)
+2. install npm dependencies:
+    - **Yarn:** `yarn install`
+    - **npm:** `npm install`
+    - **pnpm:** `pnpm install`
 3. rebuild the app again
 
 In most cases, this is enough to see your app working with the new version of RN. If some native-side tooling, like Gradle or CocoaPods, need to be upgraded to work against that version of React Native, you should see a descriptive error message at build time, like so:
