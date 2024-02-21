@@ -13,6 +13,6 @@ To build React Native from source, set `react.buildFromSource=true` in `gradle.p
  #ANDROID_NDK_VERSION=26.1.10909125
 ```
 
-If you're interested in learning what this does, check out the documentation: [How to Build from Source](https://reactnative.dev/contributing/how-to-build-from-source)
+For more details on what this flag does, check out the documentation: [How to Build from Source](https://reactnative.dev/contributing/how-to-build-from-source)
 
 If you're hitting build failures in C++ code, see [fix(android): fix `ndkVersion` is unset when building from source](https://github.com/facebook/react-native/pull/43131).
