@@ -2,7 +2,7 @@ One of the core features of `react-native-test-app` is taking away a lot of the 
 
 Here is what you need to do to update successfully and with minimum hassle for both cases:
 
-## Updating `react-native` in the RNTA app
+## Updating `react-native` in an RNTA app
 
 Updating `react-native` in an RNTA based app is in most cases very simple:
 
