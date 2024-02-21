@@ -41,7 +41,7 @@ When changing the version of RNTA in your app, there are a few easy steps:
     - **npm:** `npm install`
     - **pnpm:** `pnpm install`
 3. run `configure-test-app`:
-    - **Yarn:** `yarn install`
+    - **Yarn:** `yarn configure-test-app`
     - **npm:** `npx configure-test-app`
     - **pnpm:** `pnpm configure-test-app`
 4. with the help of a git diff tool, verify that all changes are correct: nothing significant or custom got overwritten, and remove any unnecessary files (ex. if you are iOS and Android only, remove any newly added references to Windows or macOS platforms).
