@@ -28,6 +28,14 @@
     - [codeSignIdentity](#macos.codeSignIdentity)
     - [developmentTeam](#macos.developmentTeam)
     - [reactNativePath](#macos.reactNativePath)
+  - [visionos](#visionos)
+    - [bundleIdentifier](#visionos.bundleIdentifier)
+    - [buildNumber](#visionos.buildNumber)
+    - [icons](#visionos.icons)
+    - [codeSignEntitlements](#visionos.codeSignEntitlements)
+    - [codeSignIdentity](#visionos.codeSignIdentity)
+    - [developmentTeam](#visionos.developmentTeam)
+    - [reactNativePath](#visionos.reactNativePath)
   - [windows](#windows)
     - [appxManifest](#windows.appxManifest)
     - [certificateKeyFile](#windows.certificateKeyFile)
@@ -548,7 +556,7 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'>..alternateIcons</td>
 <td>
 
-The primary icon for the Home screen and Settings app, among others.
+List of alternate icons for the Home screen and Settings app.
 
 The equivalent key in `Info.plist` is
 [`CFBundleAlternateIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundlealternateicons).
@@ -674,7 +682,7 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'>..alternateIcons</td>
 <td>
 
-The primary icon for the Home screen and Settings app, among others.
+List of alternate icons for the Home screen and Settings app.
 
 The equivalent key in `Info.plist` is
 [`CFBundleAlternateIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundlealternateicons).
@@ -731,6 +739,132 @@ Introduced in
 <td>
 
 Sets a custom path to React Native for macOS. Useful for when `require("react-native-macos")` does not return the desired path.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos" />visionos</td>
+<td>
+
+visionOS specific properties go here.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos.bundleIdentifier" />.bundleIdentifier</td>
+<td>
+
+Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos.buildNumber" />.buildNumber</td>
+<td>
+
+Similar to [`version`](#version), but is not shown to users. This is a required
+key for App Store.
+
+The equivalent key in `Info.plist` is
+[`CFBundleVersion`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleversion).
+
+Introduced in
+[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos.icons" />.icons</td>
+<td>
+
+Information about all of the icons used by the app.
+
+Icons for all sizes and scales are generated for you so long as you provide PNGs
+measuring 1024x1024 pixels here.
+
+You can read more about app icons in the
+[Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons).
+
+The equivalent key in `Info.plist` is
+[`CFBundleIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons).
+
+Introduced in
+[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'>..primaryIcon</td>
+<td>
+
+The primary icon for the Home screen and Settings app, among others.
+
+The equivalent key in `Info.plist` is
+[`CFBundlePrimaryIcon`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundleprimaryicon).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'>..alternateIcons</td>
+<td>
+
+List of alternate icons for the Home screen and Settings app.
+
+The equivalent key in `Info.plist` is
+[`CFBundleAlternateIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons/cfbundlealternateicons).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos.codeSignEntitlements" />.codeSignEntitlements</td>
+<td>
+
+Specifies the path to a custom
+[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements)
+file. The path should be relative to `app.json`.
+
+This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
+
+Introduced in
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos.codeSignIdentity" />.codeSignIdentity</td>
+<td>
+
+Sets the
+<a href='https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW1'>code
+signing identity</a> to use when signing code.
+
+This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
+
+Introduced in
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos.developmentTeam" />.developmentTeam</td>
+<td>
+
+Sets the
+<a href='https://help.apple.com/xcode/mac/current/#/dev23aab79b4'>development
+team</a> that the app should be assigned to.
+
+This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
+
+Introduced in
+[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos.reactNativePath" />.reactNativePath</td>
+<td>
+
+Sets a custom path to React Native for visionOS. Useful for when `require("@callstack/react-native-visionos")` does not return the desired path.
 
 </td>
 </tr>
