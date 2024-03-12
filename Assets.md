@@ -1,9 +1,3 @@
-**Contents**
-- [JavaScript Bundle](#javascript-bundle)
-- [Fonts](#fonts)
-- [Images](#images)
-- [Media](#media)
-
 All assets that should be embedded in the final app bundle must be declared in `app.json` under the [`resources`](Manifest-(app.json)#resources) field. Unless stated otherwise, assets are copied as-is into the app bundle next to the JS bundle.
 
 Read on to learn how we handle certain resource types.
