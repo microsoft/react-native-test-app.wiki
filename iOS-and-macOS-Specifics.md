@@ -1,20 +1,8 @@
-> [!NOTE]
->
-> iOS and macOS are supported as of [v0.0.5](/microsoft/react-native-test-app/releases/tag/0.0.5) and [v0.0.16](/microsoft/react-native-test-app/releases/tag/0.0.16), respectively.
+This page applies to:
 
-**Contents**
-
-- [Dependencies](#dependencies)
-- [Clang Sanitizers](#clang-sanitizers)
-- [CocoaPods](#cocoapods)
-- [Custom Bundle Identifier](#custom-bundle-identifier)
-- [Extra Resources](#extra-resources)
-- [Hermes](#hermes)
-- [New Architecture (previously Fabric, TurboModule, or Bridgeless)](#new-architecture-previously-fabric-turbomodule-or-bridgeless)
-- [Notifications](#notifications)
-- [Supported URL Schemes](#supported-url-schemes)
-- [Using View Controllers](#using-view-controllers)
-- [Flipper (deprecated as of 3.0)](#flipper-deprecated-as-of-30)
+| Android |                              iOS                               |                               macOS                               |                            visionOS                             | Windows |
+| :-----: | :------------------------------------------------------------: | :---------------------------------------------------------------: | :-------------------------------------------------------------: | :-----: |
+|    ✗    | >=[0.0.5](/microsoft/react-native-test-app/releases/tag/0.0.5) | >=[v0.0.16](/microsoft/react-native-test-app/releases/tag/0.0.16) | >=[v3.3.0](/microsoft/react-native-test-app/releases/tag/3.3.0) |    ✗    |
 
 ## Dependencies
 
