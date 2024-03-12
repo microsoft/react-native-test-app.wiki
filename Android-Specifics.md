@@ -1,18 +1,8 @@
-> [!NOTE]
->
-> Android is supported as of [v0.0.7](/microsoft/react-native-test-app/releases/tag/0.0.7).
+This page applies to:
 
-**Contents**
-- [Dependencies](#dependencies)
-- [Custom Application ID](#custom-application-id)
-- [Detox](#detox)
-- [Kotlin](#kotlin)
-- [New Architecture (previously Fabric, TurboModule, or Bridgeless)](#new-architecture-previously-fabric-turbomodule-or-bridgeless)
-- [Signing Your App](#signing-your-app)
-  - [Via the Manifest (`app.json`)](#via-the-manifest-appjson)
-  - [Via Gradle](#via-gradle)
-- [Using `Fragment`s](#using-fragments)
-- [Flipper (deprecated as of 3.0)](#flipper-deprecated-as-of-30)
+|                            Android                             | iOS | macOS | visionOS | Windows |
+| :------------------------------------------------------------: | :-: | :---: | :------: | :-----: |
+| >=[0.0.7](/microsoft/react-native-test-app/releases/tag/0.0.7) |  ✗  |   ✗   |    ✗     |    ✗    |
 
 ## Dependencies
 
