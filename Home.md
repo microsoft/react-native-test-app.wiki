@@ -1,17 +1,8 @@
-## Welcome to the React Native Test App wiki!
-
 > [!NOTE]
 >
 > For quick start instructions, please see [Quick Start](/microsoft/react-native-test-app#quick-start-).
 >
 > If you're looking to contribute directly to React Native Test App, have a look at our [contribution guide](/microsoft/react-native-test-app/blob/trunk/CONTRIBUTING.md).
-
-**Contents**
-- [Motivation](#motivation)
-- [React Native Versions](#react-native-versions)
-- [Dependencies](#dependencies)
-- [Folder Structures](#folder-structures)
-- [How the Test App Finds the JS Bundle](#how-the-test-app-finds-the-js-bundle)
 
 ## Motivation
 
