@@ -1,13 +1,3 @@
-**Contents**
-
-- [Android NDK: ERROR:/~/android/src/main/jni/Android.mk:fb: LOCAL_SRC_FILES points to a missing file](#android-ndk-errorandroidsrcmainjniandroidmkfb-local_src_files-points-to-a-missing-file)
-- [Error: Activity class {com.microsoft.reacttestapp/com.microsoft.reacttestapp.MainActivity} does not exist.](#error-activity-class-commicrosoftreacttestappcommicrosoftreacttestappmainactivity-does-not-exist)
-- [Error: project.projectFile invalid. Error: No app project file found, please specify in react-native.config.](#error-projectprojectfile-invalid-error-no-app-project-file-found-please-specify-in-react-nativeconfig)
-- [Failed to construct transformer : error : EBUSY: resource busy or locked, open '~\msbuild.ProjectImports.zip'](#failed-to-construct-transformer--error--ebusy-resource-busy-or-locked-open-msbuildprojectimportszip)
-- [Invalid `Podfile` file: undefined method `[]' for nil:NilClass](#invalid-podfile-file-undefined-method--for-nilnilclass)
-- [There is no memory profiling because "Address Sanitizer" is enabled](#there-is-no-memory-profiling-because-address-sanitizer-is-enabled)
-- [Your project does not reference "UAP,Version=v10.0" framework](#your-project-does-not-reference-uapversionv100-framework)
-
 ## Android NDK: ERROR:/~/android/src/main/jni/Android.mk:fb: LOCAL_SRC_FILES points to a missing file
 
 If you're seeing this build error with `newArchEnabled=true`, you're likely using a library that doesn't support autolinking TurboModule. Please file an issue in their repo.
