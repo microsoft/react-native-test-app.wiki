@@ -45,6 +45,16 @@ When changing the version of RNTA in your app, there are a few easy steps:
     - **npm:** `npx configure-test-app`
     - **pnpm:** `pnpm configure-test-app`
 4. with the help of a git diff tool, verify that all changes are correct: nothing significant or custom got overwritten, and remove any unnecessary files (ex. if you are iOS and Android only, remove any newly added references to Windows or macOS platforms).
-4. rebuild your newly upgraded app and verify that everything works as expected
+5. rebuild your newly upgraded app and verify that everything works as expected
 
 What `configure-test-app` does is basically regenerate a new project following the template for the version of RNTA you have bumped to. If the jump is significant, we recommend that you remove as little changes as possible as we might have introduced new quality of life improvements. And because of that, there's less code you have to manually managed. In other words, if you see changes in a file but you don't remember changing anything yourself, try running the code. To better understand what this means, you can find an example of the outcome of upgrading from RNTA 2.x to 3.x in this `react-native-menu` PR: https://github.com/react-native-menu/menu/pull/712
+
+## Adding platforms to an existing app
+
+You can reconfigure an existing app to add more platforms by running `configure-test-app` and listing all the platforms you want to support with the `-p` flag. For example, to add visionOS support to an app that supports Android and iOS:
+
+- **Yarn:** `yarn configure-test-app -p android -p ios -p visionos`
+- **npm:** `npx configure-test-app -p android -p ios -p visionos`
+- **pnpm:** `pnpm configure-test-app -p android -p ios -p visionos`
+
+The script will warn you if the procedure will overwrite existing files. Make sure you've committed any pending changes before continuing. When you are ready, re-run with `--force` to proceed. Use a diff tool to review the changes and revert any customizations that have been undone.
