@@ -18,6 +18,7 @@ Instructions:
 ◉   Android
 ◉   iOS
 ◉   macOS
+◯   visionOS (Experimental)
 ◉   Windows
 ✔ Where should we create the new project? … sample
 ```
