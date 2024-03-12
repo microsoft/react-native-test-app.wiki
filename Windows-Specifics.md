@@ -1,11 +1,8 @@
-> [!NOTE]
->
-> Windows is supported as of [v0.2.0](/microsoft/react-native-test-app/releases/tag/0.2.0).
+This page applies to:
 
-**Contents**
-- [Dependencies](#dependencies)
-- [App Icons](#app-icons)
-- [App Package Manifest](#app-package-manifest)
+| Android | iOS | macOS | visionOS |                            Windows                             |
+| :-----: | :-: | :---: | :------: | :------------------------------------------------------------: |
+|    ✗    |  ✗  |   ✗   |    ✗     | >=[0.2.0](/microsoft/react-native-test-app/releases/tag/0.2.0) |
 
 ## Dependencies
 
