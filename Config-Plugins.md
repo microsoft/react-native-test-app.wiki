@@ -1,6 +1,10 @@
-> [!NOTE]
->
-> `react-native-test-app` added support for Expo's Config Plugins in [version 2.0](/microsoft/react-native-test-app/releases/tag/2.0.0). You can find the full documentation here: https://docs.expo.dev/config-plugins/introduction/
+This page applies to:
+
+|                            Android                             |                              iOS                               | macOS | visionOS | Windows |
+| :------------------------------------------------------------: | :------------------------------------------------------------: | :---: | :------: | :-----: |
+| >=[2.0.0](/microsoft/react-native-test-app/releases/tag/2.0.0) | >=[2.0.0](/microsoft/react-native-test-app/releases/tag/2.0.0) |   ✗   |    ✗     |    ✗    |
+
+Support for Expo's Config Plugins was added in [version 2.0](/microsoft/react-native-test-app/releases/tag/2.0.0). You can find the full documentation here: https://docs.expo.dev/config-plugins/introduction/
 
 ## Usage
 
