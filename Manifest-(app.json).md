@@ -27,6 +27,8 @@
     - [codeSignEntitlements](#macos.codeSignEntitlements)
     - [codeSignIdentity](#macos.codeSignIdentity)
     - [developmentTeam](#macos.developmentTeam)
+    - [applicationCategoryType](#macos.applicationCategoryType)
+    - [humanReadableCopyright](#macos.humanReadableCopyright)
     - [reactNativePath](#macos.reactNativePath)
   - [visionos](#visionos)
     - [bundleIdentifier](#visionos.bundleIdentifier)
@@ -731,6 +733,28 @@ This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
 
 Introduced in
 [0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.applicationCategoryType" />.applicationCategoryType</td>
+<td>
+
+The category that best describes the app for the App Store.
+
+The equivalent key in `Info.plist` is
+[`LSApplicationCategoryType`](https://developer.apple.com/documentation/bundleresources/information_property_list/lsapplicationcategorytype).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.humanReadableCopyright" />.humanReadableCopyright</td>
+<td>
+
+A human-readable copyright notice for the bundle.
+
+The equivalent key in `Info.plist` is
+[`NSHumanReadableCopyright`](https://developer.apple.com/documentation/bundleresources/information_property_list/nshumanreadablecopyright).
 
 </td>
 </tr>
