@@ -19,6 +19,7 @@
     - [codeSignEntitlements](#ios.codeSignEntitlements)
     - [codeSignIdentity](#ios.codeSignIdentity)
     - [developmentTeam](#ios.developmentTeam)
+    - [privacyManifest](#ios.privacyManifest)
     - [reactNativePath](#ios.reactNativePath)
   - [macos](#macos)
     - [bundleIdentifier](#macos.bundleIdentifier)
@@ -27,6 +28,7 @@
     - [codeSignEntitlements](#macos.codeSignEntitlements)
     - [codeSignIdentity](#macos.codeSignIdentity)
     - [developmentTeam](#macos.developmentTeam)
+    - [privacyManifest](#macos.privacyManifest)
     - [applicationCategoryType](#macos.applicationCategoryType)
     - [humanReadableCopyright](#macos.humanReadableCopyright)
     - [reactNativePath](#macos.reactNativePath)
@@ -37,6 +39,7 @@
     - [codeSignEntitlements](#visionos.codeSignEntitlements)
     - [codeSignIdentity](#visionos.codeSignIdentity)
     - [developmentTeam](#visionos.developmentTeam)
+    - [privacyManifest](#visionos.privacyManifest)
     - [reactNativePath](#visionos.reactNativePath)
   - [windows](#windows)
     - [appxManifest](#windows.appxManifest)
@@ -611,6 +614,49 @@ Introduced in
 </td>
 </tr>
 <tr>
+<td valign='baseline'><a name="ios.privacyManifest" />.privacyManifest</td>
+<td>
+
+The privacy manifest is a property list that records the information regarding
+the types of data collected and the required reasons APIs your app or
+third-party SDK use.
+
+- The types of data collected by your app or third-party SDK must be provided on
+  all platforms.
+- The required reasons APIs your app or third-party SDK uses must be provided on
+  iOS, iPadOS, tvOS, visionOS, and watchOS.
+
+By default, a `PrivacyInfo.xcprivacy` is always generated with the following
+values:
+
+```json
+{
+  "NSPrivacyTracking": false,
+  "NSPrivacyTrackingDomains": [],
+  "NSPrivacyCollectedDataTypes": [],
+  "NSPrivacyAccessedAPITypes": [
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPITypeReasons": ["C617.1"]
+    },
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+      "NSPrivacyAccessedAPITypeReasons": ["35F9.1"]
+    },
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+      "NSPrivacyAccessedAPITypeReasons": ["CA92.1"]
+    }
+  ]
+}
+```
+
+For more details, read Apple's documentation on
+[Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
+
+</td>
+</tr>
+<tr>
 <td valign='baseline'><a name="ios.reactNativePath" />.reactNativePath</td>
 <td>
 
@@ -733,6 +779,49 @@ This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
 
 Introduced in
 [0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="macos.privacyManifest" />.privacyManifest</td>
+<td>
+
+The privacy manifest is a property list that records the information regarding
+the types of data collected and the required reasons APIs your app or
+third-party SDK use.
+
+- The types of data collected by your app or third-party SDK must be provided on
+  all platforms.
+- The required reasons APIs your app or third-party SDK uses must be provided on
+  iOS, iPadOS, tvOS, visionOS, and watchOS.
+
+By default, a `PrivacyInfo.xcprivacy` is always generated with the following
+values:
+
+```json
+{
+  "NSPrivacyTracking": false,
+  "NSPrivacyTrackingDomains": [],
+  "NSPrivacyCollectedDataTypes": [],
+  "NSPrivacyAccessedAPITypes": [
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPITypeReasons": ["C617.1"]
+    },
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+      "NSPrivacyAccessedAPITypeReasons": ["35F9.1"]
+    },
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+      "NSPrivacyAccessedAPITypeReasons": ["CA92.1"]
+    }
+  ]
+}
+```
+
+For more details, read Apple's documentation on
+[Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
 
 </td>
 </tr>
@@ -881,6 +970,49 @@ This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
 
 Introduced in
 [0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="visionos.privacyManifest" />.privacyManifest</td>
+<td>
+
+The privacy manifest is a property list that records the information regarding
+the types of data collected and the required reasons APIs your app or
+third-party SDK use.
+
+- The types of data collected by your app or third-party SDK must be provided on
+  all platforms.
+- The required reasons APIs your app or third-party SDK uses must be provided on
+  iOS, iPadOS, tvOS, visionOS, and watchOS.
+
+By default, a `PrivacyInfo.xcprivacy` is always generated with the following
+values:
+
+```json
+{
+  "NSPrivacyTracking": false,
+  "NSPrivacyTrackingDomains": [],
+  "NSPrivacyCollectedDataTypes": [],
+  "NSPrivacyAccessedAPITypes": [
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPITypeReasons": ["C617.1"]
+    },
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+      "NSPrivacyAccessedAPITypeReasons": ["35F9.1"]
+    },
+    {
+      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+      "NSPrivacyAccessedAPITypeReasons": ["CA92.1"]
+    }
+  ]
+}
+```
+
+For more details, read Apple's documentation on
+[Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
 
 </td>
 </tr>
