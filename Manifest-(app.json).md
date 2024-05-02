@@ -572,14 +572,22 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'><a name="ios.codeSignEntitlements" />.codeSignEntitlements</td>
 <td>
 
-Specifies the path to a custom
-[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements)
-file. The path should be relative to `app.json`.
+Declare entitlements for capabilities used by the app. Example:
 
-This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
+```json
+{
+  "com.apple.security.app-sandbox": true,
+  "com.apple.security.files.user-selected.read-only": true,
+  "com.apple.security.network.client": true
+}
+```
 
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+For more details, check out Apple's documentation on
+[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements).
+
+Alternatively, specify a path to a custom `.entitlements` file. The path should
+be relative to `app.json`. This is equivalent to setting
+`CODE_SIGN_ENTITLEMENTS` in Xcode.
 
 </td>
 </tr>
@@ -629,6 +637,7 @@ third-party SDK use.
 By default, a `PrivacyInfo.xcprivacy` is always generated with the following
 values:
 
+<!-- prettier-ignore-start -->
 ```json
 {
   "NSPrivacyTracking": false,
@@ -636,20 +645,24 @@ values:
   "NSPrivacyCollectedDataTypes": [],
   "NSPrivacyAccessedAPITypes": [
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategoryFileTimestamp",
       "NSPrivacyAccessedAPITypeReasons": ["C617.1"]
     },
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategorySystemBootTime",
       "NSPrivacyAccessedAPITypeReasons": ["35F9.1"]
     },
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategoryUserDefaults",
       "NSPrivacyAccessedAPITypeReasons": ["CA92.1"]
     }
   ]
 }
 ```
+<!-- prettier-ignore-end -->
 
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
@@ -741,14 +754,22 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'><a name="macos.codeSignEntitlements" />.codeSignEntitlements</td>
 <td>
 
-Specifies the path to a custom
-[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements)
-file. The path should be relative to `app.json`.
+Declare entitlements for capabilities used by the app. Example:
 
-This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
+```json
+{
+  "com.apple.security.app-sandbox": true,
+  "com.apple.security.files.user-selected.read-only": true,
+  "com.apple.security.network.client": true
+}
+```
 
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+For more details, check out Apple's documentation on
+[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements).
+
+Alternatively, specify a path to a custom `.entitlements` file. The path should
+be relative to `app.json`. This is equivalent to setting
+`CODE_SIGN_ENTITLEMENTS` in Xcode.
 
 </td>
 </tr>
@@ -798,6 +819,7 @@ third-party SDK use.
 By default, a `PrivacyInfo.xcprivacy` is always generated with the following
 values:
 
+<!-- prettier-ignore-start -->
 ```json
 {
   "NSPrivacyTracking": false,
@@ -805,20 +827,24 @@ values:
   "NSPrivacyCollectedDataTypes": [],
   "NSPrivacyAccessedAPITypes": [
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategoryFileTimestamp",
       "NSPrivacyAccessedAPITypeReasons": ["C617.1"]
     },
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategorySystemBootTime",
       "NSPrivacyAccessedAPITypeReasons": ["35F9.1"]
     },
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategoryUserDefaults",
       "NSPrivacyAccessedAPITypeReasons": ["CA92.1"]
     }
   ]
 }
 ```
+<!-- prettier-ignore-end -->
 
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
@@ -932,14 +958,22 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'><a name="visionos.codeSignEntitlements" />.codeSignEntitlements</td>
 <td>
 
-Specifies the path to a custom
-[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements)
-file. The path should be relative to `app.json`.
+Declare entitlements for capabilities used by the app. Example:
 
-This is the same as setting `CODE_SIGN_ENTITLEMENTS` in Xcode.
+```json
+{
+  "com.apple.security.app-sandbox": true,
+  "com.apple.security.files.user-selected.read-only": true,
+  "com.apple.security.network.client": true
+}
+```
 
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
+For more details, check out Apple's documentation on
+[Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements).
+
+Alternatively, specify a path to a custom `.entitlements` file. The path should
+be relative to `app.json`. This is equivalent to setting
+`CODE_SIGN_ENTITLEMENTS` in Xcode.
 
 </td>
 </tr>
@@ -989,6 +1023,7 @@ third-party SDK use.
 By default, a `PrivacyInfo.xcprivacy` is always generated with the following
 values:
 
+<!-- prettier-ignore-start -->
 ```json
 {
   "NSPrivacyTracking": false,
@@ -996,20 +1031,24 @@ values:
   "NSPrivacyCollectedDataTypes": [],
   "NSPrivacyAccessedAPITypes": [
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategoryFileTimestamp",
       "NSPrivacyAccessedAPITypeReasons": ["C617.1"]
     },
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategorySystemBootTime",
       "NSPrivacyAccessedAPITypeReasons": ["35F9.1"]
     },
     {
-      "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+      "NSPrivacyAccessedAPIType":
+        "NSPrivacyAccessedAPICategoryUserDefaults",
       "NSPrivacyAccessedAPITypeReasons": ["CA92.1"]
     }
   ]
 }
 ```
+<!-- prettier-ignore-end -->
 
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
