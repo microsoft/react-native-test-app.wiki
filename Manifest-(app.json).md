@@ -572,17 +572,21 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'><a name="ios.codeSignEntitlements" />.codeSignEntitlements</td>
 <td>
 
-Declare entitlements for capabilities used by the app. Example:
+Declare entitlements for capabilities used by the app.
+
+Example:
 
 ```json
 {
-  "com.apple.security.app-sandbox": true,
-  "com.apple.security.files.user-selected.read-only": true,
-  "com.apple.security.network.client": true
+  "ios": {
+    "codeSignEntitlements": {
+      "com.apple.developer.game-center": true
+    }
+  }
 }
 ```
 
-For more details, check out Apple's documentation on
+For more details, read Apple's documentation on
 [Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements).
 
 Alternatively, specify a path to a custom `.entitlements` file. The path should
@@ -754,17 +758,21 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'><a name="macos.codeSignEntitlements" />.codeSignEntitlements</td>
 <td>
 
-Declare entitlements for capabilities used by the app. Example:
+Declare entitlements for capabilities used by the app.
+
+Example:
 
 ```json
 {
-  "com.apple.security.app-sandbox": true,
-  "com.apple.security.files.user-selected.read-only": true,
-  "com.apple.security.network.client": true
+  "ios": {
+    "codeSignEntitlements": {
+      "com.apple.developer.game-center": true
+    }
+  }
 }
 ```
 
-For more details, check out Apple's documentation on
+For more details, read Apple's documentation on
 [Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements).
 
 Alternatively, specify a path to a custom `.entitlements` file. The path should
@@ -958,17 +966,21 @@ The equivalent key in `Info.plist` is
 <td valign='baseline'><a name="visionos.codeSignEntitlements" />.codeSignEntitlements</td>
 <td>
 
-Declare entitlements for capabilities used by the app. Example:
+Declare entitlements for capabilities used by the app.
+
+Example:
 
 ```json
 {
-  "com.apple.security.app-sandbox": true,
-  "com.apple.security.files.user-selected.read-only": true,
-  "com.apple.security.network.client": true
+  "ios": {
+    "codeSignEntitlements": {
+      "com.apple.developer.game-center": true
+    }
+  }
 }
 ```
 
-For more details, check out Apple's documentation on
+For more details, read Apple's documentation on
 [Entitlements](https://developer.apple.com/documentation/bundleresources/entitlements).
 
 Alternatively, specify a path to a custom `.entitlements` file. The path should
