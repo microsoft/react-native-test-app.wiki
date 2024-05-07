@@ -121,8 +121,13 @@ integers, such as 1.3.11.
   [app package manifest](https://docs.microsoft.com/en-us/uwp/schemas/appxpackage/appx-package-manifest)
   instead.
 
-Introduced in
-[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
+<details>
+<summary>History</summary>
+
+- [[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -144,6 +149,14 @@ When set, the test app will look for the following files on startup:
 - `myRoot.jsbundle`
 - `myRoot.bundle`
 
+<details>
+<summary>History</summary>
+
+- [[0.9.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.0)]
+  Added
+
+</details>
+
 </td>
 </tr>
 <tr>
@@ -157,8 +170,13 @@ Defaults to multi-app mode.
 
 For more details, see [its dedicated page](Single-app-Mode).
 
-Introduced in
-[1.3.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.0).
+<details>
+<summary>History</summary>
+
+- [[1.3.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.3.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -351,8 +369,13 @@ to determine whether one version is more recent than another. See
 [Version your app](https://developer.android.com/studio/publish/versioning#appversioning)
 for more on how it is used and how it differs from [`version`](#version).
 
-Introduced in
-[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
+<details>
+<summary>History</summary>
+
+- [[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -370,8 +393,13 @@ to generate the assets.
 You can read more about Android adaptive icons in the
 [Android documentation](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive).
 
-Introduced in
-[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0).
+<details>
+<summary>History</summary>
+
+- [[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -406,6 +434,14 @@ for the debug and release flavors:
   }
 }
 ```
+
+<details>
+<summary>History</summary>
+
+- [[0.11.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.11.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -515,8 +551,13 @@ key for App Store.
 The equivalent key in `Info.plist` is
 [`CFBundleVersion`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleversion).
 
-Introduced in
-[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
+<details>
+<summary>History</summary>
+
+- [[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -535,8 +576,13 @@ You can read more about app icons in the
 The equivalent key in `Info.plist` is
 [`CFBundleIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons).
 
-Introduced in
-[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0).
+<details>
+<summary>History</summary>
+
+- [[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -587,6 +633,16 @@ Alternatively, specify a path to a custom `.entitlements` file. The path should
 be relative to `app.json`. This is equivalent to setting
 `CODE_SIGN_ENTITLEMENTS` in Xcode.
 
+<details>
+<summary>History</summary>
+
+- [[3.7.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.7.0)]
+  Declare entitlements in app manifest
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
+
 </td>
 </tr>
 <tr>
@@ -599,6 +655,14 @@ signing identity</a> to use when signing code.
 
 This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
+
 </td>
 </tr>
 <tr>
@@ -610,6 +674,14 @@ Sets the
 team</a> that the app should be assigned to.
 
 This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
+
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -659,8 +731,13 @@ values:
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
 
-Introduced in
-[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0).
+<details>
+<summary>History</summary>
+
+- [[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -698,8 +775,13 @@ key for App Store.
 The equivalent key in `Info.plist` is
 [`CFBundleVersion`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleversion).
 
-Introduced in
-[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
+<details>
+<summary>History</summary>
+
+- [[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -718,8 +800,13 @@ You can read more about app icons in the
 The equivalent key in `Info.plist` is
 [`CFBundleIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons).
 
-Introduced in
-[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0).
+<details>
+<summary>History</summary>
+
+- [[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -770,6 +857,16 @@ Alternatively, specify a path to a custom `.entitlements` file. The path should
 be relative to `app.json`. This is equivalent to setting
 `CODE_SIGN_ENTITLEMENTS` in Xcode.
 
+<details>
+<summary>History</summary>
+
+- [[3.7.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.7.0)]
+  Declare entitlements in app manifest
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
+
 </td>
 </tr>
 <tr>
@@ -782,6 +879,14 @@ signing identity</a> to use when signing code.
 
 This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
+
 </td>
 </tr>
 <tr>
@@ -793,6 +898,14 @@ Sets the
 team</a> that the app should be assigned to.
 
 This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
+
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -842,8 +955,13 @@ values:
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
 
-Introduced in
-[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0).
+<details>
+<summary>History</summary>
+
+- [[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -856,8 +974,13 @@ The category that best describes the app for the App Store.
 The equivalent key in `Info.plist` is
 [`LSApplicationCategoryType`](https://developer.apple.com/documentation/bundleresources/information_property_list/lsapplicationcategorytype).
 
-Introduced in
-[3.5.13](https://github.com/microsoft/react-native-test-app/releases/tag/3.5.13).
+<details>
+<summary>History</summary>
+
+- [[3.5.13](https://github.com/microsoft/react-native-test-app/releases/tag/3.5.13)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -870,8 +993,13 @@ A human-readable copyright notice for the bundle.
 The equivalent key in `Info.plist` is
 [`NSHumanReadableCopyright`](https://developer.apple.com/documentation/bundleresources/information_property_list/nshumanreadablecopyright).
 
-Introduced in
-[3.5.13](https://github.com/microsoft/react-native-test-app/releases/tag/3.5.13).
+<details>
+<summary>History</summary>
+
+- [[3.5.13](https://github.com/microsoft/react-native-test-app/releases/tag/3.5.13)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -909,8 +1037,13 @@ key for App Store.
 The equivalent key in `Info.plist` is
 [`CFBundleVersion`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleversion).
 
-Introduced in
-[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0).
+<details>
+<summary>History</summary>
+
+- [[1.4.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.4.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -929,8 +1062,13 @@ You can read more about app icons in the
 The equivalent key in `Info.plist` is
 [`CFBundleIcons`](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleicons).
 
-Introduced in
-[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0).
+<details>
+<summary>History</summary>
+
+- [[1.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.6.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -981,6 +1119,16 @@ Alternatively, specify a path to a custom `.entitlements` file. The path should
 be relative to `app.json`. This is equivalent to setting
 `CODE_SIGN_ENTITLEMENTS` in Xcode.
 
+<details>
+<summary>History</summary>
+
+- [[3.7.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.7.0)]
+  Declare entitlements in app manifest
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
+
 </td>
 </tr>
 <tr>
@@ -993,6 +1141,14 @@ signing identity</a> to use when signing code.
 
 This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
+
 </td>
 </tr>
 <tr>
@@ -1004,6 +1160,14 @@ Sets the
 team</a> that the app should be assigned to.
 
 This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
+
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -1053,8 +1217,13 @@ values:
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
 
-Introduced in
-[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0).
+<details>
+<summary>History</summary>
+
+- [[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -1084,6 +1253,14 @@ package manifest</a>. If none is set, a default manifest will be provided.
 Changes to this property will not be automatically be picked up; you need to
 re-run `npx install-windows-test-app` to update the solution.
 
+<details>
+<summary>History</summary>
+
+- [[0.5.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.5.5)]
+  Added
+
+</details>
+
 </td>
 </tr>
 <tr>
@@ -1094,8 +1271,13 @@ The path to the certificate to use. If specified, it will also enable package
 signing. Changes to this property will not be automatically be picked up; you
 need to re-run `npx install-windows-test-app` to update the solution.
 
-Introduced in
-[1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0).
+<details>
+<summary>History</summary>
+
+- [1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -1107,8 +1289,13 @@ The password for the private key in the certificate. Leave unset if no password.
 Changes to this property will not be automatically be picked up; you need to
 re-run `npx install-windows-test-app` to update the solution.
 
-Introduced in
-[1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0).
+<details>
+<summary>History</summary>
+
+- [1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -1120,8 +1307,13 @@ This value must match the thumbprint in the signing certificate, or be unset.
 Changes to this property will not be automatically be picked up; you need to
 re-run `npx install-windows-test-app` to update the solution.
 
-Introduced in
-[1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0).
+<details>
+<summary>History</summary>
+
+- [1.1.0](https://github.com/microsoft/react-native-test-app/releases/tag/1.1.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
