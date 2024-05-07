@@ -144,9 +144,6 @@ When set, the test app will look for the following files on startup:
 - `myRoot.jsbundle`
 - `myRoot.bundle`
 
-Introduced in
-[0.9.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.0).
-
 </td>
 </tr>
 <tr>
@@ -410,9 +407,6 @@ for the debug and release flavors:
 }
 ```
 
-Introduced in
-[0.11.0](https://github.com/microsoft/react-native-test-app/releases/tag/0.11.0).
-
 </td>
 </tr>
 <tr>
@@ -605,9 +599,6 @@ signing identity</a> to use when signing code.
 
 This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
-
 </td>
 </tr>
 <tr>
@@ -619,9 +610,6 @@ Sets the
 team</a> that the app should be assigned to.
 
 This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
-
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -670,6 +658,9 @@ values:
 
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
+
+Introduced in
+[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0).
 
 </td>
 </tr>
@@ -791,9 +782,6 @@ signing identity</a> to use when signing code.
 
 This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
-
 </td>
 </tr>
 <tr>
@@ -805,9 +793,6 @@ Sets the
 team</a> that the app should be assigned to.
 
 This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
-
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -857,6 +842,9 @@ values:
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
 
+Introduced in
+[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0).
+
 </td>
 </tr>
 <tr>
@@ -868,6 +856,9 @@ The category that best describes the app for the App Store.
 The equivalent key in `Info.plist` is
 [`LSApplicationCategoryType`](https://developer.apple.com/documentation/bundleresources/information_property_list/lsapplicationcategorytype).
 
+Introduced in
+[3.5.13](https://github.com/microsoft/react-native-test-app/releases/tag/3.5.13).
+
 </td>
 </tr>
 <tr>
@@ -878,6 +869,9 @@ A human-readable copyright notice for the bundle.
 
 The equivalent key in `Info.plist` is
 [`NSHumanReadableCopyright`](https://developer.apple.com/documentation/bundleresources/information_property_list/nshumanreadablecopyright).
+
+Introduced in
+[3.5.13](https://github.com/microsoft/react-native-test-app/releases/tag/3.5.13).
 
 </td>
 </tr>
@@ -999,9 +993,6 @@ signing identity</a> to use when signing code.
 
 This is the same as setting `CODE_SIGN_IDENTITY` in Xcode.
 
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
-
 </td>
 </tr>
 <tr>
@@ -1013,9 +1004,6 @@ Sets the
 team</a> that the app should be assigned to.
 
 This is the same as setting `DEVELOPMENT_TEAM` in Xcode.
-
-Introduced in
-[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7).
 
 </td>
 </tr>
@@ -1065,6 +1053,9 @@ values:
 For more details, read Apple's documentation on
 [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files).
 
+Introduced in
+[3.6.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.6.0).
+
 </td>
 </tr>
 <tr>
@@ -1092,9 +1083,6 @@ Sets the path to your
 package manifest</a>. If none is set, a default manifest will be provided.
 Changes to this property will not be automatically be picked up; you need to
 re-run `npx install-windows-test-app` to update the solution.
-
-Introduced in
-[0.5.5](https://github.com/microsoft/react-native-test-app/releases/tag/0.5.5).
 
 </td>
 </tr>
