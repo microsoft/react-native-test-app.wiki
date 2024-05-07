@@ -537,7 +537,16 @@ iOS specific properties go here.
 <td valign='baseline'><a name="ios.bundleIdentifier" />.bundleIdentifier</td>
 <td>
 
-Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+Use this property to set the bundle identifier of the final app bundle. This is
+the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -761,7 +770,16 @@ macOS specific properties go here.
 <td valign='baseline'><a name="macos.bundleIdentifier" />.bundleIdentifier</td>
 <td>
 
-Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+Use this property to set the bundle identifier of the final app bundle. This is
+the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
 
 </td>
 </tr>
@@ -1023,7 +1041,16 @@ visionOS specific properties go here.
 <td valign='baseline'><a name="visionos.bundleIdentifier" />.bundleIdentifier</td>
 <td>
 
-Use this property to set the bundle identifier of the final app bundle. This is the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+Use this property to set the bundle identifier of the final app bundle. This is
+the same as setting `PRODUCT_BUNDLE_IDENTIFIER` in Xcode.
+
+<details>
+<summary>History</summary>
+
+- [[0.9.7](https://github.com/microsoft/react-native-test-app/releases/tag/0.9.7)]
+  Added
+
+</details>
 
 </td>
 </tr>
