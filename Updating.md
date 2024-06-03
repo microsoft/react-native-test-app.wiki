@@ -51,10 +51,10 @@ What `configure-test-app` does is basically regenerate a new project following t
 
 ## Adding platforms to an existing app
 
-You can reconfigure an existing app to add more platforms by running `configure-test-app` and listing all the platforms you want to support with the `-p` flag. For example, to add visionOS support to an app that supports Android and iOS:
+You can reconfigure an existing app to add more platforms by running `configure-test-app` and listing additional platforms with the `-p` flag. For example, to add visionOS support to an app that supports Android and iOS:
 
-- **Yarn:** `yarn configure-test-app -p android -p ios -p visionos`
-- **npm:** `npx configure-test-app -p android -p ios -p visionos`
-- **pnpm:** `pnpm configure-test-app -p android -p ios -p visionos`
+- **Yarn:** `yarn configure-test-app -p visionos`
+- **npm:** `npx configure-test-app -p visionos`
+- **pnpm:** `pnpm configure-test-app -p visionos`
 
 The script will warn you if the procedure will overwrite existing files. Make sure you've committed any pending changes before continuing. When you are ready, re-run with `--force` to proceed. Use a diff tool to review the changes and revert any customizations that have been undone.
