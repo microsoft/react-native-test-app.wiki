@@ -541,8 +541,10 @@ Use this property to specify the password of the key store
 <td valign='baseline'><a name="android.features" />.features</td>
 <td>
 
-Equivalent to `<uses-feature>` elements (see
-https://developer.android.com/guide/topics/manifest/uses-feature-element).
+Declares a single hardware or software feature that is used by the application.
+
+Equivalent to
+[`<uses-feature>`](https://developer.android.com/guide/topics/manifest/uses-feature-element).
 
 ```xml
 <uses-feature android:name="android.hardware.camera.any" />
@@ -582,8 +584,11 @@ becomes
 <td valign='baseline'><a name="android.permissions" />.permissions</td>
 <td>
 
-Equivalent to `<uses-permission>` elements (see
-https://developer.android.com/guide/topics/manifest/uses-permission-element).
+Specifies a system permission that the user must grant for the app to operate
+correctly.
+
+Equivalent to
+[`<uses-permission>`](https://developer.android.com/guide/topics/manifest/uses-permission-element).
 
 ```xml
 <uses-permission
