@@ -541,7 +541,7 @@ Use this property to specify the password of the key store
 <td valign='baseline'><a name="android.features" />.features</td>
 <td>
 
-Declares a single hardware or software feature that is used by the application.
+Declares hardware or software features that is used by the application.
 
 Equivalent to
 [`<uses-feature>`](https://developer.android.com/guide/topics/manifest/uses-feature-element).
@@ -584,7 +584,7 @@ becomes
 <td valign='baseline'><a name="android.permissions" />.permissions</td>
 <td>
 
-Specifies a system permission that the user must grant for the app to operate
+Specifies system permissions that the user must grant for the app to operate
 correctly.
 
 Equivalent to
