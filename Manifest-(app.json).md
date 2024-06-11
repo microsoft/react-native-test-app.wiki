@@ -12,6 +12,8 @@
     - [versionCode](#android.versionCode)
     - [icons](#android.icons)
     - [signingConfigs](#android.signingConfigs)
+    - [features](#android.features)
+    - [permissions](#android.permissions)
   - [ios](#ios)
     - [bundleIdentifier](#ios.bundleIdentifier)
     - [buildNumber](#ios.buildNumber)
@@ -532,6 +534,84 @@ Use this property to specify the relative file path to the key store file
 <td>
 
 Use this property to specify the password of the key store
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="android.features" />.features</td>
+<td>
+
+Equivalent to `<uses-feature>` elements (see
+https://developer.android.com/guide/topics/manifest/uses-feature-element).
+
+```xml
+<uses-feature android:name="android.hardware.camera.any" />
+<uses-feature android:glEsVersion="0x00030002"
+              android:required="true" />
+```
+
+becomes
+
+```json
+{
+  "android": {
+    "features": [
+      {
+        "android:name": "android.hardware.camera.any"
+      },
+      {
+        "android:glEsVersion": "0x00030002",
+        "android:required": "true"
+      }
+    ]
+  }
+}
+```
+
+<details>
+<summary>History</summary>
+
+- [[3.8.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.8.0)]
+  Added
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td valign='baseline'><a name="android.permissions" />.permissions</td>
+<td>
+
+Equivalent to `<uses-permission>` elements (see
+https://developer.android.com/guide/topics/manifest/uses-permission-element).
+
+```xml
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+                 android:maxSdkVersion="18" />
+```
+
+becomes
+
+```json
+{
+  "android": {
+    "permissions": [
+      {
+        "android:name": "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android:maxSdkVersion": "18"
+      }
+    ]
+  }
+}
+```
+
+<details>
+<summary>History</summary>
+
+- [[3.8.0](https://github.com/microsoft/react-native-test-app/releases/tag/3.8.0)]
+  Added
+
+</details>
 
 </td>
 </tr>
