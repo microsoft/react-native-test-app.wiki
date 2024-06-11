@@ -586,8 +586,9 @@ Equivalent to `<uses-permission>` elements (see
 https://developer.android.com/guide/topics/manifest/uses-permission-element).
 
 ```xml
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
-                 android:maxSdkVersion="18" />
+<uses-permission
+    android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+    android:maxSdkVersion="18" />
 ```
 
 becomes
