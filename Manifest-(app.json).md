@@ -546,6 +546,8 @@ Declares hardware or software features that is used by the application.
 Equivalent to
 [`<uses-feature>`](https://developer.android.com/guide/topics/manifest/uses-feature-element).
 
+Example:
+
 ```xml
 <uses-feature android:name="android.hardware.camera.any" />
 <uses-feature android:glEsVersion="0x00030002"
@@ -589,6 +591,8 @@ correctly.
 
 Equivalent to
 [`<uses-permission>`](https://developer.android.com/guide/topics/manifest/uses-permission-element).
+
+Example:
 
 ```xml
 <uses-permission
