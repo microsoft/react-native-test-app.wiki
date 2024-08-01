@@ -1,8 +1,8 @@
 This page applies to:
 
-|                            Android                             |                              iOS                               | macOS | visionOS | Windows |
-| :------------------------------------------------------------: | :------------------------------------------------------------: | :---: | :------: | :-----: |
-| >=[2.0.0](/microsoft/react-native-test-app/releases/tag/2.0.0) | >=[2.0.0](/microsoft/react-native-test-app/releases/tag/2.0.0) |   ✗   |    ✗     |    ✗    |
+|                            Android                             |                              iOS                               |                             macOS                              | visionOS | Windows |
+| :------------------------------------------------------------: | :------------------------------------------------------------: | :------------------------------------------------------------: | :------: | :-----: |
+| >=[2.0.0](/microsoft/react-native-test-app/releases/tag/2.0.0) | >=[2.0.0](/microsoft/react-native-test-app/releases/tag/2.0.0) | >=[3.9.0](/microsoft/react-native-test-app/releases/tag/3.9.0) |    ✗     |    ✗    |
 
 Support for Expo's Config Plugins was added in [version 2.0](/microsoft/react-native-test-app/releases/tag/2.0.0). You can find the full documentation here: https://docs.expo.dev/config-plugins/introduction/
 
@@ -38,3 +38,7 @@ As of writing, most of the mods that come with [`@expo/config-plugins`](/expo/ex
 
 - `mods.ios.bridgeDelegate` — Modify `ios/ReactTestApp/BridgeDelegate.mm` as a string (dangerous)
 - `mods.ios.sceneDelegate` — Modify `ios/ReactTestApp/SceneDelegate.swift` as a string (dangerous)
+
+## macOS Support
+
+As of [3.9.0](/microsoft/react-native-test-app/releases/tag/3.9.0), config plugins should also work on macOS. Instead of importing mods from `@expo/config-plugins`, import them from `react-native-test-app/plugins/macos`. See [`plugins/macos.js`](/microsoft/react-native-test-app/blob/trunk/plugins/macos.js) for currently available mods.
