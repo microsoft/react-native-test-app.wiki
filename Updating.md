@@ -46,6 +46,16 @@ If you find that something is not working correctly, consider resetting RNTA to 
 
 See [Reconfiguring/Resetting RNTA](#reconfiguringresetting-rnta) for how to use this command.
 
+## Adding platforms to an existing app
+
+You can reconfigure an existing app to add more platforms by running `configure-test-app` and listing additional platforms with the `-p` flag. For example, to add visionOS support to an app that supports Android and iOS:
+
+- **Yarn:** `yarn configure-test-app -p visionos`
+- **npm:** `npx configure-test-app -p visionos`
+- **pnpm:** `pnpm configure-test-app -p visionos`
+
+See [Reconfiguring/Resetting RNTA](#reconfiguringresetting-rnta) for how to use this command.
+
 ## Reconfiguring/Resetting RNTA
 
 You can reconfigure or reset your app to its original state by running `configure-test-app`. The command will list files that will be overwritten.
@@ -57,13 +67,3 @@ You can reconfigure or reset your app to its original state by running `configur
 > 2. you want to add a new platform (see [Adding platforms to an existing app](#adding-platforms-to-an-existing-app))
 
 Because this command will overwrite all customizations, please make sure you don't have any uncommitted changes before running it. This is to ensure that you can use a diff tool to verify that the changes are correct after running the command.
-
-## Adding platforms to an existing app
-
-You can reconfigure an existing app to add more platforms by running `configure-test-app` and listing additional platforms with the `-p` flag. For example, to add visionOS support to an app that supports Android and iOS:
-
-- **Yarn:** `yarn configure-test-app -p visionos`
-- **npm:** `npx configure-test-app -p visionos`
-- **pnpm:** `pnpm configure-test-app -p visionos`
-
-See [Reconfiguring/Resetting RNTA](#reconfiguringresetting-rnta) for how to use this command.
