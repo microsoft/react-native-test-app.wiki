@@ -6,12 +6,12 @@ Here is what you need to do to update successfully and with minimum hassle for b
 
 Updating `react-native` in an RNTA based app is in most cases very simple:
 
-1. change the version of `react-native` in the app's `package.json`
-2. install npm dependencies:
+1. Change the version of `react-native` in the app's `package.json`
+2. Install npm dependencies:
     - **Yarn:** `yarn install`
     - **npm:** `npm install`
     - **pnpm:** `pnpm install`
-3. rebuild the app again
+3. Rebuild the app again
 
 In most cases, this is enough to see your app working with the new version of RN. If some native-side tooling, like Gradle or CocoaPods, need to be upgraded to work against that version of React Native, you should see a descriptive error message at build time, like so:
 
@@ -29,25 +29,34 @@ Latest Gradle 8.1.x is recommended for React Native 0.73 and newer.
 
 Follow the instructions, or as per the previous section, you can run `yarn configure-test-app` (or equivalent, ex. `npx configure-test-app`) and RNTA will take care of modifying all the right files accordingly.
 
-On top of that, in case your app has many dependencies (ex. on some other RN libraries), you might want to consider using [`align-deps`](https://microsoft.github.io/rnx-kit/docs/tools/align-deps) instead of manually changing the version in the `package.json` (example command: `npx @rnx-kit/align-deps --requirements react-native@0.73 --write`), to ensure that all the dependencies are correctly set.
+On top of that, in case your app has many dependencies (ex. on some other RN libraries), you might want to consider using [`align-deps`](https://microsoft.github.io/rnx-kit/docs/tools/align-deps) instead of manually changing the version in the `package.json` (example command: `npx @rnx-kit/align-deps@latest --requirements react-native@0.76 --write`), to ensure that all the dependencies are correctly set.
 
 ## Updating `react-native-test-app`
 
 When changing the version of RNTA in your app, there are a few easy steps:
 
-1. change the version in the app's `package.json`
-2. install npm dependencies:
+1. Change the version in the app's `package.json`
+2. Install npm dependencies:
     - **Yarn:** `yarn install`
     - **npm:** `npm install`
     - **pnpm:** `pnpm install`
-3. run `configure-test-app`:
-    - **Yarn:** `yarn configure-test-app`
-    - **npm:** `npx configure-test-app`
-    - **pnpm:** `pnpm configure-test-app`
-4. with the help of a git diff tool, verify that all changes are correct: nothing significant or custom got overwritten, and remove any unnecessary files (ex. if you are iOS and Android only, remove any newly added references to Windows or macOS platforms).
-5. rebuild your newly upgraded app and verify that everything works as expected
+3. Rebuild your newly upgraded app and verify that everything works as expected
 
-What `configure-test-app` does is basically regenerate a new project following the template for the version of RNTA you have bumped to. If the jump is significant, we recommend that you remove as little changes as possible as we might have introduced new quality of life improvements. And because of that, there's less code you have to manually managed. In other words, if you see changes in a file but you don't remember changing anything yourself, try running the code. To better understand what this means, you can find an example of the outcome of upgrading from RNTA 2.x to 3.x in this `react-native-menu` PR: https://github.com/react-native-menu/menu/pull/712
+If you find that something is not working correctly, consider resetting RNTA to its original state with `configure-test-app`. What `configure-test-app` does is basically regenerate a new project following the template for the version of RNTA you have bumped to. If the jump is significant, we recommend that you remove as little changes as possible as we might have introduced new quality of life improvements. And because of that, there's less code you have to manually managed. In other words, if you see changes in a file but you don't remember changing anything yourself, try running the code. To better understand what this means, you can find an example of the outcome of upgrading from RNTA 2.x to 3.x in this `react-native-menu` PR: https://github.com/react-native-menu/menu/pull/712
+
+See [Reconfiguring/Resetting RNTA](#reconfiguringresetting-rnta) for how to use this command.
+
+## Reconfiguring/Resetting RNTA
+
+You can reconfigure or reset your app to its original state by running `configure-test-app`. The command will list files that will be overwritten.
+
+> [!WARNING]
+>
+> This command should only be used if:
+> 1. something's not working right and you want to start over by adding back customizations one by one
+> 2. you want to add a new platform (see [Adding platforms to an existing app](#adding-platforms-to-an-existing-app))
+
+Because this command will overwrite all customizations, please make sure you don't have any uncommitted changes before running it. This is to ensure that you can use a diff tool to verify that the changes are correct after running the command.
 
 ## Adding platforms to an existing app
 
@@ -57,4 +66,4 @@ You can reconfigure an existing app to add more platforms by running `configure-
 - **npm:** `npx configure-test-app -p visionos`
 - **pnpm:** `pnpm configure-test-app -p visionos`
 
-The script will warn you if the procedure will overwrite existing files. Make sure you've committed any pending changes before continuing. When you are ready, re-run with `--force` to proceed. Use a diff tool to review the changes and revert any customizations that have been undone.
+See [Reconfiguring/Resetting RNTA](#reconfiguringresetting-rnta) for how to use this command.
