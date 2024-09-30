@@ -58,7 +58,7 @@ See [Reconfiguring/Resetting RNTA](#reconfiguringresetting-rnta) for how to use 
 
 ## Reconfiguring/Resetting RNTA
 
-You can reconfigure or reset your app to its original state by running `configure-test-app`. The command will list files that will be overwritten.
+You can reconfigure or reset your app to its original state by running `configure-test-app`. The command will list files that will be overwritten and you will have to confirm before any destructive changes are made.
 
 > [!WARNING]
 >
@@ -66,4 +66,4 @@ You can reconfigure or reset your app to its original state by running `configur
 > 1. something's not working right and you want to start over by adding back customizations one by one
 > 2. you want to add a new platform (see [Adding platforms to an existing app](#adding-platforms-to-an-existing-app))
 
-Because this command will overwrite all customizations, please make sure you don't have any uncommitted changes before running it. This is to ensure that you can use a diff tool to verify that the changes are correct after running the command.
+Because this command will overwrite all customizations, including ones provided by your template, please make sure you don't have any uncommitted changes before running it. This is to ensure that you can use a diff tool to verify that the changes are correct after running the command.
