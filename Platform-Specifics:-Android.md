@@ -133,6 +133,10 @@ buildscript {
 }
 ```
 
+> [!NOTE]
+>
+> New Architecture enabled by default in new projects, and always on starting with 0.82.
+
 ## Signing Your App
 
 There are a couple of ways to configure
