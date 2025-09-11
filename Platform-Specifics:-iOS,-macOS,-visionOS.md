@@ -148,9 +148,13 @@ Alternatively, pass the appropriate option to `use_test_app!` like below:
 
 Then run `pod install` to update the Xcode project.
 
+> [!NOTE]
+>
+> New Architecture enabled by default in new projects, and always on starting with 0.82.
+
 > [!WARNING]
 >
-> Note that New Architecture is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/the-new-architecture/landing-page).
+> Note that New Architecture is not yet available on macOS.
 
 ## Notifications
 
