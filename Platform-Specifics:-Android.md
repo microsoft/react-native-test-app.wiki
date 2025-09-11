@@ -133,10 +133,6 @@ buildscript {
 }
 ```
 
-> [!WARNING]
->
-> Note that New Architecture is still experimental. You can find more information in the [documentation](https://reactnative.dev/docs/next/the-new-architecture/landing-page).
-
 ## Signing Your App
 
 There are a couple of ways to configure
