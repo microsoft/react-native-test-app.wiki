@@ -1,6 +1,6 @@
 Overview of patches, workarounds, and compatibility layers that get applied.
 
-## Current
+## Removed since 5.0
 
 | Description                                                                                                           | Platforms | Applies to | Fixed in                                                                                         |
 | :-------------------------------------------------------------------------------------------------------------------- | :-------- | :--------- | :----------------------------------------------------------------------------------------------- |
